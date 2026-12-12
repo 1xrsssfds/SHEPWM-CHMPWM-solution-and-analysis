@@ -1,0 +1,12 @@
+{
+ "n_tables": 2044,
+ "n_families": 44,
+ "n_segments_total": 9799,
+ "n_tables_discontinuous": 1819,
+ "roundness_range": [
+  0.0,
+  0.9999999999999998
+ ],
+ "ripple_median": 0.0769878442598837,
+ "eq_res_max": 9.52208813778071e-09
+}

@@ -1,0 +1,342 @@
+﻿file,topology,method,N,start_level,states,target_kind,elimination_set,elimination_detected,q_exponent,harmonic_set,nmax,identifiable,is_standard,condition,note,forward_npz
+L2Chm11Alt1,L2,Chm,5,2,202020,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 6.725e-06,L2Chm5.npz
+L2Chm11Alt10,L2,Chm,5,0,020202,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.474e-05,L2Chm5.npz
+L2Chm11Alt11,L2,Chm,5,2,202020,chm,,,1.993,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 9.396e-06,L2Chm5.npz
+L2Chm11Alt12,L2,Chm,5,1,120202,chm,,,2.0,,,0,1,CHM: 表格无物理有效行，目标不可核验,电平编码非法或全部行退化,L2Chm5.npz
+L2Chm11Alt2,L2,Chm,5,0,020202,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.991e-05,L2Chm5.npz
+L2Chm11Alt3,L2,Chm,5,0,020202,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.100e-05,L2Chm5.npz
+L2Chm11Alt4,L2,Chm,5,0,020202,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 6.855e-05,L2Chm5.npz
+L2Chm11Alt5,L2,Chm,5,2,202020,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.090e-05,L2Chm5.npz
+L2Chm11Alt6,L2,Chm,5,2,202020,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.529e-05,L2Chm5.npz
+L2Chm11Alt7,L2,Chm,5,2,202020,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.979e-05,L2Chm5.npz
+L2Chm11Alt8,L2,Chm,5,0,020202,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 6.691e-05,L2Chm5.npz
+L2Chm11Alt9,L2,Chm,5,0,020202,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.299e-05,L2Chm5.npz
+L2Chm11Default,L2,Chm,5,2,202020,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.484e-05,L2Chm5.npz
+L2Chm13Alt1,L2,Chm,6,0,0202020,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 7.235e-06,L2Chm6.npz
+L2Chm13Alt10,L2,Chm,6,2,2020202,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.529e-05,L2Chm6.npz
+L2Chm13Alt11,L2,Chm,6,0,0202020,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.957e-05,L2Chm6.npz
+L2Chm13Alt12,L2,Chm,6,0,0202020,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 6.594e-05,L2Chm6.npz
+L2Chm13Alt13,L2,Chm,6,2,2020202,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.075e-05,L2Chm6.npz
+L2Chm13Alt2,L2,Chm,6,2,2020202,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.831e-05,L2Chm6.npz
+L2Chm13Alt3,L2,Chm,6,2,2020202,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.490e-05,L2Chm6.npz
+L2Chm13Alt4,L2,Chm,6,2,2020202,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.145e-05,L2Chm6.npz
+L2Chm13Alt5,L2,Chm,6,0,0202020,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 7.256e-05,L2Chm6.npz
+L2Chm13Alt6,L2,Chm,6,0,0202020,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.422e-05,L2Chm6.npz
+L2Chm13Alt7,L2,Chm,6,2,2020202,chm,,,1.995,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 7.268e-05,L2Chm6.npz
+L2Chm13Alt8,L2,Chm,6,2,2020202,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.134e-05,L2Chm6.npz
+L2Chm13Alt9,L2,Chm,6,2,2020202,chm,,,2.006,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.01)² s.t. b1=m,KKT 残差 1.724e-04,L2Chm6.npz
+L2Chm13Default,L2,Chm,6,0,0202020,chm,,,1.995,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.352e-05,L2Chm6.npz
+L2Chm15Alt1,L2,Chm,7,0,02020202,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.384e-05,L2Chm7.npz
+L2Chm15Alt10,L2,Chm,7,0,02020202,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.526e-04,L2Chm7.npz
+L2Chm15Alt11,L2,Chm,7,0,02020202,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.337e-04,L2Chm7.npz
+L2Chm15Alt12,L2,Chm,7,0,02020202,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.056e-04,L2Chm7.npz
+L2Chm15Alt13,L2,Chm,7,0,02020202,chm,,,1.995,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.559e-04,L2Chm7.npz
+L2Chm15Alt14,L2,Chm,7,2,20202020,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.176e-04,L2Chm7.npz
+L2Chm15Alt15,L2,Chm,7,2,20202020,chm,,,1.993,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 1.813e-04,L2Chm7.npz
+L2Chm15Alt16,L2,Chm,7,2,20202020,chm,,,1.991,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 1.476e-04,L2Chm7.npz
+L2Chm15Alt17,L2,Chm,7,0,02020202,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.746e-05,L2Chm7.npz
+L2Chm15Alt18,L2,Chm,7,2,20202020,chm,,,1.991,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 1.239e-04,L2Chm7.npz
+L2Chm15Alt19,L2,Chm,7,0,02020202,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 9.226e-05,L2Chm7.npz
+L2Chm15Alt2,L2,Chm,7,2,20202020,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.826e-06,L2Chm7.npz
+L2Chm15Alt20,L2,Chm,7,0,02020202,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.341e-04,L2Chm7.npz
+L2Chm15Alt21,L2,Chm,7,0,02020202,chm,,,1.993,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 2.819e-04,L2Chm7.npz
+L2Chm15Alt22,L2,Chm,7,0,02020202,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 9.161e-05,L2Chm7.npz
+L2Chm15Alt23,L2,Chm,7,2,20202020,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.207e-05,L2Chm7.npz
+L2Chm15Alt3,L2,Chm,7,0,02020202,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.416e-05,L2Chm7.npz
+L2Chm15Alt4,L2,Chm,7,0,02020202,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.206e-05,L2Chm7.npz
+L2Chm15Alt5,L2,Chm,7,2,20202020,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.763e-05,L2Chm7.npz
+L2Chm15Alt6,L2,Chm,7,2,20202020,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.945e-05,L2Chm7.npz
+L2Chm15Alt7,L2,Chm,7,2,20202020,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.160e-04,L2Chm7.npz
+L2Chm15Alt8,L2,Chm,7,2,20202020,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.223e-04,L2Chm7.npz
+L2Chm15Alt9,L2,Chm,7,0,02020202,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 8.462e-05,L2Chm7.npz
+L2Chm15Default,L2,Chm,7,0,02020202,chm,,,1.995,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 9.192e-05,L2Chm7.npz
+L2Chm17Alt1,L2,Chm,8,2,202020202,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.876e-04,L2Chm8.npz
+L2Chm17Alt10,L2,Chm,8,0,020202020,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.256e-04,L2Chm8.npz
+L2Chm17Alt11,L2,Chm,8,2,202020202,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.336e-05,L2Chm8.npz
+L2Chm17Alt2,L2,Chm,8,0,020202020,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.749e-05,L2Chm8.npz
+L2Chm17Alt3,L2,Chm,8,2,202020202,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.476e-05,L2Chm8.npz
+L2Chm17Alt4,L2,Chm,8,0,020202020,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.697e-05,L2Chm8.npz
+L2Chm17Alt5,L2,Chm,8,0,020202020,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.531e-05,L2Chm8.npz
+L2Chm17Alt6,L2,Chm,8,2,202020202,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 8.606e-05,L2Chm8.npz
+L2Chm17Alt7,L2,Chm,8,0,020202020,chm,,,1.994,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 1.157e-04,L2Chm8.npz
+L2Chm17Alt8,L2,Chm,8,2,202020202,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.473e-04,L2Chm8.npz
+L2Chm17Alt9,L2,Chm,8,0,020202020,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.821e-05,L2Chm8.npz
+L2Chm17Default,L2,Chm,8,0,020202020,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.416e-05,L2Chm8.npz
+L2Chm19Alt1,L2,Chm,9,0,0202020202,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.091e-04,L2Chm9.npz
+L2Chm19Alt10,L2,Chm,9,0,0202020202,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.108e-05,L2Chm9.npz
+L2Chm19Alt11,L2,Chm,9,2,2020202020,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.596e-05,L2Chm9.npz
+L2Chm19Alt2,L2,Chm,9,2,2020202020,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.892e-05,L2Chm9.npz
+L2Chm19Alt3,L2,Chm,9,0,0202020202,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.005e-05,L2Chm9.npz
+L2Chm19Alt4,L2,Chm,9,2,2020202020,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 6.990e-05,L2Chm9.npz
+L2Chm19Alt5,L2,Chm,9,2,2020202020,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 7.647e-05,L2Chm9.npz
+L2Chm19Alt6,L2,Chm,9,0,0202020202,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.146e-04,L2Chm9.npz
+L2Chm19Alt7,L2,Chm,9,2,2020202020,chm,,,1.995,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.597e-04,L2Chm9.npz
+L2Chm19Alt8,L2,Chm,9,0,0202020202,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.895e-04,L2Chm9.npz
+L2Chm19Alt9,L2,Chm,9,2,2020202020,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.704e-04,L2Chm9.npz
+L2Chm19Default,L2,Chm,9,0,0202020202,chm,,,1.993,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 6.217e-05,L2Chm9.npz
+L2Chm21Alt1,L2,Chm,10,2,20202020202,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.629e-04,L2Chm10.npz
+L2Chm21Alt10,L2,Chm,10,0,02020202020,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.640e-04,L2Chm10.npz
+L2Chm21Alt11,L2,Chm,10,2,20202020202,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.862e-04,L2Chm10.npz
+L2Chm21Alt12,L2,Chm,10,0,02020202020,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.324e-05,L2Chm10.npz
+L2Chm21Alt13,L2,Chm,10,2,20202020202,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.806e-05,L2Chm10.npz
+L2Chm21Alt2,L2,Chm,10,0,02020202020,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.009e-05,L2Chm10.npz
+L2Chm21Alt3,L2,Chm,10,2,20202020202,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.738e-05,L2Chm10.npz
+L2Chm21Alt4,L2,Chm,10,0,02020202020,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 7.428e-05,L2Chm10.npz
+L2Chm21Alt5,L2,Chm,10,0,02020202020,chm,,,1.995,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.164e-04,L2Chm10.npz
+L2Chm21Alt6,L2,Chm,10,2,20202020202,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.261e-04,L2Chm10.npz
+L2Chm21Alt7,L2,Chm,10,2,20202020202,chm,,,1.994,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 1.842e-04,L2Chm10.npz
+L2Chm21Alt8,L2,Chm,10,0,02020202020,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.021e-04,L2Chm10.npz
+L2Chm21Alt9,L2,Chm,10,2,20202020202,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.494e-04,L2Chm10.npz
+L2Chm21Default,L2,Chm,10,2,20202020202,chm,,,1.994,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 1.323e-04,L2Chm10.npz
+L2Chm23Alt1,L2,Chm,11,0,020202020202,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.728e-04,L2Chm11.npz
+L2Chm23Alt10,L2,Chm,11,0,020202020202,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.820e-04,L2Chm11.npz
+L2Chm23Alt11,L2,Chm,11,2,202020202020,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.377e-04,L2Chm11.npz
+L2Chm23Alt12,L2,Chm,11,0,020202020202,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.267e-05,L2Chm11.npz
+L2Chm23Alt13,L2,Chm,11,0,020202020202,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.217e-04,L2Chm11.npz
+L2Chm23Alt14,L2,Chm,11,2,202020202020,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.942e-05,L2Chm11.npz
+L2Chm23Alt2,L2,Chm,11,2,202020202020,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.854e-05,L2Chm11.npz
+L2Chm23Alt3,L2,Chm,11,0,020202020202,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.657e-05,L2Chm11.npz
+L2Chm23Alt4,L2,Chm,11,2,202020202020,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 9.233e-05,L2Chm11.npz
+L2Chm23Alt5,L2,Chm,11,2,202020202020,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.072e-04,L2Chm11.npz
+L2Chm23Alt6,L2,Chm,11,0,020202020202,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.588e-04,L2Chm11.npz
+L2Chm23Alt7,L2,Chm,11,2,202020202020,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.455e-04,L2Chm11.npz
+L2Chm23Alt8,L2,Chm,11,0,020202020202,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.900e-04,L2Chm11.npz
+L2Chm23Alt9,L2,Chm,11,2,202020202020,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.033e-04,L2Chm11.npz
+L2Chm23Default,L2,Chm,11,0,020202020202,chm,,,1.994,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 2.338e-04,L2Chm11.npz
+L2Chm25Alt1,L2,Chm,12,2,2020202020202,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.254e-04,L2Chm12.npz
+L2Chm25Alt10,L2,Chm,12,2,2020202020202,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.115e-04,L2Chm12.npz
+L2Chm25Alt11,L2,Chm,12,0,0202020202020,chm,,,1.994,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 2.839e-04,L2Chm12.npz
+L2Chm25Alt12,L2,Chm,12,2,2020202020202,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.441e-04,L2Chm12.npz
+L2Chm25Alt13,L2,Chm,12,0,0202020202020,chm,,,1.994,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 2.819e-04,L2Chm12.npz
+L2Chm25Alt14,L2,Chm,12,0,0202020202020,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.346e-04,L2Chm12.npz
+L2Chm25Alt15,L2,Chm,12,0,0202020202020,chm,,,1.995,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.309e-04,L2Chm12.npz
+L2Chm25Alt16,L2,Chm,12,2,2020202020202,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.240e-04,L2Chm12.npz
+L2Chm25Alt17,L2,Chm,12,2,2020202020202,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.668e-04,L2Chm12.npz
+L2Chm25Alt18,L2,Chm,12,2,2020202020202,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.468e-04,L2Chm12.npz
+L2Chm25Alt19,L2,Chm,12,0,0202020202020,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 9.094e-05,L2Chm12.npz
+L2Chm25Alt2,L2,Chm,12,0,0202020202020,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.605e-05,L2Chm12.npz
+L2Chm25Alt20,L2,Chm,12,2,2020202020202,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.953e-05,L2Chm12.npz
+L2Chm25Alt3,L2,Chm,12,2,2020202020202,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.067e-05,L2Chm12.npz
+L2Chm25Alt4,L2,Chm,12,0,0202020202020,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 9.929e-05,L2Chm12.npz
+L2Chm25Alt5,L2,Chm,12,0,0202020202020,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 8.917e-05,L2Chm12.npz
+L2Chm25Alt6,L2,Chm,12,2,2020202020202,chm,,,1.994,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 1.914e-04,L2Chm12.npz
+L2Chm25Alt7,L2,Chm,12,2,2020202020202,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.148e-04,L2Chm12.npz
+L2Chm25Alt8,L2,Chm,12,0,0202020202020,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.115e-04,L2Chm12.npz
+L2Chm25Alt9,L2,Chm,12,0,0202020202020,chm,,,1.994,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 2.845e-04,L2Chm12.npz
+L2Chm25Default,L2,Chm,12,0,0202020202020,chm,,,1.993,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 3.135e-04,L2Chm12.npz
+L2Chm3Alt1,L2,Chm,1,0,02,chm,,,2.0,,,0,1,CHM: N=1 时仅 b1=m，目标不可辨识,N=1，λ 可吸收任意目标梯度,L2Chm1.npz
+L2Chm3Alt2,L2,Chm,1,2,20,chm,,,2.0,,,0,1,CHM: N=1 时仅 b1=m，目标不可辨识,N=1，λ 可吸收任意目标梯度,L2Chm1.npz
+L2Chm3Default,L2,Chm,1,0,02,chm,,,2.0,,,0,1,CHM: N=1 时仅 b1=m，目标不可辨识,N=1，λ 可吸收任意目标梯度,L2Chm1.npz
+L2Chm5Alt1,L2,Chm,2,2,202,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.041e-05,L2Chm2.npz
+L2Chm5Alt2,L2,Chm,2,0,020,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.587e-06,L2Chm2.npz
+L2Chm5Alt3,L2,Chm,2,2,202,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.686e-06,L2Chm2.npz
+L2Chm5Default,L2,Chm,2,2,202,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.643e-05,L2Chm2.npz
+L2Chm7Alt1,L2,Chm,3,2,2020,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.979e-06,L2Chm3.npz
+L2Chm7Alt2,L2,Chm,3,0,0202,chm,,,2.003,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.361e-05,L2Chm3.npz
+L2Chm7Alt3,L2,Chm,3,0,0202,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 6.092e-06,L2Chm3.npz
+L2Chm7Alt4,L2,Chm,3,0,0202,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 8.429e-06,L2Chm3.npz
+L2Chm7Alt5,L2,Chm,3,2,2020,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.536e-05,L2Chm3.npz
+L2Chm7Default,L2,Chm,3,2,2020,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.204e-06,L2Chm3.npz
+L2Chm9Alt1,L2,Chm,4,0,02020,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.707e-06,L2Chm4.npz
+L2Chm9Alt2,L2,Chm,4,2,20202,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.518e-05,L2Chm4.npz
+L2Chm9Alt3,L2,Chm,4,2,20202,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 6.587e-06,L2Chm4.npz
+L2Chm9Alt4,L2,Chm,4,2,20202,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.192e-05,L2Chm4.npz
+L2Chm9Alt5,L2,Chm,4,2,20202,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.172e-05,L2Chm4.npz
+L2Chm9Alt6,L2,Chm,4,0,02020,chm,,,2.01,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.01)² s.t. b1=m,KKT 残差 2.249e-05,L2Chm4.npz
+L2Chm9Alt7,L2,Chm,4,0,02020,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.307e-05,L2Chm4.npz
+L2Chm9Alt8,L2,Chm,4,2,20202,chm,,,2.003,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.098e-05,L2Chm4.npz
+L2Chm9Default,L2,Chm,4,0,02020,chm,,,1.99,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 7.293e-06,L2Chm4.npz
+L2She11Alt1,L2,She,5,0,020202,she,5 7 11 13,5 7 11 13,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13)",5 7 11 13,L2She5.npz
+L2She11Alt2,L2,She,5,2,202020,she,5 7 11 13,5 7 11 13,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13)",5 7 11 13,L2She5.npz
+L2She11Alt3,L2,She,5,0,020202,she,5 7 11 13,5 7 11 13,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13)",5 7 11 13,L2She5.npz
+L2She11Default,L2,She,5,2,202020,she,5 7 11 13,5 7 11 13,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13)",5 7 11 13,L2She5.npz
+L2She13Alt1,L2,She,6,2,2020202,she,5 7 11 13 17,5 7 11 13 17,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17)",5 7 11 13 17,L2She6.npz
+L2She13Alt2,L2,She,6,2,2020202,she,5 7 11 13 17,5 7 11 13 17,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17)",5 7 11 13 17,L2She6.npz
+L2She13Alt3,L2,She,6,2,2020202,she,5 7 11 13 17,5 7 11 13 17,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17)",5 7 11 13 17,L2She6.npz
+L2She13Default,L2,She,6,2,2020202,she,5 7 11 13 17,5 7 11 13 17,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17)",5 7 11 13 17,L2She6.npz
+L2She15Alt1,L2,She,7,0,02020202,she,5 7 11 13 17 19,5 7 11 13 17 19,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19)",5 7 11 13 17 19,L2She7.npz
+L2She15Alt2,L2,She,7,0,02020202,she,5 7 11 13 17 19,5 7 11 13 17 19,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19)",5 7 11 13 17 19,L2She7.npz
+L2She15Alt3,L2,She,7,0,02020202,she,5 7 11 13 17 19,5 7 11 13 17 19,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19)",5 7 11 13 17 19,L2She7.npz
+L2She15Default,L2,She,7,0,02020202,she,5 7 11 13 17 19,5 7 11 13 17 19,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19)",5 7 11 13 17 19,L2She7.npz
+L2She17Alt1,L2,She,8,2,202020202,she,5 7 11 13 17 19 23,5 7 11 13 17 19 23,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23)",5 7 11 13 17 19 23,L2She8.npz
+L2She17Alt2,L2,She,8,0,020202020,she,5 7 11 13 17 19 23,5 7 11 13 17 19 23,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23)",5 7 11 13 17 19 23,L2She8.npz
+L2She17Alt3,L2,She,8,0,020202020,she,5 7 11 13 17 19 23,5 7 11 13 17 19 23,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23)",5 7 11 13 17 19 23,L2She8.npz
+L2She17Alt4,L2,She,8,0,020202020,she,5 7 11 13 17 19 23,5 7 11 13 17 19 23,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23)",5 7 11 13 17 19 23,L2She8.npz
+L2She17Alt5,L2,She,8,2,202020202,she,5 7 11 13 17 19 23,5 7 11 13 17 19 23,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23)",5 7 11 13 17 19 23,L2She8.npz
+L2She17Alt6,L2,She,8,2,202020202,she,5 7 11 13 17 19 23,5 7 11 13 17 19 23,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23)",5 7 11 13 17 19 23,L2She8.npz
+L2She17Default,L2,She,8,0,020202020,she,5 7 11 13 17 19 23,5 7 11 13 17 19 23,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23)",5 7 11 13 17 19 23,L2She8.npz
+L2She19Alt1,L2,She,9,0,0202020202,she,5 7 11 13 17 19 23 25,5 7 11 13 17 19 23 25,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23,25)",5 7 11 13 17 19 23 25,L2She9.npz
+L2She19Alt2,L2,She,9,2,2020202020,she,5 7 11 13 17 19 23 25,5 7 11 13 17 19 23 25,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23,25)",5 7 11 13 17 19 23 25,L2She9.npz
+L2She19Alt3,L2,She,9,2,2020202020,she,5 7 11 13 17 19 23 25,5 7 11 13 17 19 23 25,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23,25)",5 7 11 13 17 19 23 25,L2She9.npz
+L2She19Alt4,L2,She,9,0,0202020202,she,5 7 11 13 17 19 23 25,5 7 11 13 17 19 23 25,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23,25)",5 7 11 13 17 19 23 25,L2She9.npz
+L2She19Alt5,L2,She,9,0,0202020202,she,5 7 11 13 17 19 23 25,5 7 11 13 17 19 23 25,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23,25)",5 7 11 13 17 19 23 25,L2She9.npz
+L2She19Alt6,L2,She,9,0,0202020202,she,5 7 11 13 17 19 23 25,5 7 11 13 17 19 23 25,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23,25)",5 7 11 13 17 19 23 25,L2She9.npz
+L2She19Default,L2,She,9,2,2020202020,she,5 7 11 13 17 19 23 25,5 7 11 13 17 19 23 25,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23,25)",5 7 11 13 17 19 23 25,L2She9.npz
+L2She21Alt1,L2,She,10,2,20202020202,she,5 7 11 13 17 19 23 25 29,5 7 11 13 17 19 23 25 29,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23,25,29)",5 7 11 13 17 19 23 25 29,L2She10.npz
+L2She21Alt2,L2,She,10,2,20202020202,she,5 7 11 13 17 19 23 25 29,5 7 11 13 17 19 23 25 29,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23,25,29)",5 7 11 13 17 19 23 25 29,L2She10.npz
+L2She21Alt3,L2,She,10,2,20202020202,she,5 7 11 13 17 19 23 25 29,5 7 11 13 17 19 23 25 29,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23,25,29)",5 7 11 13 17 19 23 25 29,L2She10.npz
+L2She21Alt4,L2,She,10,2,20202020202,she,5 7 11 13 17 19 23 25 29,5 7 11 13 17 19 23 25 29,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23,25,29)",5 7 11 13 17 19 23 25 29,L2She10.npz
+L2She21Alt5,L2,She,10,2,20202020202,she,5 7 11 13 17 19 23 25 29,5 7 11 13 17 19 23 25 29,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23,25,29)",5 7 11 13 17 19 23 25 29,L2She10.npz
+L2She21Alt6,L2,She,10,2,20202020202,she,5 7 11 13 17 19 23 25 29,5 7 11 13 17 19 23 25 29,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23,25,29)",5 7 11 13 17 19 23 25 29,L2She10.npz
+L2She21Default,L2,She,10,2,20202020202,she,5 7 11 13 17 19 23 25 29,5 7 11 13 17 19 23 25 29,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23,25,29)",5 7 11 13 17 19 23 25 29,L2She10.npz
+L2She3Alt1,L2,She,1,0,02,she,,,,,,1,1,SHE: N=1，b1=m 唯一确定角度,,L2She1.npz
+L2She3Default,L2,She,1,2,20,she,,,,,,1,1,SHE: N=1，b1=m 唯一确定角度,,L2She1.npz
+L2She5Alt1,L2,She,2,0,020,she,,,,,,0,0,SHE: 仅 b1=m（无消谐方程，角度不唯一）,5,L2She2_free.npz
+L2She5Alt2,L2,She,2,2,202,she,5,5,,,,1,1,"SHE: b1=m, b_n=0 (n=5)",5,L2She2.npz
+L2She5Default,L2,She,2,0,020,she,7,7,,,,1,0,"SHE: b1=m, b_n=0 (n=7)",5,L2She2_e7.npz
+L2She7Alt1,L2,She,3,0,0202,she,5 7,5 7,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7)",5 7,L2She3.npz
+L2She7Default,L2,She,3,0,0202,she,5 7,5 7,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7)",5 7,L2She3.npz
+L2She9Alt1,L2,She,4,2,20202,she,5 7 11,5 7 11,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11)",5 7 11,L2She4.npz
+L2She9Alt2,L2,She,4,0,02020,she,5 7 11,5 7 11,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11)",5 7 11,L2She4.npz
+L2She9Alt3,L2,She,4,2,20202,she,5 7 11,5 7 11,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11)",5 7 11,L2She4.npz
+L2She9Default,L2,She,4,0,02020,she,5 7 11,5 7 11,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11)",5 7 11,L2She4.npz
+L3Chm11Alt1,L3,Chm,6,1,1212121,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.735e-05,L3Chm6.npz
+L3Chm11Alt10,L3,Chm,6,1,1212121,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.688e-05,L3Chm6.npz
+L3Chm11Alt2,L3,Chm,6,1,1212121,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 6.341e-05,L3Chm6.npz
+L3Chm11Alt3,L3,Chm,6,1,1212121,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.824e-05,L3Chm6.npz
+L3Chm11Alt4,L3,Chm,6,1,1212121,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.035e-05,L3Chm6.npz
+L3Chm11Alt5,L3,Chm,6,1,1212121,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.439e-04,L3Chm6.npz
+L3Chm11Alt6,L3,Chm,6,1,1212121,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.065e-04,L3Chm6.npz
+L3Chm11Alt7,L3,Chm,6,1,1212121,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 8.451e-05,L3Chm6.npz
+L3Chm11Alt8,L3,Chm,6,1,1212121,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 8.470e-05,L3Chm6.npz
+L3Chm11Alt9,L3,Chm,6,1,1212121,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 7.057e-05,L3Chm6.npz
+L3Chm11Default,L3,Chm,6,1,1212121,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.462e-05,L3Chm6.npz
+L3Chm13Alt1,L3,Chm,7,1,12121212,chm,,,1.991,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 1.513e-04,L3Chm7.npz
+L3Chm13Alt10,L3,Chm,7,1,12121212,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 7.308e-05,L3Chm7.npz
+L3Chm13Alt11,L3,Chm,7,1,12121212,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 8.873e-05,L3Chm7.npz
+L3Chm13Alt12,L3,Chm,7,1,12121212,chm,,,1.995,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 9.311e-05,L3Chm7.npz
+L3Chm13Alt13,L3,Chm,7,1,12121212,chm,,,2.005,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.184e-04,L3Chm7.npz
+L3Chm13Alt14,L3,Chm,7,1,12121212,chm,,,1.994,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 4.443e-05,L3Chm7.npz
+L3Chm13Alt2,L3,Chm,7,1,12121212,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.101e-05,L3Chm7.npz
+L3Chm13Alt3,L3,Chm,7,1,12121212,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 7.451e-05,L3Chm7.npz
+L3Chm13Alt4,L3,Chm,7,1,12121212,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.529e-04,L3Chm7.npz
+L3Chm13Alt5,L3,Chm,7,1,12121212,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.235e-05,L3Chm7.npz
+L3Chm13Alt6,L3,Chm,7,1,12121212,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 8.561e-05,L3Chm7.npz
+L3Chm13Alt7,L3,Chm,7,1,12121212,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 6.129e-05,L3Chm7.npz
+L3Chm13Alt8,L3,Chm,7,1,12121212,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 6.351e-05,L3Chm7.npz
+L3Chm13Alt9,L3,Chm,7,1,12121212,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.573e-04,L3Chm7.npz
+L3Chm13Default,L3,Chm,7,1,12121212,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 9.890e-05,L3Chm7.npz
+L3Chm15Alt1,L3,Chm,8,1,121212121,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.207e-05,L3Chm8.npz
+L3Chm15Alt10,L3,Chm,8,1,121212121,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.277e-04,L3Chm8.npz
+L3Chm15Alt11,L3,Chm,8,1,121212121,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 8.369e-05,L3Chm8.npz
+L3Chm15Alt12,L3,Chm,8,1,121212121,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.852e-04,L3Chm8.npz
+L3Chm15Alt13,L3,Chm,8,1,121212121,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.025e-04,L3Chm8.npz
+L3Chm15Alt14,L3,Chm,8,1,121212121,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.406e-04,L3Chm8.npz
+L3Chm15Alt15,L3,Chm,8,1,121212121,chm,,,1.995,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.796e-04,L3Chm8.npz
+L3Chm15Alt16,L3,Chm,8,1,121212121,chm,,,1.991,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 8.726e-05,L3Chm8.npz
+L3Chm15Alt17,L3,Chm,8,1,121212121,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 6.045e-05,L3Chm8.npz
+L3Chm15Alt2,L3,Chm,8,1,121212121,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.492e-05,L3Chm8.npz
+L3Chm15Alt3,L3,Chm,8,1,121212121,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 9.114e-05,L3Chm8.npz
+L3Chm15Alt4,L3,Chm,8,1,121212121,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 9.972e-05,L3Chm8.npz
+L3Chm15Alt5,L3,Chm,8,1,121212121,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 6.071e-05,L3Chm8.npz
+L3Chm15Alt6,L3,Chm,8,1,121212121,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.650e-04,L3Chm8.npz
+L3Chm15Alt7,L3,Chm,8,1,121212121,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 9.721e-05,L3Chm8.npz
+L3Chm15Alt8,L3,Chm,8,1,121212121,chm,,,2.004,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.665e-05,L3Chm8.npz
+L3Chm15Alt9,L3,Chm,8,1,121212121,chm,,,2.004,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 8.724e-05,L3Chm8.npz
+L3Chm15Default,L3,Chm,8,1,121212121,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.006e-04,L3Chm8.npz
+L3Chm17Alt1,L3,Chm,9,1,1212121212,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.014e-04,L3Chm9.npz
+L3Chm17Alt10,L3,Chm,9,1,1212121212,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.047e-04,L3Chm9.npz
+L3Chm17Alt11,L3,Chm,9,1,1212121212,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.151e-04,L3Chm9.npz
+L3Chm17Alt12,L3,Chm,9,1,1212121212,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.558e-04,L3Chm9.npz
+L3Chm17Alt13,L3,Chm,9,1,1212121212,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.280e-04,L3Chm9.npz
+L3Chm17Alt14,L3,Chm,9,1,1212121212,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.964e-04,L3Chm9.npz
+L3Chm17Alt15,L3,Chm,9,1,1212121212,chm,,,2.006,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.01)² s.t. b1=m,KKT 残差 1.133e-04,L3Chm9.npz
+L3Chm17Alt16,L3,Chm,9,1,1212121212,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.262e-04,L3Chm9.npz
+L3Chm17Alt17,L3,Chm,9,1,1212121212,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.180e-04,L3Chm9.npz
+L3Chm17Alt18,L3,Chm,9,1,1212121212,chm,,,1.983,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.98)² s.t. b1=m,KKT 残差 2.589e-04,L3Chm9.npz
+L3Chm17Alt19,L3,Chm,9,1,1212121212,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.284e-04,L3Chm9.npz
+L3Chm17Alt2,L3,Chm,9,1,1212121212,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 6.011e-05,L3Chm9.npz
+L3Chm17Alt3,L3,Chm,9,1,1212121212,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.275e-04,L3Chm9.npz
+L3Chm17Alt4,L3,Chm,9,1,1212121212,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 7.296e-05,L3Chm9.npz
+L3Chm17Alt5,L3,Chm,9,1,1212121212,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.682e-04,L3Chm9.npz
+L3Chm17Alt6,L3,Chm,9,1,1212121212,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.757e-04,L3Chm9.npz
+L3Chm17Alt7,L3,Chm,9,1,1212121212,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.265e-04,L3Chm9.npz
+L3Chm17Alt8,L3,Chm,9,1,1212121212,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.000e-04,L3Chm9.npz
+L3Chm17Alt9,L3,Chm,9,1,1212121212,chm,,,2.003,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.022e-04,L3Chm9.npz
+L3Chm17Default,L3,Chm,9,1,1212121212,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.674e-04,L3Chm9.npz
+L3Chm19Alt1,L3,Chm,10,1,12121212121,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 8.148e-05,L3Chm10.npz
+L3Chm19Alt10,L3,Chm,10,1,12121212121,chm,,,1.992,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 1.618e-04,L3Chm10.npz
+L3Chm19Alt11,L3,Chm,10,1,12121212121,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.588e-04,L3Chm10.npz
+L3Chm19Alt12,L3,Chm,10,1,12121212121,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 8.449e-05,L3Chm10.npz
+L3Chm19Alt13,L3,Chm,10,1,12121212121,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.987e-04,L3Chm10.npz
+L3Chm19Alt14,L3,Chm,10,1,12121212121,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.455e-04,L3Chm10.npz
+L3Chm19Alt15,L3,Chm,10,1,12121212121,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.326e-04,L3Chm10.npz
+L3Chm19Alt16,L3,Chm,10,1,12121212121,chm,,,1.99,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 8.864e-05,L3Chm10.npz
+L3Chm19Alt17,L3,Chm,10,1,12121212121,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.649e-04,L3Chm10.npz
+L3Chm19Alt18,L3,Chm,10,1,12121212121,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 8.158e-05,L3Chm10.npz
+L3Chm19Alt19,L3,Chm,10,1,12121212121,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.653e-04,L3Chm10.npz
+L3Chm19Alt2,L3,Chm,10,1,12121212121,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.311e-04,L3Chm10.npz
+L3Chm19Alt20,L3,Chm,10,1,12121212121,chm,,,1.995,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.576e-04,L3Chm10.npz
+L3Chm19Alt21,L3,Chm,10,1,12121212121,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.006e-04,L3Chm10.npz
+L3Chm19Alt22,L3,Chm,10,1,12121212121,chm,,,1.992,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 5.283e-04,L3Chm10.npz
+L3Chm19Alt23,L3,Chm,10,1,12121212121,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.073e-04,L3Chm10.npz
+L3Chm19Alt24,L3,Chm,10,1,12121212121,chm,,,1.986,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 2.205e-04,L3Chm10.npz
+L3Chm19Alt25,L3,Chm,10,1,12121212121,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.067e-04,L3Chm10.npz
+L3Chm19Alt3,L3,Chm,10,1,12121212121,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.310e-04,L3Chm10.npz
+L3Chm19Alt4,L3,Chm,10,1,12121212121,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.343e-04,L3Chm10.npz
+L3Chm19Alt5,L3,Chm,10,1,12121212121,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.644e-04,L3Chm10.npz
+L3Chm19Alt6,L3,Chm,10,1,12121212121,chm,,,1.995,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.382e-04,L3Chm10.npz
+L3Chm19Alt7,L3,Chm,10,1,12121212121,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.200e-04,L3Chm10.npz
+L3Chm19Alt8,L3,Chm,10,1,12121212121,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.395e-04,L3Chm10.npz
+L3Chm19Alt9,L3,Chm,10,1,12121212121,chm,,,1.995,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.886e-04,L3Chm10.npz
+L3Chm19Default,L3,Chm,10,1,12121212121,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.767e-04,L3Chm10.npz
+L3Chm1Default,L3,Chm,1,1,12,chm,,,2.0,,,0,1,CHM: N=1 时仅 b1=m，目标不可辨识,N=1，λ 可吸收任意目标梯度,L3Chm1.npz
+L3Chm21Alt1,L3,Chm,11,1,121212121212,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.207e-04,L3Chm11.npz
+L3Chm21Alt10,L3,Chm,11,1,121212121212,chm,,,2.004,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.615e-04,L3Chm11.npz
+L3Chm21Alt11,L3,Chm,11,1,121212121212,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 9.631e-05,L3Chm11.npz
+L3Chm21Alt12,L3,Chm,11,1,121212121212,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 9.629e-05,L3Chm11.npz
+L3Chm21Alt13,L3,Chm,11,1,121212121212,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.969e-04,L3Chm11.npz
+L3Chm21Alt14,L3,Chm,11,1,121212121212,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.907e-04,L3Chm11.npz
+L3Chm21Alt15,L3,Chm,11,1,121212121212,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.413e-04,L3Chm11.npz
+L3Chm21Alt16,L3,Chm,11,1,121212121212,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.517e-04,L3Chm11.npz
+L3Chm21Alt17,L3,Chm,11,1,121212121212,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.734e-04,L3Chm11.npz
+L3Chm21Alt18,L3,Chm,11,1,121212121212,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.587e-04,L3Chm11.npz
+L3Chm21Alt19,L3,Chm,11,1,121212121212,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 4.021e-04,L3Chm11.npz
+L3Chm21Alt2,L3,Chm,11,1,121212121212,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.446e-04,L3Chm11.npz
+L3Chm21Alt20,L3,Chm,11,1,121212121212,chm,,,1.994,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 5.581e-04,L3Chm11.npz
+L3Chm21Alt21,L3,Chm,11,1,121212121212,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.643e-04,L3Chm11.npz
+L3Chm21Alt22,L3,Chm,11,1,121212121212,chm,,,1.993,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 2.821e-04,L3Chm11.npz
+L3Chm21Alt3,L3,Chm,11,1,121212121212,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.003e-04,L3Chm11.npz
+L3Chm21Alt4,L3,Chm,11,1,121212121212,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.171e-04,L3Chm11.npz
+L3Chm21Alt5,L3,Chm,11,1,121212121212,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.254e-04,L3Chm11.npz
+L3Chm21Alt6,L3,Chm,11,1,121212121212,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.518e-04,L3Chm11.npz
+L3Chm21Alt7,L3,Chm,11,1,121212121212,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.518e-04,L3Chm11.npz
+L3Chm21Alt8,L3,Chm,11,1,121212121212,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.166e-04,L3Chm11.npz
+L3Chm21Alt9,L3,Chm,11,1,121212121212,chm,,,2.003,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.686e-04,L3Chm11.npz
+L3Chm21Default,L3,Chm,11,1,121212121212,chm,,,1.997,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.664e-04,L3Chm11.npz
+L3Chm3Alt1,L3,Chm,2,1,121,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 7.619e-07,L3Chm2.npz
+L3Chm3Alt2,L3,Chm,2,1,121,chm,,,2.006,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.01)² s.t. b1=m,KKT 残差 6.743e-08,L3Chm2.npz
+L3Chm3Default,L3,Chm,2,1,121,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.046e-07,L3Chm2.npz
+L3Chm5Alt1,L3,Chm,3,1,1212,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.370e-05,L3Chm3.npz
+L3Chm5Alt2,L3,Chm,3,1,1212,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.984e-06,L3Chm3.npz
+L3Chm5Alt3,L3,Chm,3,1,1212,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.302e-05,L3Chm3.npz
+L3Chm5Alt4,L3,Chm,3,1,1212,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.242e-05,L3Chm3.npz
+L3Chm5Default,L3,Chm,3,1,1212,chm,,,2.0,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 8.366e-06,L3Chm3.npz
+L3Chm7Alt1,L3,Chm,4,1,12121,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.191e-05,L3Chm4.npz
+L3Chm7Alt2,L3,Chm,4,1,12121,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.975e-05,L3Chm4.npz
+L3Chm7Alt3,L3,Chm,4,1,12121,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.109e-05,L3Chm4.npz
+L3Chm7Alt4,L3,Chm,4,1,12121,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.267e-05,L3Chm4.npz
+L3Chm7Alt5,L3,Chm,4,1,12121,chm,,,1.998,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.107e-05,L3Chm4.npz
+L3Chm7Alt6,L3,Chm,4,1,12121,chm,,,1.999,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.707e-05,L3Chm4.npz
+L3Chm7Default,L3,Chm,4,1,12121,chm,,,1.991,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^1.99)² s.t. b1=m,KKT 残差 3.704e-05,L3Chm4.npz
+L3Chm9Alt1,L3,Chm,5,1,121212,chm,,,2.004,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 9.450e-05,L3Chm5.npz
+L3Chm9Alt2,L3,Chm,5,1,121212,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 2.686e-05,L3Chm5.npz
+L3Chm9Alt3,L3,Chm,5,1,121212,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 8.381e-05,L3Chm5.npz
+L3Chm9Alt4,L3,Chm,5,1,121212,chm,,,2.007,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.01)² s.t. b1=m,KKT 残差 9.482e-05,L3Chm5.npz
+L3Chm9Alt5,L3,Chm,5,1,121212,chm,,,2.002,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.449e-05,L3Chm5.npz
+L3Chm9Alt6,L3,Chm,5,1,121212,chm,,,2.001,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 5.206e-05,L3Chm5.npz
+L3Chm9Alt7,L3,Chm,5,1,121212,chm,,,1.996,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 3.738e-05,L3Chm5.npz
+L3Chm9Default,L3,Chm,5,1,121212,chm,,,2.003,non3,801,1,1,CHM: min Σ_(3∤n≥5) (b_n/n^2.00)² s.t. b1=m,KKT 残差 1.396e-04,L3Chm5.npz
+L3She11Alt1,L3,She,6,1,1212121,she,5 7 11 13 17,5 7 11 13 17,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17)",5 7 11 13 17,L3She6.npz
+L3She11Default,L3,She,6,1,1212121,she,5 7 11 13 17,5 7 11 13 17,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17)",5 7 11 13 17,L3She6.npz
+L3She13Default,L3,She,7,1,12121212,she,5 7 11 13 17 19,5 7 11 13 17 19,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19)",5 7 11 13 17 19,L3She7.npz
+L3She15Default,L3,She,8,1,121212121,she,5 7 11 13 17 19 23,5 7 11 13 17 19 23,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23)",5 7 11 13 17 19 23,L3She8.npz
+L3She17Default,L3,She,9,1,1212121212,she,5 7 11 13 17 19 23 25,5 7 11 13 17 19 23 25,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23,25)",5 7 11 13 17 19 23 25,L3She9.npz
+L3She19Default,L3,She,10,1,12121212121,she,5 7 11 13 17 19 23 25 29,5 7 11 13 17 19 23 25 29,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23,25,29)",5 7 11 13 17 19 23 25 29,L3She10.npz
+L3She1Default,L3,She,1,1,12,she,,,,,,1,1,SHE: N=1，b1=m 唯一确定角度,,L3She1.npz
+L3She21Default,L3,She,11,1,121212121212,she,5 7 11 13 17 19 23 25 29 31,5 7 11 13 17 19 23 25 29 31,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13,17,19,23,25,29,31)",5 7 11 13 17 19 23 25 29 31,L3She11.npz
+L3She3Alt1,L3,She,2,1,121,she,5,5 25 35 55 65 85 95 115,,,,1,1,"SHE: b1=m, b_n=0 (n=5)；连带消去 25,35,55,65,85,95,115 次（非独立方程）","5；检测到的全部零谐波=5,25,35,55,65,85,95,115",L3She2.npz
+L3She3Default,L3,She,2,1,121,she,5,5 25 35 55 65 85 95 115,,,,1,1,"SHE: b1=m, b_n=0 (n=5)；连带消去 25,35,55,65,85,95,115 次（非独立方程）","5；检测到的全部零谐波=5,25,35,55,65,85,95,115",L3She2.npz
+L3She5Default,L3,She,3,1,1212,she,5 7,5 7,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7)",5 7,L3She3.npz
+L3She7Default,L3,She,4,1,12121,she,5 7 11,5 7 11,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11)",5 7 11,L3She4.npz
+L3She9Default,L3,She,5,1,121212,she,5 7 11 13,5 7 11 13,,,,1,1,"SHE: b1=m, b_n=0 (n=5,7,11,13)",5 7 11 13,L3She5.npz

@@ -1,0 +1,10 @@
+{
+ "anchors": 191,
+ "roots_found": 978,
+ "roots_covered": 674,
+ "roots_uncovered": 303,
+ "uncovered_with_branch": 298,
+ "saturated_anchors": 113,
+ "coverage_fraction": 0.689161554192229,
+ "families": 44
+}

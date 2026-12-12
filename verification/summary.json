@@ -1,0 +1,275 @@
+{
+ "summary": {
+  "total_solutions": 2044,
+  "total_families": 44,
+  "reproduced": 412,
+  "novel": 1632,
+  "augmented": 874
+ },
+ "families": [
+  {
+   "family": "L2Chm11",
+   "n_branch": 57,
+   "reproduced": 12,
+   "novel": 45
+  },
+  {
+   "family": "L2Chm13",
+   "n_branch": 95,
+   "reproduced": 15,
+   "novel": 80
+  },
+  {
+   "family": "L2Chm15",
+   "n_branch": 131,
+   "reproduced": 26,
+   "novel": 105
+  },
+  {
+   "family": "L2Chm17",
+   "n_branch": 135,
+   "reproduced": 12,
+   "novel": 123
+  },
+  {
+   "family": "L2Chm19",
+   "n_branch": 118,
+   "reproduced": 14,
+   "novel": 104
+  },
+  {
+   "family": "L2Chm21",
+   "n_branch": 81,
+   "reproduced": 16,
+   "novel": 65
+  },
+  {
+   "family": "L2Chm23",
+   "n_branch": 51,
+   "reproduced": 14,
+   "novel": 37
+  },
+  {
+   "family": "L2Chm25",
+   "n_branch": 38,
+   "reproduced": 19,
+   "novel": 19
+  },
+  {
+   "family": "L2Chm3",
+   "n_branch": 6,
+   "reproduced": 4,
+   "novel": 2
+  },
+  {
+   "family": "L2Chm5",
+   "n_branch": 10,
+   "reproduced": 3,
+   "novel": 7
+  },
+  {
+   "family": "L2Chm7",
+   "n_branch": 16,
+   "reproduced": 5,
+   "novel": 11
+  },
+  {
+   "family": "L2Chm9",
+   "n_branch": 31,
+   "reproduced": 9,
+   "novel": 22
+  },
+  {
+   "family": "L2She11",
+   "n_branch": 44,
+   "reproduced": 4,
+   "novel": 40
+  },
+  {
+   "family": "L2She13",
+   "n_branch": 46,
+   "reproduced": 4,
+   "novel": 42
+  },
+  {
+   "family": "L2She15",
+   "n_branch": 8,
+   "reproduced": 4,
+   "novel": 4
+  },
+  {
+   "family": "L2She17",
+   "n_branch": 16,
+   "reproduced": 7,
+   "novel": 9
+  },
+  {
+   "family": "L2She19",
+   "n_branch": 15,
+   "reproduced": 7,
+   "novel": 8
+  },
+  {
+   "family": "L2She21",
+   "n_branch": 15,
+   "reproduced": 7,
+   "novel": 8
+  },
+  {
+   "family": "L2She3",
+   "n_branch": 6,
+   "reproduced": 4,
+   "novel": 2
+  },
+  {
+   "family": "L2She5",
+   "n_branch": 13,
+   "reproduced": 1,
+   "novel": 12
+  },
+  {
+   "family": "L2She7",
+   "n_branch": 6,
+   "reproduced": 2,
+   "novel": 4
+  },
+  {
+   "family": "L2She9",
+   "n_branch": 53,
+   "reproduced": 4,
+   "novel": 49
+  },
+  {
+   "family": "L3Chm1",
+   "n_branch": 3,
+   "reproduced": 2,
+   "novel": 1
+  },
+  {
+   "family": "L3Chm11",
+   "n_branch": 94,
+   "reproduced": 15,
+   "novel": 79
+  },
+  {
+   "family": "L3Chm13",
+   "n_branch": 123,
+   "reproduced": 22,
+   "novel": 101
+  },
+  {
+   "family": "L3Chm15",
+   "n_branch": 118,
+   "reproduced": 29,
+   "novel": 89
+  },
+  {
+   "family": "L3Chm17",
+   "n_branch": 116,
+   "reproduced": 31,
+   "novel": 85
+  },
+  {
+   "family": "L3Chm19",
+   "n_branch": 84,
+   "reproduced": 36,
+   "novel": 48
+  },
+  {
+   "family": "L3Chm21",
+   "n_branch": 76,
+   "reproduced": 43,
+   "novel": 33
+  },
+  {
+   "family": "L3Chm3",
+   "n_branch": 8,
+   "reproduced": 2,
+   "novel": 6
+  },
+  {
+   "family": "L3Chm5",
+   "n_branch": 18,
+   "reproduced": 6,
+   "novel": 12
+  },
+  {
+   "family": "L3Chm7",
+   "n_branch": 35,
+   "reproduced": 7,
+   "novel": 28
+  },
+  {
+   "family": "L3Chm9",
+   "n_branch": 66,
+   "reproduced": 11,
+   "novel": 55
+  },
+  {
+   "family": "L3She1",
+   "n_branch": 3,
+   "reproduced": 2,
+   "novel": 1
+  },
+  {
+   "family": "L3She11",
+   "n_branch": 63,
+   "reproduced": 2,
+   "novel": 61
+  },
+  {
+   "family": "L3She13",
+   "n_branch": 11,
+   "reproduced": 1,
+   "novel": 10
+  },
+  {
+   "family": "L3She15",
+   "n_branch": 17,
+   "reproduced": 1,
+   "novel": 16
+  },
+  {
+   "family": "L3She17",
+   "n_branch": 14,
+   "reproduced": 1,
+   "novel": 13
+  },
+  {
+   "family": "L3She19",
+   "n_branch": 18,
+   "reproduced": 1,
+   "novel": 17
+  },
+  {
+   "family": "L3She21",
+   "n_branch": 12,
+   "reproduced": 2,
+   "novel": 10
+  },
+  {
+   "family": "L3She3",
+   "n_branch": 11,
+   "reproduced": 2,
+   "novel": 9
+  },
+  {
+   "family": "L3She5",
+   "n_branch": 30,
+   "reproduced": 1,
+   "novel": 29
+  },
+  {
+   "family": "L3She7",
+   "n_branch": 62,
+   "reproduced": 1,
+   "novel": 61
+  },
+  {
+   "family": "L3She9",
+   "n_branch": 71,
+   "reproduced": 1,
+   "novel": 70
+  }
+ ]
+}

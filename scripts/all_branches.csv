@@ -1,0 +1,1260 @@
+﻿family,branch,topology,method,N_angles,pulse_K,start_level,states,condition,m_lo,m_hi,n_points,source,covered_by_tables,table_files
+L2Chm1,0,L2,Chm,1,3,2,2 0,CHM q=2,0.022,1.273,1252,multistart,yes,L2Chm3Alt2;L2Chm3Default
+L2Chm1,1,L2,Chm,1,3,0,0 2,CHM q=2,0.022,1.273,1252,multistart,yes,L2Chm3Alt1;L2Chm3Default
+L2Chm2,0,L2,Chm,2,5,2,2 0 2,CHM q=2,0.022,1.273,1252,multistart,,
+L2Chm2,1,L2,Chm,2,5,2,2 0 2,CHM q=2,0.022,1.271,1250,multistart,yes,L2Chm5Alt1;L2Chm5Default
+L2Chm2,2,L2,Chm,2,5,2,2 0 2,CHM q=2,0.022,1.27,1249,multistart,yes,L2Chm5Alt3;L2Chm5Default
+L2Chm2,3,L2,Chm,2,5,0,0 2 0,CHM q=2,0.063,1.243,1181,multistart,yes,L2Chm5Alt2;L2Chm5Default
+L2Chm2,4,L2,Chm,2,5,0,0 2 0,CHM q=2,0.022,0.931,910,multistart,,
+L2Chm3,0,L2,Chm,3,7,2,2 0 2 0,CHM q=2,0.021,1.272,1252,table,yes,L2Chm7Alt5;L2Chm7Default
+L2Chm3,1,L2,Chm,3,7,2,2 0 2 0,CHM q=2,0.022,1.126,1105,multistart,,
+L2Chm3,2,L2,Chm,3,7,2,2 0 2 0,CHM q=2,0.176,1.231,1056,table,yes,L2Chm7Alt1;L2Chm7Default
+L2Chm3,3,L2,Chm,3,7,0,0 2 0 2,CHM q=2,0.022,1.238,1217,multistart,yes,L2Chm7Alt2;L2Chm7Alt4
+L2Chm3,4,L2,Chm,3,7,0,0 2 0 2,CHM q=2,0.022,1.235,1214,multistart,,
+L2Chm3,5,L2,Chm,3,7,0,0 2 0 2,CHM q=2,0.06,1.238,1179,multistart,yes,L2Chm7Alt3;L2Chm7Default
+L2Chm3,6,L2,Chm,3,7,0,0 2 0 2,CHM q=2,0.335,1.269,935,table,yes,L2Chm7Alt2;L2Chm7Default
+L2Chm3,7,L2,Chm,3,7,0,0 2 0 2,CHM q=2,0.335,1.235,901,multistart,,
+L2Chm4,0,L2,Chm,4,9,2,2 0 2 0 2,CHM q=2,0.022,1.243,1222,multistart,yes,L2Chm9Alt8;L2Chm9Default
+L2Chm4,1,L2,Chm,4,9,2,2 0 2 0 2,CHM q=2,0.022,1.225,1204,multistart,yes,L2Chm9Alt2;L2Chm9Alt4
+L2Chm4,2,L2,Chm,4,9,2,2 0 2 0 2,CHM q=2,0.022,1.038,1017,multistart,,
+L2Chm4,3,L2,Chm,4,9,2,2 0 2 0 2,CHM q=2,0.232,1.227,996,table,yes,L2Chm9Alt3;L2Chm9Default
+L2Chm4,4,L2,Chm,4,9,2,2 0 2 0 2,CHM q=2,0.022,0.92,895,multistart,yes,L2Chm9Alt5
+L2Chm4,5,L2,Chm,4,9,2,2 0 2 0 2,CHM q=2,0.495,1.222,728,multistart,,
+L2Chm4,6,L2,Chm,4,9,2,2 0 2 0 2,CHM q=2,0.787,1.267,481,multistart,yes,L2Chm9Alt2;L2Chm9Default
+L2Chm4,7,L2,Chm,4,9,2,2 0 2 0 2,CHM q=2,0.787,1.223,437,multistart,,
+L2Chm4,8,L2,Chm,4,9,2,2 0 2 0 2,CHM q=2,0.916,1.223,308,multistart,yes,L2Chm9Alt5
+L2Chm4,9,L2,Chm,4,9,2,2 0 2 0 2,CHM q=2,0.973,1.22,248,multistart,,
+L2Chm4,10,L2,Chm,4,9,2,2 0 2 0 2,CHM q=2,0.973,1.038,66,multistart,,
+L2Chm4,11,L2,Chm,4,9,0,0 2 0 2 0,CHM q=2,0.022,1.234,1213,multistart,yes,L2Chm9Alt6;L2Chm9Default
+L2Chm4,12,L2,Chm,4,9,0,0 2 0 2 0,CHM q=2,0.023,1.187,1158,multistart,yes,L2Chm9Alt7
+L2Chm4,13,L2,Chm,4,9,0,0 2 0 2 0,CHM q=2,0.022,1.165,1144,multistart,,
+L2Chm4,14,L2,Chm,4,9,0,0 2 0 2 0,CHM q=2,0.29,1.226,937,table,yes,L2Chm9Alt1
+L2Chm4,15,L2,Chm,4,9,0,0 2 0 2 0,CHM q=2,0.862,1.163,302,multistart,,
+L2Chm5,0,L2,Chm,5,11,2,2 0 2 0 2 0,CHM q=2,0.022,1.221,1059,table,yes,L2Chm11Alt5;L2Chm11Default
+L2Chm5,1,L2,Chm,5,11,2,2 0 2 0 2 0,CHM q=2,0.02,1.185,1165,table,yes,L2Chm11Alt6;L2Chm11Default
+L2Chm5,2,L2,Chm,5,11,2,2 0 2 0 2 0,CHM q=2,0.022,1.184,1161,multistart,yes,L2Chm11Alt7
+L2Chm5,3,L2,Chm,5,11,2,2 0 2 0 2 0,CHM q=2,0.035,1.175,1105,multistart,,
+L2Chm5,4,L2,Chm,5,11,2,2 0 2 0 2 0,CHM q=2,0.042,1.172,1131,multistart,,
+L2Chm5,5,L2,Chm,5,11,2,2 0 2 0 2 0,CHM q=2,0.021,1.03,1010,table,yes,L2Chm11Alt11;L2Chm11Alt12;L2Chm11Default
+L2Chm5,6,L2,Chm,5,11,2,2 0 2 0 2 0,CHM q=2,0.022,1.012,991,multistart,,
+L2Chm5,7,L2,Chm,5,11,2,2 0 2 0 2 0,CHM q=2,0.022,0.92,899,multistart,,
+L2Chm5,8,L2,Chm,5,11,2,2 0 2 0 2 0,CHM q=2,0.708,1.222,515,table,yes,L2Chm11Alt1
+L2Chm5,9,L2,Chm,5,11,2,2 0 2 0 2 0,CHM q=2,1.005,1.178,174,multistart,,
+L2Chm5,10,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,0.02,1.218,1160,table,yes,L2Chm11Alt2;L2Chm11Alt4
+L2Chm5,11,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,0.024,1.213,1143,multistart,,
+L2Chm5,12,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,0.022,1.201,1180,multistart,,
+L2Chm5,13,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,0.056,1.217,1159,multistart,,
+L2Chm5,14,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,0.022,1.162,1141,multistart,yes,L2Chm11Alt9;L2Chm11Default
+L2Chm5,15,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,0.022,1.142,1121,multistart,,
+L2Chm5,16,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,0.023,1.115,1092,multistart,,
+L2Chm5,17,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,0.023,1.112,1081,multistart,yes,L2Chm11Alt8
+L2Chm5,18,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,0.022,1.088,1067,multistart,yes,L2Chm11Alt10
+L2Chm5,19,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,0.358,1.213,856,multistart,,
+L2Chm5,20,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,0.391,1.22,830,multistart,yes,L2Chm11Alt3;L2Chm11Default
+L2Chm5,21,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,0.022,0.815,791,multistart,,
+L2Chm5,22,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,0.022,0.815,794,multistart,,
+L2Chm5,23,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,0.739,1.217,479,multistart,,
+L2Chm5,24,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,0.928,1.219,292,multistart,yes,L2Chm11Alt2
+L2Chm5,25,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,0.928,1.219,292,multistart,,
+L2Chm5,26,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,1.03,1.174,145,multistart,,
+L2Chm5,27,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,1.102,1.214,113,table,yes,L2Chm11Alt8
+L2Chm5,28,L2,Chm,5,11,0,0 2 0 2 0 2,CHM q=2,1.125,1.211,87,multistart,,
+L2Chm6,0,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.022,1.19,1169,multistart,,
+L2Chm6,1,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.02,1.184,1165,table,yes,L2Chm13Alt9
+L2Chm6,2,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.021,1.168,1148,table,yes,L2Chm13Alt8;L2Chm13Default
+L2Chm6,3,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.022,1.166,1145,multistart,yes,L2Chm13Alt7
+L2Chm6,4,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.022,1.148,1127,multistart,,
+L2Chm6,5,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.042,1.146,1104,multistart,,
+L2Chm6,6,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.057,1.175,1119,multistart,,
+L2Chm6,7,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.057,1.174,1118,multistart,,
+L2Chm6,8,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.089,1.181,1071,multistart,,
+L2Chm6,9,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.022,1.133,1112,multistart,,
+L2Chm6,10,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.022,1.133,1112,multistart,yes,L2Chm13Alt10
+L2Chm6,11,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.082,1.148,975,multistart,,
+L2Chm6,12,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.022,1.075,1053,multistart,,
+L2Chm6,13,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.109,1.01,902,multistart,,
+L2Chm6,14,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.214,1.191,978,table,yes,L2Chm13Alt13
+L2Chm6,15,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.276,1.211,936,multistart,yes,L2Chm13Alt2
+L2Chm6,16,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.276,1.208,932,multistart,,
+L2Chm6,17,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.286,1.214,929,multistart,,
+L2Chm6,18,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.264,1.169,906,multistart,,
+L2Chm6,19,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.286,1.161,876,multistart,,
+L2Chm6,20,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.022,0.83,809,multistart,,
+L2Chm6,21,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.283,1.073,786,multistart,yes,L2Chm13Alt4
+L2Chm6,22,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.843,1.213,371,multistart,,
+L2Chm6,23,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.848,1.218,371,table,yes,L2Chm13Alt3;L2Chm13Default
+L2Chm6,24,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.022,0.357,336,multistart,,
+L2Chm6,25,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.022,0.357,336,multistart,,
+L2Chm6,26,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,1.0,1.258,259,multistart,yes,L2Chm13Alt2
+L2Chm6,27,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.809,1.01,202,multistart,,
+L2Chm6,28,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,1.0,1.211,212,multistart,,
+L2Chm6,29,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,1.069,1.213,145,table,yes,L2Chm13Alt4
+L2Chm6,30,L2,Chm,6,13,2,2 0 2 0 2 0 2,CHM q=2,0.027,0.161,118,multistart,,
+L2Chm6,31,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.02,1.181,1161,table,yes,L2Chm13Alt11
+L2Chm6,32,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.063,1.186,1124,multistart,yes,L2Chm13Alt6;L2Chm13Default
+L2Chm6,33,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.022,1.146,1123,multistart,,
+L2Chm6,34,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.076,1.187,1065,multistart,yes,L2Chm13Alt5
+L2Chm6,35,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.022,1.148,1127,multistart,yes,L2Chm13Alt12;L2Chm13Default
+L2Chm6,36,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.022,1.142,1121,multistart,,
+L2Chm6,37,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.081,1.175,1095,multistart,,
+L2Chm6,38,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.022,1.112,1089,multistart,,
+L2Chm6,39,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.024,1.081,1055,multistart,,
+L2Chm6,40,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.159,1.181,995,multistart,,
+L2Chm6,41,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.157,1.175,962,multistart,,
+L2Chm6,42,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.197,1.215,975,table,,
+L2Chm6,43,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.208,1.181,922,multistart,,
+L2Chm6,44,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.063,1.018,956,multistart,,
+L2Chm6,45,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.785,1.22,436,table,yes,L2Chm13Alt1
+L2Chm6,46,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.022,0.35,329,multistart,,
+L2Chm6,47,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.022,0.35,329,multistart,,
+L2Chm6,48,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.022,0.315,282,multistart,,
+L2Chm6,49,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.069,0.345,97,multistart,,
+L2Chm6,50,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,1.062,1.185,124,multistart,,
+L2Chm6,51,L2,Chm,6,13,0,0 2 0 2 0 2 0,CHM q=2,0.028,0.11,45,multistart,,
+L2Chm7,0,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.022,1.177,1156,multistart,yes,L2Chm15Alt15
+L2Chm7,1,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.021,1.162,1142,table,yes,L2Chm15Alt14;L2Chm15Default
+L2Chm7,2,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.022,1.16,1138,table,yes,L2Chm15Alt23
+L2Chm7,3,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.022,1.158,1137,multistart,yes,L2Chm15Alt16
+L2Chm7,4,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.022,1.148,1126,multistart,,
+L2Chm7,5,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.021,1.132,1112,table,yes,L2Chm15Alt18
+L2Chm7,6,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.022,1.127,1106,multistart,,
+L2Chm7,7,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.022,1.109,1053,multistart,,
+L2Chm7,8,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.105,1.181,1065,multistart,yes,L2Chm15Alt7
+L2Chm7,9,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.127,1.177,1051,multistart,,
+L2Chm7,10,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.022,1.057,1032,multistart,,
+L2Chm7,11,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.115,1.132,1018,multistart,,
+L2Chm7,12,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.288,1.187,900,table,yes,L2Chm15Alt6
+L2Chm7,13,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.319,1.189,844,multistart,yes,L2Chm15Alt8
+L2Chm7,14,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.318,1.178,845,multistart,,
+L2Chm7,15,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.232,1.068,837,multistart,,
+L2Chm7,16,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.37,1.169,800,multistart,,
+L2Chm7,17,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.528,1.178,651,multistart,,
+L2Chm7,18,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.779,1.177,399,multistart,,
+L2Chm7,19,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.029,0.355,319,multistart,,
+L2Chm7,20,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.898,1.208,311,table,yes,L2Chm15Alt5
+L2Chm7,21,L2,Chm,7,15,2,2 0 2 0 2 0 2 0,CHM q=2,0.991,1.217,227,table,yes,L2Chm15Alt2
+L2Chm7,22,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.02,1.169,1150,table,yes,L2Chm15Alt11
+L2Chm7,23,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.061,1.184,1124,table,yes,L2Chm15Alt13
+L2Chm7,24,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.06,1.174,1115,table,yes,L2Chm15Alt12;L2Chm15Default
+L2Chm7,25,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.057,1.172,991,multistart,,
+L2Chm7,26,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.022,1.144,1122,multistart,,
+L2Chm7,27,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.02,1.14,1121,table,yes,L2Chm15Alt22;L2Chm15Default
+L2Chm7,28,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.076,1.169,1049,multistart,yes,L2Chm15Alt9
+L2Chm7,29,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.07,1.169,1044,table,yes,L2Chm15Alt9
+L2Chm7,30,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.022,1.129,1044,multistart,,
+L2Chm7,31,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.03,1.11,1059,table,yes,L2Chm15Alt21
+L2Chm7,32,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.025,1.111,1076,multistart,,
+L2Chm7,33,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.133,1.156,1024,multistart,,
+L2Chm7,34,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.145,1.159,1015,multistart,,
+L2Chm7,35,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.259,1.174,916,multistart,,
+L2Chm7,36,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.022,0.983,962,multistart,yes,L2Chm15Alt19
+L2Chm7,37,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.259,1.097,839,multistart,,
+L2Chm7,38,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.021,0.918,898,table,yes,L2Chm15Alt17
+L2Chm7,39,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.234,1.129,896,table,yes,L2Chm15Alt20
+L2Chm7,40,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.324,1.199,876,multistart,,
+L2Chm7,41,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.324,1.182,857,multistart,,
+L2Chm7,42,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.4,1.175,776,multistart,,
+L2Chm7,43,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.037,0.761,591,multistart,,
+L2Chm7,44,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.616,1.206,591,table,yes,L2Chm15Alt4
+L2Chm7,45,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.616,1.207,592,multistart,,
+L2Chm7,46,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.46,1.184,725,multistart,,
+L2Chm7,47,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.454,1.175,722,table,yes,L2Chm15Alt10
+L2Chm7,48,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.456,1.098,643,multistart,,
+L2Chm7,49,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.585,1.145,561,multistart,,
+L2Chm7,50,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.613,1.034,361,multistart,,
+L2Chm7,51,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.022,0.378,340,multistart,,
+L2Chm7,52,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.925,1.213,289,table,yes,L2Chm15Alt3
+L2Chm7,53,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.901,1.156,254,table,yes,L2Chm15Alt17
+L2Chm7,54,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.13,0.29,161,multistart,,
+L2Chm7,55,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,0.787,0.863,77,multistart,,
+L2Chm7,56,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,1.038,1.066,29,table,,
+L2Chm7,57,L2,Chm,7,15,0,0 2 0 2 0 2 0 2,CHM q=2,1.198,1.22,23,table,yes,L2Chm15Alt1
+L2Chm8,0,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.022,1.159,1138,multistart,,
+L2Chm8,1,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.022,1.158,1133,table,yes,L2Chm17Alt8;L2Chm17Default
+L2Chm8,2,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.022,1.148,1127,multistart,,
+L2Chm8,3,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.022,1.138,1117,multistart,,
+L2Chm8,4,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.022,1.13,1109,multistart,,
+L2Chm8,5,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.058,1.156,1080,multistart,,
+L2Chm8,6,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.044,1.115,1027,multistart,,
+L2Chm8,7,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.023,1.115,1019,table,yes,L2Chm17Alt11
+L2Chm8,8,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.022,1.076,1051,multistart,,
+L2Chm8,9,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.022,1.05,1015,multistart,,
+L2Chm8,10,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.022,1.048,1025,multistart,,
+L2Chm8,11,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.022,0.945,924,multistart,,
+L2Chm8,12,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.295,1.187,892,multistart,,
+L2Chm8,13,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.035,0.915,792,multistart,,
+L2Chm8,14,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.316,1.185,843,table,yes,L2Chm17Alt1
+L2Chm8,15,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.325,1.176,851,table,yes,L2Chm17Alt6;L2Chm17Default
+L2Chm8,16,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.381,1.177,797,multistart,,
+L2Chm8,17,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.475,1.183,709,multistart,,
+L2Chm8,18,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.024,0.704,675,multistart,,
+L2Chm8,19,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.681,1.175,495,multistart,,
+L2Chm8,20,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.828,1.196,369,table,yes,L2Chm17Alt1
+L2Chm8,21,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.129,0.328,200,multistart,,
+L2Chm8,22,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.966,1.123,158,multistart,,
+L2Chm8,23,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,1.067,1.203,135,table,yes,L2Chm17Alt1
+L2Chm8,24,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.057,0.193,92,multistart,,
+L2Chm8,25,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,1.107,1.213,107,table,yes,L2Chm17Alt3
+L2Chm8,26,L2,Chm,8,17,2,2 0 2 0 2 0 2 0 2,CHM q=2,0.322,0.386,38,multistart,,
+L2Chm8,27,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.022,1.178,1150,multistart,,
+L2Chm8,28,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.045,1.177,1133,multistart,,
+L2Chm8,29,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.022,1.165,1144,multistart,,
+L2Chm8,30,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.056,1.167,1112,table,yes,L2Chm17Alt7;L2Chm17Default
+L2Chm8,31,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.034,1.136,1103,multistart,,
+L2Chm8,32,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.022,1.138,1117,table,yes,L2Chm17Alt9;L2Chm17Default
+L2Chm8,33,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.022,1.135,1114,multistart,,
+L2Chm8,34,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.024,1.135,1106,multistart,,
+L2Chm8,35,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.066,1.162,957,multistart,,
+L2Chm8,36,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.079,1.163,1056,multistart,,
+L2Chm8,37,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.022,1.09,1069,table,yes,L2Chm17Alt10
+L2Chm8,38,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.023,1.064,1009,multistart,,
+L2Chm8,39,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.023,1.049,984,multistart,,
+L2Chm8,40,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.124,1.151,1028,multistart,,
+L2Chm8,41,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.022,0.994,970,multistart,,
+L2Chm8,42,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.022,0.983,962,multistart,,
+L2Chm8,43,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.022,0.917,891,multistart,,
+L2Chm8,44,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.565,1.187,623,table,yes,L2Chm17Alt5
+L2Chm8,45,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.728,1.217,490,table,yes,L2Chm17Alt2
+L2Chm8,46,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,0.969,1.211,243,table,yes,L2Chm17Alt4
+L2Chm8,47,L2,Chm,8,17,0,0 2 0 2 0 2 0 2 0,CHM q=2,1.094,1.216,123,table,,
+L2Chm9,0,L2,Chm,9,19,2,2 0 2 0 2 0 2 0 2 0,CHM q=2,0.028,1.201,1111,table,yes,L2Chm19Alt11
+L2Chm9,1,L2,Chm,9,19,2,2 0 2 0 2 0 2 0 2 0,CHM q=2,0.021,1.141,1121,table,yes,L2Chm19Alt9;L2Chm19Default
+L2Chm9,2,L2,Chm,9,19,2,2 0 2 0 2 0 2 0 2 0,CHM q=2,0.023,1.129,1098,multistart,,
+L2Chm9,3,L2,Chm,9,19,2,2 0 2 0 2 0 2 0 2 0,CHM q=2,0.027,1.061,1034,multistart,,
+L2Chm9,4,L2,Chm,9,19,2,2 0 2 0 2 0 2 0 2 0,CHM q=2,0.022,1.045,1021,multistart,,
+L2Chm9,5,L2,Chm,9,19,2,2 0 2 0 2 0 2 0 2 0,CHM q=2,0.022,1.043,1022,multistart,,
+L2Chm9,6,L2,Chm,9,19,2,2 0 2 0 2 0 2 0 2 0,CHM q=2,0.18,1.171,992,multistart,,
+L2Chm9,7,L2,Chm,9,19,2,2 0 2 0 2 0 2 0 2 0,CHM q=2,0.026,1.015,951,multistart,,
+L2Chm9,8,L2,Chm,9,19,2,2 0 2 0 2 0 2 0 2 0,CHM q=2,0.11,1.063,937,multistart,,
+L2Chm9,9,L2,Chm,9,19,2,2 0 2 0 2 0 2 0 2 0,CHM q=2,0.086,0.96,839,multistart,,
+L2Chm9,10,L2,Chm,9,19,2,2 0 2 0 2 0 2 0 2 0,CHM q=2,0.402,1.179,778,multistart,,
+L2Chm9,11,L2,Chm,9,19,2,2 0 2 0 2 0 2 0 2 0,CHM q=2,0.462,1.171,710,table,yes,L2Chm19Alt7;L2Chm19Default
+L2Chm9,12,L2,Chm,9,19,2,2 0 2 0 2 0 2 0 2 0,CHM q=2,0.022,0.437,416,multistart,,
+L2Chm9,13,L2,Chm,9,19,2,2 0 2 0 2 0 2 0 2 0,CHM q=2,0.604,0.755,43,multistart,,
+L2Chm9,14,L2,Chm,9,19,2,2 0 2 0 2 0 2 0 2 0,CHM q=2,1.001,1.107,107,table,yes,L2Chm19Alt2
+L2Chm9,15,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.022,1.156,1135,multistart,,
+L2Chm9,16,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.061,1.164,1104,table,yes,L2Chm19Alt8;L2Chm19Default
+L2Chm9,17,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.025,1.138,1076,multistart,,
+L2Chm9,18,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.066,1.171,1106,multistart,,
+L2Chm9,19,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.054,1.12,1067,multistart,,
+L2Chm9,20,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.02,1.086,1061,table,yes,L2Chm19Alt10
+L2Chm9,21,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.123,1.135,1013,multistart,,
+L2Chm9,22,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.025,0.982,883,multistart,,
+L2Chm9,23,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.022,0.953,910,multistart,,
+L2Chm9,24,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.018,0.911,884,table,,
+L2Chm9,25,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.027,0.898,833,multistart,,
+L2Chm9,26,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.318,1.151,834,multistart,,
+L2Chm9,27,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.023,0.856,834,multistart,,
+L2Chm9,28,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.039,0.763,654,multistart,,
+L2Chm9,29,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.465,1.148,684,multistart,,
+L2Chm9,30,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.532,1.187,656,multistart,,
+L2Chm9,31,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.697,1.162,466,multistart,,
+L2Chm9,32,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.022,0.438,417,multistart,,
+L2Chm9,33,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.022,0.438,417,multistart,,
+L2Chm9,34,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.683,1.069,387,table,yes,L2Chm19Alt6
+L2Chm9,35,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.843,1.162,320,multistart,,
+L2Chm9,36,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.564,0.851,276,multistart,,
+L2Chm9,37,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,1.037,1.197,161,table,,
+L2Chm9,38,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,1.087,1.199,112,table,,
+L2Chm9,39,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.427,1.191,765,table-rescue,yes,L2Chm19Alt1
+L2Chm9,40,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.882,1.197,316,table-rescue,yes,L2Chm19Alt1
+L2Chm9,41,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,1.087,1.197,111,table-rescue,yes,L2Chm19Alt1
+L2Chm9,42,L2,Chm,9,19,0,0 2 0 2 0 2 0 2 0 2,CHM q=2,0.595,1.215,621,table-rescue,yes,L2Chm19Alt3
+L2Chm9,43,L2,Chm,9,19,2,2 0 2 0 2 0 2 0 2 0,CHM q=2,0.569,1.213,645,table-rescue,yes,L2Chm19Alt4
+L2Chm9,44,L2,Chm,9,19,2,2 0 2 0 2 0 2 0 2 0,CHM q=2,0.586,1.19,605,table-rescue,yes,L2Chm19Alt5
+L2Chm10,0,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.022,1.154,1124,table,yes,L2Chm21Alt9;L2Chm21Default
+L2Chm10,1,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.024,1.13,1036,multistart,yes,L2Chm21Alt11;L2Chm21Default
+L2Chm10,2,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.021,1.129,1029,table,yes,L2Chm21Alt11;L2Chm21Default
+L2Chm10,3,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.019,1.099,1063,table,,
+L2Chm10,4,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.349,1.127,779,multistart,,
+L2Chm10,5,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.496,1.184,689,table,yes,L2Chm21Alt1
+L2Chm10,6,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.126,0.913,788,multistart,,
+L2Chm10,7,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.447,1.153,707,multistart,,
+L2Chm10,8,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.334,0.992,613,table,,
+L2Chm10,9,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.788,1.08,291,table,,
+L2Chm10,10,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.983,1.175,193,table,yes,L2Chm21Alt7
+L2Chm10,11,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,1.103,1.173,71,table,yes,L2Chm21Alt3
+L2Chm10,12,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,1.067,1.123,57,table,,
+L2Chm10,13,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,1.052,1.104,53,table,,
+L2Chm10,14,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,1.196,1.234,37,table,,
+L2Chm10,15,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,1.139,1.173,35,table,,
+L2Chm10,16,L2,Chm,10,21,0,0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.043,0.961,869,multistart,,
+L2Chm10,17,L2,Chm,10,21,0,0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.021,0.937,905,table,yes,L2Chm21Alt12
+L2Chm10,18,L2,Chm,10,21,0,0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.021,0.867,847,table,yes,L2Chm21Alt10;L2Chm21Default
+L2Chm10,19,L2,Chm,10,21,0,0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.49,1.183,694,multistart,,
+L2Chm10,20,L2,Chm,10,21,0,0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.895,1.143,249,table,yes,L2Chm21Alt2
+L2Chm10,21,L2,Chm,10,21,0,0 2 0 2 0 2 0 2 0 2 0,CHM q=2,1.006,1.169,164,table,yes,L2Chm21Alt8;L2Chm21Default
+L2Chm10,22,L2,Chm,10,21,0,0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.626,1.212,587,table-rescue,yes,L2Chm21Alt4
+L2Chm10,23,L2,Chm,10,21,0,0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.657,1.191,535,table-rescue,yes,L2Chm21Alt5
+L2Chm10,24,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.678,1.181,504,table-rescue,yes,L2Chm21Alt6
+L2Chm10,25,L2,Chm,10,21,2,2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.021,1.221,1186,table-rescue-401,yes,L2Chm21Alt13
+L2Chm11,0,L2,Chm,11,23,2,2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.02,1.153,1134,table,yes,L2Chm23Alt9;L2Chm23Default
+L2Chm11,1,L2,Chm,11,23,2,2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.022,0.816,651,table,yes,L2Chm23Alt14
+L2Chm11,2,L2,Chm,11,23,2,2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.899,1.189,289,table,yes,L2Chm23Alt5
+L2Chm11,3,L2,Chm,11,23,2,2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.973,1.214,231,table,,
+L2Chm11,4,L2,Chm,11,23,0,0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.022,1.142,1061,table,yes,L2Chm23Alt10;L2Chm23Default
+L2Chm11,5,L2,Chm,11,23,0,0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.023,1.142,1058,table,yes,L2Chm23Alt10;L2Chm23Default
+L2Chm11,6,L2,Chm,11,23,0,0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.022,1.121,1044,multistart,,
+L2Chm11,7,L2,Chm,11,23,0,0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.021,1.05,947,table,yes,L2Chm23Alt12
+L2Chm11,8,L2,Chm,11,23,0,0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.023,0.918,809,table,yes,L2Chm23Alt13
+L2Chm11,9,L2,Chm,11,23,0,0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.412,1.121,710,multistart,,
+L2Chm11,10,L2,Chm,11,23,0,0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.306,0.919,569,table,yes,L2Chm23Alt13
+L2Chm11,11,L2,Chm,11,23,0,0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.578,1.079,497,table,yes,L2Chm23Alt1
+L2Chm11,12,L2,Chm,11,23,0,0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.733,1.129,339,multistart,,
+L2Chm11,13,L2,Chm,11,23,0,0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.961,1.179,219,table,yes,L2Chm23Alt6
+L2Chm11,14,L2,Chm,11,23,0,0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.927,1.152,224,table,,
+L2Chm11,15,L2,Chm,11,23,0,0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,1.026,1.189,163,table,,
+L2Chm11,16,L2,Chm,11,23,0,0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,1.108,1.139,32,table,,
+L2Chm11,17,L2,Chm,11,23,2,2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.02,1.126,1104,table-rescue,yes,L2Chm23Alt11;L2Chm23Default
+L2Chm11,18,L2,Chm,11,23,2,2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.712,1.214,503,table-rescue,yes,L2Chm23Alt2
+L2Chm11,19,L2,Chm,11,23,0,0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.809,1.212,404,table-rescue,yes,L2Chm23Alt3
+L2Chm11,20,L2,Chm,11,23,2,2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.777,1.21,434,table-rescue,yes,L2Chm23Alt4
+L2Chm11,21,L2,Chm,11,23,2,2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.189,1.171,983,table-rescue,yes,L2Chm23Alt7
+L2Chm11,22,L2,Chm,11,23,0,0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.031,1.159,1122,table-rescue,yes,L2Chm23Alt8;L2Chm23Default
+L2Chm12,0,L2,Chm,12,25,2,2 0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.022,1.153,1063,table,yes,L2Chm25Alt10
+L2Chm12,1,L2,Chm,12,25,2,2 0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.021,1.147,1070,table,yes,L2Chm25Alt12
+L2Chm12,2,L2,Chm,12,25,2,2 0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.022,1.129,1099,table,yes,L2Chm25Alt18
+L2Chm12,3,L2,Chm,12,25,2,2 0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.02,1.129,1097,table,yes,L2Chm25Alt18
+L2Chm12,4,L2,Chm,12,25,2,2 0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.021,1.117,979,table,yes,L2Chm25Alt16;L2Chm25Default
+L2Chm12,5,L2,Chm,12,25,2,2 0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.022,1.079,964,table,yes,L2Chm25Alt17
+L2Chm12,6,L2,Chm,12,25,2,2 0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.416,1.161,746,table,yes,L2Chm25Alt7
+L2Chm12,7,L2,Chm,12,25,2,2 0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.4,1.154,755,multistart,,
+L2Chm12,8,L2,Chm,12,25,2,2 0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.651,1.186,415,table,yes,L2Chm25Alt1
+L2Chm12,9,L2,Chm,12,25,2,2 0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.951,1.162,212,table,,
+L2Chm12,10,L2,Chm,12,25,2,2 0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,1.025,1.197,171,table,,
+L2Chm12,11,L2,Chm,12,25,0,0 2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.02,1.158,1103,table,yes,L2Chm25Alt11;L2Chm25Alt13;L2Chm25Alt9;L2Chm25Default
+L2Chm12,12,L2,Chm,12,25,0,0 2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.02,1.136,1116,table,yes,L2Chm25Alt15;L2Chm25Default
+L2Chm12,13,L2,Chm,12,25,0,0 2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.02,1.068,1038,table,yes,L2Chm25Alt14;L2Chm25Default
+L2Chm12,14,L2,Chm,12,25,0,0 2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.022,0.47,449,multistart,,
+L2Chm12,15,L2,Chm,12,25,0,0 2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.833,1.165,333,table,yes,L2Chm25Alt8
+L2Chm12,16,L2,Chm,12,25,0,0 2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.973,1.213,219,table,,
+L2Chm12,17,L2,Chm,12,25,0,0 2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,1.094,1.194,101,table,,
+L2Chm12,18,L2,Chm,12,25,0,0 2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.021,1.098,1048,table-rescue,yes,L2Chm25Alt19
+L2Chm12,19,L2,Chm,12,25,0,0 2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.646,1.046,401,table-rescue,yes,L2Chm25Alt2
+L2Chm12,20,L2,Chm,12,25,2,2 0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.02,1.053,1034,table-rescue,yes,L2Chm25Alt20
+L2Chm12,21,L2,Chm,12,25,2,2 0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,1.088,1.212,125,table-rescue,yes,L2Chm25Alt3
+L2Chm12,22,L2,Chm,12,25,0,0 2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.838,1.21,373,table-rescue,yes,L2Chm25Alt4
+L2Chm12,23,L2,Chm,12,25,0,0 2 0 2 0 2 0 2 0 2 0 2 0,CHM q=2,0.623,1.193,571,table-rescue,yes,L2Chm25Alt5
+L2Chm12,24,L2,Chm,12,25,2,2 0 2 0 2 0 2 0 2 0 2 0 2,CHM q=2,0.739,1.178,440,table-rescue,yes,L2Chm25Alt6
+L2She1,0,L2,She,1,3,2,2 0,消,0.022,1.273,1252,multistart,yes,L2She3Default
+L2She1,1,L2,She,1,3,0,0 2,消,0.022,1.273,1252,multistart,yes,L2She3Alt1
+L2She2,0,L2,She,2,5,2,2 0 2,消5,0.022,1.217,1196,multistart,yes,L2She5Alt2
+L2She2,1,L2,She,2,5,2,2 0 2,消5,0.022,1.006,985,multistart,,
+L2She2,2,L2,She,2,5,0,0 2 0,消5,1.008,1.217,210,multistart,,
+L2She2,3,L2,She,2,5,2,2 0 2,消7,0.022,1.108,1087,alt-elim,,
+L2She2,4,L2,She,2,5,2,2 0 2,消11,0.372,1.196,825,alt-elim,,
+L2She2,5,L2,She,2,5,2,2 0 2,消13,0.338,0.878,541,alt-elim,,
+L2She2,6,L2,She,2,5,2,2 0 2,消17,0.022,0.684,663,alt-elim,,
+L2She2,7,L2,She,2,5,2,2 0 2,消19,0.366,0.794,429,alt-elim,,
+L2She2,8,L2,She,2,5,2,2 0 2,消23,0.092,0.476,385,alt-elim,,
+L2She2,9,L2,She,2,5,2,2 0 2,消25,0.282,1.234,948,alt-elim,,
+L2She3,0,L2,She,3,7,0,0 2 0 2,"消5,7",0.022,1.187,1166,multistart,yes,L2She7Alt1
+L2She3,1,L2,She,3,7,0,0 2 0 2,"消5,7",0.022,1.166,1145,multistart,yes,L2She7Default
+L2She3,2,L2,She,3,7,2,2 0 2 0,"消5,11",0.022,0.876,855,alt-elim,,
+L2She3,3,L2,She,3,7,2,2 0 2 0,"消5,13",0.022,0.67,649,alt-elim,,
+L2She3,4,L2,She,3,7,2,2 0 2 0,"消5,17",0.022,0.678,657,alt-elim,,
+L2She3,5,L2,She,3,7,2,2 0 2 0,"消5,19",0.316,0.788,473,alt-elim,,
+L2She3,6,L2,She,3,7,2,2 0 2 0,"消5,23",0.022,0.936,915,alt-elim,,
+L2She3,7,L2,She,3,7,2,2 0 2 0,"消5,25",0.022,1.006,983,alt-elim,,
+L2She3,8,L2,She,3,7,2,2 0 2 0,"消7,11",0.022,1.232,1211,alt-elim,,
+L2She3,9,L2,She,3,7,2,2 0 2 0,"消7,13",0.022,1.236,1215,alt-elim,,
+L2She3,10,L2,She,3,7,2,2 0 2 0,"消7,17",0.022,1.104,1083,alt-elim,,
+L2She3,11,L2,She,3,7,2,2 0 2 0,"消7,19",0.022,1.048,1027,alt-elim,,
+L2She3,12,L2,She,3,7,2,2 0 2 0,"消7,23",0.022,1.052,1031,alt-elim,,
+L2She3,13,L2,She,3,7,2,2 0 2 0,"消7,25",0.022,0.822,801,alt-elim,,
+L2She3,14,L2,She,3,7,2,2 0 2 0,"消11,13",0.022,0.632,611,alt-elim,,
+L2She3,15,L2,She,3,7,2,2 0 2 0,"消11,17",0.344,0.636,293,alt-elim,,
+L2She3,16,L2,She,3,7,2,2 0 2 0,"消11,19",0.022,1.094,1073,alt-elim,,
+L2She3,17,L2,She,3,7,2,2 0 2 0,"消11,23",0.252,1.036,785,alt-elim,,
+L2She3,18,L2,She,3,7,2,2 0 2 0,"消11,25",0.32,0.706,387,alt-elim,,
+L2She3,19,L2,She,3,7,2,2 0 2 0,"消13,17",0.184,0.54,357,alt-elim,,
+L2She3,20,L2,She,3,7,2,2 0 2 0,"消13,19",0.022,0.912,891,alt-elim,,
+L2She3,21,L2,She,3,7,2,2 0 2 0,"消13,23",0.022,0.734,713,alt-elim,,
+L2She3,22,L2,She,3,7,2,2 0 2 0,"消13,25",0.022,0.504,483,alt-elim,,
+L2She3,23,L2,She,3,7,2,2 0 2 0,"消17,19",0.022,1.108,1087,alt-elim,,
+L2She3,24,L2,She,3,7,2,2 0 2 0,"消17,23",0.022,0.87,849,alt-elim,,
+L2She3,25,L2,She,3,7,2,2 0 2 0,"消17,25",0.022,0.67,649,alt-elim,,
+L2She3,26,L2,She,3,7,2,2 0 2 0,"消19,23",0.228,0.454,227,alt-elim,,
+L2She3,27,L2,She,3,7,2,2 0 2 0,"消19,25",0.022,0.672,651,alt-elim,,
+L2She3,28,L2,She,3,7,2,2 0 2 0,"消23,25",0.022,1.21,1189,alt-elim,,
+L2She4,0,L2,She,4,9,2,2 0 2 0 2,"消5,7,11",0.021,1.177,1157,table,yes,L2She9Alt3
+L2She4,1,L2,She,4,9,2,2 0 2 0 2,"消5,7,11",0.022,1.172,1151,multistart,yes,L2She9Alt1
+L2She4,2,L2,She,4,9,0,0 2 0 2 0,"消5,7,11",0.022,1.022,1001,multistart,yes,L2She9Default
+L2She4,3,L2,She,4,9,0,0 2 0 2 0,"消5,7,11",0.022,1.022,1001,multistart,yes,L2She9Alt2
+L2She4,4,L2,She,4,9,2,2 0 2 0 2,"消5,7,13",0.022,0.806,785,alt-elim,,
+L2She4,5,L2,She,4,9,2,2 0 2 0 2,"消5,7,17",0.022,0.866,845,alt-elim,,
+L2She4,6,L2,She,4,9,2,2 0 2 0 2,"消5,7,19",0.022,0.96,939,alt-elim,,
+L2She4,7,L2,She,4,9,2,2 0 2 0 2,"消5,7,23",0.21,1.186,977,alt-elim,,
+L2She4,8,L2,She,4,9,2,2 0 2 0 2,"消5,7,25",0.292,1.14,849,alt-elim,,
+L2She4,9,L2,She,4,9,2,2 0 2 0 2,"消5,11,13",0.022,1.13,1109,alt-elim,,
+L2She4,10,L2,She,4,9,2,2 0 2 0 2,"消5,11,17",0.022,0.758,737,alt-elim,,
+L2She4,11,L2,She,4,9,2,2 0 2 0 2,"消5,11,19",0.022,0.54,519,alt-elim,,
+L2She4,12,L2,She,4,9,2,2 0 2 0 2,"消5,11,23",0.308,0.87,563,alt-elim,,
+L2She4,13,L2,She,4,9,2,2 0 2 0 2,"消5,11,25",0.022,0.506,485,alt-elim,,
+L2She4,14,L2,She,4,9,2,2 0 2 0 2,"消5,13,17",0.022,1.076,1055,alt-elim,,
+L2She4,15,L2,She,4,9,2,2 0 2 0 2,"消5,13,19",0.116,0.996,881,alt-elim,,
+L2She4,16,L2,She,4,9,2,2 0 2 0 2,"消5,13,23",0.022,0.71,689,alt-elim,,
+L2She4,17,L2,She,4,9,2,2 0 2 0 2,"消5,13,25",0.444,0.716,273,alt-elim,,
+L2She4,18,L2,She,4,9,2,2 0 2 0 2,"消5,17,19",0.022,0.85,829,alt-elim,,
+L2She4,19,L2,She,4,9,2,2 0 2 0 2,"消5,17,23",0.374,0.976,603,alt-elim,,
+L2She4,20,L2,She,4,9,2,2 0 2 0 2,"消5,17,25",0.296,0.572,277,alt-elim,,
+L2She4,21,L2,She,4,9,2,2 0 2 0 2,"消5,19,23",0.416,1.072,657,alt-elim,,
+L2She4,22,L2,She,4,9,2,2 0 2 0 2,"消5,19,25",0.42,1.214,795,alt-elim,,
+L2She4,23,L2,She,4,9,2,2 0 2 0 2,"消5,23,25",0.022,0.692,671,alt-elim,,
+L2She4,24,L2,She,4,9,2,2 0 2 0 2,"消7,11,13",0.022,1.038,1017,alt-elim,,
+L2She4,25,L2,She,4,9,2,2 0 2 0 2,"消7,11,17",0.022,1.036,1015,alt-elim,,
+L2She4,26,L2,She,4,9,2,2 0 2 0 2,"消7,11,19",0.022,0.778,757,alt-elim,,
+L2She4,27,L2,She,4,9,2,2 0 2 0 2,"消7,11,23",0.022,0.928,907,alt-elim,,
+L2She4,28,L2,She,4,9,2,2 0 2 0 2,"消7,11,25",0.304,0.876,573,alt-elim,,
+L2She4,29,L2,She,4,9,2,2 0 2 0 2,"消7,13,17",0.022,0.51,489,alt-elim,,
+L2She4,30,L2,She,4,9,2,2 0 2 0 2,"消7,13,19",0.022,0.498,477,alt-elim,,
+L2She4,31,L2,She,4,9,2,2 0 2 0 2,"消7,13,23",0.022,0.648,627,alt-elim,,
+L2She4,32,L2,She,4,9,2,2 0 2 0 2,"消7,13,25",0.368,0.862,495,alt-elim,,
+L2She4,33,L2,She,4,9,2,2 0 2 0 2,"消7,17,19",0.022,1.122,1101,alt-elim,,
+L2She4,34,L2,She,4,9,2,2 0 2 0 2,"消7,17,23",0.048,0.498,451,alt-elim,,
+L2She4,35,L2,She,4,9,2,2 0 2 0 2,"消7,17,25",0.422,0.462,41,alt-elim,,
+L2She4,36,L2,She,4,9,2,2 0 2 0 2,"消7,19,23",0.022,0.642,621,alt-elim,,
+L2She4,37,L2,She,4,9,2,2 0 2 0 2,"消7,19,25",0.426,1.026,601,alt-elim,,
+L2She4,38,L2,She,4,9,2,2 0 2 0 2,"消7,23,25",0.162,0.616,455,alt-elim,,
+L2She4,39,L2,She,4,9,2,2 0 2 0 2,"消11,13,17",0.022,0.83,809,alt-elim,,
+L2She4,40,L2,She,4,9,2,2 0 2 0 2,"消11,13,19",0.266,0.71,445,alt-elim,,
+L2She4,41,L2,She,4,9,2,2 0 2 0 2,"消11,13,23",0.022,0.692,671,alt-elim,,
+L2She4,42,L2,She,4,9,2,2 0 2 0 2,"消11,13,25",0.238,0.718,481,alt-elim,,
+L2She4,43,L2,She,4,9,2,2 0 2 0 2,"消11,17,19",0.428,0.594,167,alt-elim,,
+L2She4,44,L2,She,4,9,2,2 0 2 0 2,"消11,17,23",0.022,1.004,983,alt-elim,,
+L2She4,45,L2,She,4,9,2,2 0 2 0 2,"消11,17,25",0.022,0.506,485,alt-elim,,
+L2She4,46,L2,She,4,9,2,2 0 2 0 2,"消11,19,23",0.166,0.54,375,alt-elim,,
+L2She4,47,L2,She,4,9,2,2 0 2 0 2,"消11,19,25",0.368,0.776,409,alt-elim,,
+L2She4,48,L2,She,4,9,2,2 0 2 0 2,"消11,23,25",0.022,1.03,1009,alt-elim,,
+L2She4,49,L2,She,4,9,2,2 0 2 0 2,"消13,17,19",0.022,1.072,1051,alt-elim,,
+L2She4,50,L2,She,4,9,2,2 0 2 0 2,"消13,17,23",0.256,1.25,995,alt-elim,,
+L2She4,51,L2,She,4,9,2,2 0 2 0 2,"消13,17,25",0.42,0.874,455,alt-elim,,
+L2She4,52,L2,She,4,9,2,2 0 2 0 2,"消13,19,23",0.022,0.662,641,alt-elim,,
+L2She4,53,L2,She,4,9,2,2 0 2 0 2,"消13,19,25",0.022,0.646,625,alt-elim,,
+L2She4,54,L2,She,4,9,2,2 0 2 0 2,"消13,23,25",0.218,0.59,373,alt-elim,,
+L2She4,55,L2,She,4,9,2,2 0 2 0 2,"消17,19,23",0.022,0.458,437,alt-elim,,
+L2She4,56,L2,She,4,9,2,2 0 2 0 2,"消17,19,25",0.074,0.604,531,alt-elim,,
+L2She4,57,L2,She,4,9,2,2 0 2 0 2,"消17,23,25",0.022,0.47,449,alt-elim,,
+L2She4,58,L2,She,4,9,2,2 0 2 0 2,"消19,23,25",0.108,0.676,569,alt-elim,,
+L2She5,0,L2,She,5,11,2,2 0 2 0 2 0,"消5,7,11,13",0.022,1.169,1148,multistart,yes,L2She11Default
+L2She5,1,L2,She,5,11,2,2 0 2 0 2 0,"消5,7,11,13",0.021,1.168,1148,table,yes,L2She11Alt2
+L2She5,2,L2,She,5,11,0,0 2 0 2 0 2,"消5,7,11,13",0.022,1.169,1148,multistart,yes,L2She11Alt3
+L2She5,3,L2,She,5,11,0,0 2 0 2 0 2,"消5,7,11,13",0.02,1.167,1148,table,yes,L2She11Alt1
+L2She5,4,L2,She,5,11,2,2 0 2 0 2 0,"消5,7,11,23",0.022,1.008,987,alt-elim,,
+L2She5,5,L2,She,5,11,2,2 0 2 0 2 0,"消5,7,11,25",0.022,1.128,1107,alt-elim,,
+L2She5,6,L2,She,5,11,2,2 0 2 0 2 0,"消5,7,13,17",0.022,1.06,1039,alt-elim,,
+L2She5,7,L2,She,5,11,2,2 0 2 0 2 0,"消5,7,13,19",0.022,0.882,861,alt-elim,,
+L2She5,8,L2,She,5,11,2,2 0 2 0 2 0,"消5,7,13,23",0.022,0.984,963,alt-elim,,
+L2She5,9,L2,She,5,11,2,2 0 2 0 2 0,"消5,7,13,25",0.022,0.572,551,alt-elim,,
+L2She5,10,L2,She,5,11,2,2 0 2 0 2 0,"消5,7,17,19",0.022,1.096,1075,alt-elim,,
+L2She5,11,L2,She,5,11,2,2 0 2 0 2 0,"消5,7,17,23",0.276,0.816,541,alt-elim,,
+L2She5,12,L2,She,5,11,2,2 0 2 0 2 0,"消5,7,17,25",0.396,0.682,287,alt-elim,,
+L2She5,13,L2,She,5,11,2,2 0 2 0 2 0,"消5,7,19,23",0.022,1.068,1047,alt-elim,,
+L2She5,14,L2,She,5,11,2,2 0 2 0 2 0,"消5,7,19,25",0.442,0.534,93,alt-elim,,
+L2She5,15,L2,She,5,11,2,2 0 2 0 2 0,"消5,7,23,25",0.022,0.748,727,alt-elim,,
+L2She5,16,L2,She,5,11,2,2 0 2 0 2 0,"消5,11,13,17",0.022,1.036,1015,alt-elim,,
+L2She5,17,L2,She,5,11,2,2 0 2 0 2 0,"消5,11,13,19",0.022,0.822,801,alt-elim,,
+L2She5,18,L2,She,5,11,2,2 0 2 0 2 0,"消5,11,13,23",0.022,0.596,575,alt-elim,,
+L2She5,19,L2,She,5,11,2,2 0 2 0 2 0,"消5,11,17,19",0.346,0.644,299,alt-elim,,
+L2She5,20,L2,She,5,11,2,2 0 2 0 2 0,"消5,11,17,23",0.022,0.64,619,alt-elim,,
+L2She5,21,L2,She,5,11,2,2 0 2 0 2 0,"消5,11,17,25",0.022,0.73,709,alt-elim,,
+L2She5,22,L2,She,5,11,2,2 0 2 0 2 0,"消5,11,19,23",0.354,0.506,153,alt-elim,,
+L2She5,23,L2,She,5,11,2,2 0 2 0 2 0,"消5,11,19,25",0.022,0.672,651,alt-elim,,
+L2She5,24,L2,She,5,11,2,2 0 2 0 2 0,"消5,11,23,25",0.23,0.828,599,alt-elim,,
+L2She5,25,L2,She,5,11,2,2 0 2 0 2 0,"消5,13,17,19",0.022,0.986,965,alt-elim,,
+L2She5,26,L2,She,5,11,2,2 0 2 0 2 0,"消5,13,17,23",0.022,0.938,917,alt-elim,,
+L2She5,27,L2,She,5,11,2,2 0 2 0 2 0,"消5,13,19,23",0.3,0.81,511,alt-elim,,
+L2She5,28,L2,She,5,11,2,2 0 2 0 2 0,"消5,13,19,25",0.022,0.988,967,alt-elim,,
+L2She5,29,L2,She,5,11,2,2 0 2 0 2 0,"消5,13,23,25",0.022,0.964,943,alt-elim,,
+L2She5,30,L2,She,5,11,2,2 0 2 0 2 0,"消5,17,19,23",0.358,0.882,525,alt-elim,,
+L2She5,31,L2,She,5,11,2,2 0 2 0 2 0,"消5,17,19,25",0.022,1.11,1089,alt-elim,,
+L2She5,32,L2,She,5,11,2,2 0 2 0 2 0,"消5,17,23,25",0.362,1.122,761,alt-elim,,
+L2She5,33,L2,She,5,11,2,2 0 2 0 2 0,"消5,19,23,25",0.022,0.794,773,alt-elim,,
+L2She5,34,L2,She,5,11,2,2 0 2 0 2 0,"消7,11,13,17",0.022,1.166,1145,alt-elim,,
+L2She5,35,L2,She,5,11,2,2 0 2 0 2 0,"消7,11,13,19",0.022,0.972,951,alt-elim,,
+L2She5,36,L2,She,5,11,2,2 0 2 0 2 0,"消7,11,13,23",0.022,0.48,459,alt-elim,,
+L2She5,37,L2,She,5,11,2,2 0 2 0 2 0,"消7,11,13,25",0.022,0.734,713,alt-elim,,
+L2She5,38,L2,She,5,11,2,2 0 2 0 2 0,"消7,11,17,19",0.022,0.696,675,alt-elim,,
+L2She5,39,L2,She,5,11,2,2 0 2 0 2 0,"消7,11,17,23",0.266,0.866,601,alt-elim,,
+L2She5,40,L2,She,5,11,2,2 0 2 0 2 0,"消7,11,17,25",0.022,1.058,1037,alt-elim,,
+L2She5,41,L2,She,5,11,2,2 0 2 0 2 0,"消7,11,19,23",0.022,1.226,1205,alt-elim,,
+L2She5,42,L2,She,5,11,2,2 0 2 0 2 0,"消7,11,19,25",0.022,0.984,963,alt-elim,,
+L2She5,43,L2,She,5,11,2,2 0 2 0 2 0,"消7,11,23,25",0.022,1.002,981,alt-elim,,
+L2She5,44,L2,She,5,11,2,2 0 2 0 2 0,"消7,13,17,19",0.022,1.11,1089,alt-elim,,
+L2She5,45,L2,She,5,11,2,2 0 2 0 2 0,"消7,13,17,23",0.022,1.086,1065,alt-elim,,
+L2She5,46,L2,She,5,11,2,2 0 2 0 2 0,"消7,13,17,25",0.022,1.07,1049,alt-elim,,
+L2She5,47,L2,She,5,11,2,2 0 2 0 2 0,"消7,13,19,23",0.022,0.658,637,alt-elim,,
+L2She5,48,L2,She,5,11,2,2 0 2 0 2 0,"消7,13,19,25",0.266,1.032,767,alt-elim,,
+L2She5,49,L2,She,5,11,2,2 0 2 0 2 0,"消7,13,23,25",0.022,0.478,457,alt-elim,,
+L2She5,50,L2,She,5,11,2,2 0 2 0 2 0,"消7,17,19,23",0.21,0.87,661,alt-elim,,
+L2She5,51,L2,She,5,11,2,2 0 2 0 2 0,"消7,17,19,25",0.382,0.684,303,alt-elim,,
+L2She5,52,L2,She,5,11,2,2 0 2 0 2 0,"消7,17,23,25",0.02,0.778,757,alt-elim,,
+L2She5,53,L2,She,5,11,2,2 0 2 0 2 0,"消7,19,23,25",0.038,0.518,481,alt-elim,,
+L2She5,54,L2,She,5,11,2,2 0 2 0 2 0,"消11,13,17,19",0.022,0.5,479,alt-elim,,
+L2She5,55,L2,She,5,11,2,2 0 2 0 2 0,"消11,13,17,23",0.022,0.514,493,alt-elim,,
+L2She5,56,L2,She,5,11,2,2 0 2 0 2 0,"消11,13,17,25",0.022,0.478,457,alt-elim,,
+L2She5,57,L2,She,5,11,2,2 0 2 0 2 0,"消11,13,19,23",0.23,0.52,291,alt-elim,,
+L2She5,58,L2,She,5,11,2,2 0 2 0 2 0,"消11,13,19,25",0.308,0.468,161,alt-elim,,
+L2She5,59,L2,She,5,11,2,2 0 2 0 2 0,"消11,13,23,25",0.022,1.126,1105,alt-elim,,
+L2She5,60,L2,She,5,11,2,2 0 2 0 2 0,"消11,17,19,23",0.19,0.534,345,alt-elim,,
+L2She5,61,L2,She,5,11,2,2 0 2 0 2 0,"消11,17,19,25",0.412,0.706,295,alt-elim,,
+L2She5,62,L2,She,5,11,2,2 0 2 0 2 0,"消11,17,23,25",0.24,0.98,741,alt-elim,,
+L2She5,63,L2,She,5,11,2,2 0 2 0 2 0,"消11,19,23,25",0.022,0.926,905,alt-elim,,
+L2She5,64,L2,She,5,11,2,2 0 2 0 2 0,"消13,17,19,23",0.316,0.502,187,alt-elim,,
+L2She5,65,L2,She,5,11,2,2 0 2 0 2 0,"消13,17,19,25",0.022,1.006,985,alt-elim,,
+L2She5,66,L2,She,5,11,2,2 0 2 0 2 0,"消13,17,23,25",0.022,0.682,661,alt-elim,,
+L2She5,67,L2,She,5,11,2,2 0 2 0 2 0,"消13,19,23,25",0.424,0.502,79,alt-elim,,
+L2She5,68,L2,She,5,11,2,2 0 2 0 2 0,"消17,19,23,25",0.022,0.76,739,alt-elim,,
+L2She6,0,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,11,13,17",0.02,1.166,1147,table,yes,L2She13Alt2
+L2She6,1,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,11,13,17",0.02,1.166,1146,table,yes,L2She13Alt3
+L2She6,2,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,11,13,17",0.022,1.031,1010,multistart,yes,L2She13Alt1
+L2She6,3,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,11,13,17",0.022,1.021,1000,multistart,yes,L2She13Default
+L2She6,4,L2,She,6,13,0,0 2 0 2 0 2 0,"消5,7,11,13,17",1.023,1.165,143,multistart,,
+L2She6,5,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,11,13,19",0.022,1.012,991,alt-elim,,
+L2She6,6,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,11,13,23",0.022,1.054,1033,alt-elim,,
+L2She6,7,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,11,13,25",0.022,1.15,1129,alt-elim,,
+L2She6,8,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,11,17,19",0.114,0.862,749,alt-elim,,
+L2She6,9,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,11,17,23",0.022,0.966,945,alt-elim,,
+L2She6,10,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,11,17,25",0.244,0.966,723,alt-elim,,
+L2She6,11,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,11,19,23",0.022,0.978,957,alt-elim,,
+L2She6,12,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,11,23,25",0.022,0.608,587,alt-elim,,
+L2She6,13,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,13,17,19",0.022,0.628,607,alt-elim,,
+L2She6,14,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,13,17,23",0.022,0.836,815,alt-elim,,
+L2She6,15,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,13,17,25",0.108,0.694,587,alt-elim,,
+L2She6,16,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,13,19,23",0.022,0.724,703,alt-elim,,
+L2She6,17,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,13,19,25",0.022,0.658,637,alt-elim,,
+L2She6,18,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,13,23,25",0.022,0.64,619,alt-elim,,
+L2She6,19,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,17,19,23",0.022,0.694,673,alt-elim,,
+L2She6,20,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,17,19,25",0.022,0.73,709,alt-elim,,
+L2She6,21,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,7,19,23,25",0.022,0.616,595,alt-elim,,
+L2She6,22,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,11,13,17,23",0.022,0.71,689,alt-elim,,
+L2She6,23,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,11,13,17,25",0.022,0.64,619,alt-elim,,
+L2She6,24,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,11,13,19,23",0.22,0.532,313,alt-elim,,
+L2She6,25,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,11,13,19,25",0.374,0.826,453,alt-elim,,
+L2She6,26,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,11,13,23,25",0.118,0.64,523,alt-elim,,
+L2She6,27,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,11,17,19,23",0.022,0.52,499,alt-elim,,
+L2She6,28,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,11,17,19,25",0.022,0.832,811,alt-elim,,
+L2She6,29,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,11,17,23,25",0.022,0.618,597,alt-elim,,
+L2She6,30,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,11,19,23,25",0.022,0.844,823,alt-elim,,
+L2She6,31,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,13,17,19,23",0.022,0.708,687,alt-elim,,
+L2She6,32,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,13,17,19,25",0.022,0.638,617,alt-elim,,
+L2She6,33,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,13,17,23,25",0.022,0.71,689,alt-elim,,
+L2She6,34,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,13,19,23,25",0.418,0.892,475,alt-elim,,
+L2She6,35,L2,She,6,13,2,2 0 2 0 2 0 2,"消5,17,19,23,25",0.022,0.772,751,alt-elim,,
+L2She6,36,L2,She,6,13,2,2 0 2 0 2 0 2,"消7,11,13,17,19",0.022,0.98,959,alt-elim,,
+L2She6,37,L2,She,6,13,2,2 0 2 0 2 0 2,"消7,11,13,17,23",0.022,0.516,495,alt-elim,,
+L2She6,38,L2,She,6,13,2,2 0 2 0 2 0 2,"消7,11,13,17,25",0.022,0.984,963,alt-elim,,
+L2She6,39,L2,She,6,13,2,2 0 2 0 2 0 2,"消7,11,13,19,23",0.022,0.982,961,alt-elim,,
+L2She6,40,L2,She,6,13,2,2 0 2 0 2 0 2,"消7,11,13,19,25",0.022,0.964,943,alt-elim,,
+L2She6,41,L2,She,6,13,2,2 0 2 0 2 0 2,"消7,11,13,23,25",0.022,0.646,625,alt-elim,,
+L2She6,42,L2,She,6,13,2,2 0 2 0 2 0 2,"消7,11,17,19,23",0.022,0.648,627,alt-elim,,
+L2She6,43,L2,She,6,13,2,2 0 2 0 2 0 2,"消7,11,17,19,25",0.022,0.928,907,alt-elim,,
+L2She6,44,L2,She,6,13,2,2 0 2 0 2 0 2,"消7,11,17,23,25",0.022,0.628,607,alt-elim,,
+L2She6,45,L2,She,6,13,2,2 0 2 0 2 0 2,"消7,11,19,23,25",0.022,0.64,619,alt-elim,,
+L2She6,46,L2,She,6,13,2,2 0 2 0 2 0 2,"消7,13,17,19,23",0.022,1.058,1037,alt-elim,,
+L2She6,47,L2,She,6,13,2,2 0 2 0 2 0 2,"消7,13,17,23,25",0.022,1.052,1031,alt-elim,,
+L2She6,48,L2,She,6,13,2,2 0 2 0 2 0 2,"消7,13,19,23,25",0.328,0.868,541,alt-elim,,
+L2She6,49,L2,She,6,13,2,2 0 2 0 2 0 2,"消7,17,19,23,25",0.022,0.592,571,alt-elim,,
+L2She6,50,L2,She,6,13,2,2 0 2 0 2 0 2,"消11,13,17,19,23",0.022,0.666,645,alt-elim,,
+L2She6,51,L2,She,6,13,2,2 0 2 0 2 0 2,"消11,13,17,19,25",0.08,0.454,375,alt-elim,,
+L2She6,52,L2,She,6,13,2,2 0 2 0 2 0 2,"消11,13,17,23,25",0.022,0.586,565,alt-elim,,
+L2She6,53,L2,She,6,13,2,2 0 2 0 2 0 2,"消11,13,19,23,25",0.298,0.8,503,alt-elim,,
+L2She6,54,L2,She,6,13,2,2 0 2 0 2 0 2,"消11,17,19,23,25",0.022,0.91,889,alt-elim,,
+L2She6,55,L2,She,6,13,2,2 0 2 0 2 0 2,"消13,17,19,23,25",0.442,0.77,329,alt-elim,,
+L2She7,0,L2,She,7,15,0,0 2 0 2 0 2 0 2,"消5,7,11,13,17,19",0.02,1.163,1144,table,yes,L2She15Alt1
+L2She7,1,L2,She,7,15,0,0 2 0 2 0 2 0 2,"消5,7,11,13,17,19",0.021,1.162,1142,table,yes,L2She15Alt3
+L2She7,2,L2,She,7,15,0,0 2 0 2 0 2 0 2,"消5,7,11,13,17,19",0.02,1.158,1139,table,yes,L2She15Default
+L2She7,3,L2,She,7,15,0,0 2 0 2 0 2 0 2,"消5,7,11,13,17,19",0.022,1.159,1138,multistart,yes,L2She15Alt2
+L2She8,0,L2,She,8,17,2,2 0 2 0 2 0 2 0 2,"消5,7,11,13,17,19,23",0.02,1.161,1142,table,yes,L2She17Alt5
+L2She8,1,L2,She,8,17,2,2 0 2 0 2 0 2 0 2,"消5,7,11,13,17,19,23",0.02,1.161,1142,table,yes,L2She17Alt6
+L2She8,2,L2,She,8,17,2,2 0 2 0 2 0 2 0 2,"消5,7,11,13,17,19,23",0.022,1.16,1139,multistart,,
+L2She8,3,L2,She,8,17,2,2 0 2 0 2 0 2 0 2,"消5,7,11,13,17,19,23",0.022,1.16,1139,multistart,yes,L2She17Alt1
+L2She8,4,L2,She,8,17,0,0 2 0 2 0 2 0 2 0,"消5,7,11,13,17,19,23",0.022,1.034,1013,multistart,yes,L2She17Alt2
+L2She8,5,L2,She,8,17,0,0 2 0 2 0 2 0 2 0,"消5,7,11,13,17,19,23",0.022,1.034,1013,multistart,yes,L2She17Default
+L2She8,6,L2,She,8,17,0,0 2 0 2 0 2 0 2 0,"消5,7,11,13,17,19,23",0.022,1.022,1001,multistart,yes,L2She17Alt4
+L2She8,7,L2,She,8,17,0,0 2 0 2 0 2 0 2 0,"消5,7,11,13,17,19,23",0.022,1.022,1001,multistart,yes,L2She17Alt3
+L2She9,0,L2,She,9,19,2,2 0 2 0 2 0 2 0 2 0,"消5,7,11,13,17,19,23,25",0.022,1.159,1138,multistart,yes,L2She19Alt2
+L2She9,1,L2,She,9,19,2,2 0 2 0 2 0 2 0 2 0,"消5,7,11,13,17,19,23,25",0.022,1.159,1138,multistart,yes,L2She19Default
+L2She9,2,L2,She,9,19,2,2 0 2 0 2 0 2 0 2 0,"消5,7,11,13,17,19,23,25",0.02,1.16,1141,table,yes,L2She19Alt3
+L2She9,3,L2,She,9,19,0,0 2 0 2 0 2 0 2 0 2,"消5,7,11,13,17,19,23,25",0.021,1.159,1139,table,yes,L2She19Alt5
+L2She9,4,L2,She,9,19,0,0 2 0 2 0 2 0 2 0 2,"消5,7,11,13,17,19,23,25",0.021,1.159,1139,table,yes,L2She19Alt6
+L2She9,5,L2,She,9,19,0,0 2 0 2 0 2 0 2 0 2,"消5,7,11,13,17,19,23,25",0.022,1.159,1138,multistart,yes,L2She19Alt4
+L2She9,6,L2,She,9,19,0,0 2 0 2 0 2 0 2 0 2,"消5,7,11,13,17,19,23,25",0.022,1.159,1138,multistart,yes,L2She19Alt1
+L2She10,0,L2,She,10,21,2,2 0 2 0 2 0 2 0 2 0 2,"消5,7,11,13,17,19,23,25,29",0.022,1.159,1138,multistart,yes,L2She21Alt4
+L2She10,1,L2,She,10,21,2,2 0 2 0 2 0 2 0 2 0 2,"消5,7,11,13,17,19,23,25,29",0.022,1.159,1138,multistart,yes,L2She21Alt6
+L2She10,2,L2,She,10,21,2,2 0 2 0 2 0 2 0 2 0 2,"消5,7,11,13,17,19,23,25,29",0.022,1.159,1138,multistart,yes,L2She21Alt5
+L2She10,3,L2,She,10,21,2,2 0 2 0 2 0 2 0 2 0 2,"消5,7,11,13,17,19,23,25,29",0.022,1.159,1138,multistart,yes,L2She21Alt3
+L2She10,4,L2,She,10,21,2,2 0 2 0 2 0 2 0 2 0 2,"消5,7,11,13,17,19,23,25,29",0.02,1.034,1015,table,yes,L2She21Alt2
+L2She10,5,L2,She,10,21,2,2 0 2 0 2 0 2 0 2 0 2,"消5,7,11,13,17,19,23,25,29",0.021,1.026,1006,table,yes,L2She21Alt1
+L2She10,6,L2,She,10,21,2,2 0 2 0 2 0 2 0 2 0 2,"消5,7,11,13,17,19,23,25,29",0.022,1.022,1001,table,yes,L2She21Default
+L3Chm1,0,L3,Chm,1,1,1,1 2,CHM q=2,0.022,1.273,1252,multistart,yes,L3Chm1Default
+L3Chm2,0,L3,Chm,2,3,1,1 2 1,CHM q=2,0.022,1.225,1204,multistart,yes,L3Chm3Alt1;L3Chm3Alt2;L3Chm3Default
+L3Chm2,1,L3,Chm,2,3,1,1 2 1,CHM q=2,0.022,1.102,1081,multistart,,
+L3Chm2,2,L3,Chm,2,3,1,1 2 1,CHM q=2,0.02,0.699,680,table,yes,L3Chm3Alt2;L3Chm3Default
+L3Chm2,3,L3,Chm,2,3,1,1 2 1,CHM q=2,0.022,0.182,161,multistart,,
+L3Chm2,4,L3,Chm,2,3,1,1 2 1,CHM q=2,0.022,0.182,161,multistart,,
+L3Chm3,0,L3,Chm,3,5,1,1 2 1 2,CHM q=2,0.021,1.219,1198,multistart,yes,L3Chm5Alt3;L3Chm5Alt4;L3Chm5Default
+L3Chm3,1,L3,Chm,3,5,1,1 2 1 2,CHM q=2,0.022,1.214,1193,multistart,,
+L3Chm3,2,L3,Chm,3,5,1,1 2 1 2,CHM q=2,0.022,0.605,584,multistart,yes,L3Chm5Alt4;L3Chm5Default
+L3Chm3,3,L3,Chm,3,5,1,1 2 1 2,CHM q=2,0.022,0.605,584,multistart,,
+L3Chm3,4,L3,Chm,3,5,1,1 2 1 2,CHM q=2,0.661,1.221,561,table,yes,L3Chm5Alt2;L3Chm5Default
+L3Chm3,5,L3,Chm,3,5,1,1 2 1 2,CHM q=2,0.693,1.219,527,multistart,yes,L3Chm5Alt3;L3Chm5Alt4;L3Chm5Default
+L3Chm3,6,L3,Chm,3,5,1,1 2 1 2,CHM q=2,0.799,1.268,470,table,yes,L3Chm5Alt1;L3Chm5Default
+L3Chm3,7,L3,Chm,3,5,1,1 2 1 2,CHM q=2,0.811,1.219,409,multistart,,
+L3Chm3,8,L3,Chm,3,5,1,1 2 1 2,CHM q=2,0.031,0.133,102,multistart,,
+L3Chm3,9,L3,Chm,3,5,1,1 2 1 2,CHM q=2,0.693,0.761,69,multistart,,
+L3Chm4,0,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.02,1.217,1192,table,yes,L3Chm7Alt1;L3Chm7Alt4;L3Chm7Default
+L3Chm4,1,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.022,1.187,1166,multistart,yes,L3Chm7Alt2;L3Chm7Alt3;L3Chm7Alt5;L3Chm7Alt6;L3Chm7Default
+L3Chm4,2,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.022,0.874,853,multistart,,
+L3Chm4,3,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.022,0.679,658,multistart,yes,L3Chm7Alt5;L3Chm7Alt6;L3Chm7Default
+L3Chm4,4,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.022,0.679,658,multistart,yes,L3Chm7Alt5;L3Chm7Alt6;L3Chm7Default
+L3Chm4,5,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.562,1.217,653,multistart,yes,L3Chm7Alt1;L3Chm7Alt4;L3Chm7Default
+L3Chm4,6,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.563,1.216,652,table,yes,L3Chm7Alt1;L3Chm7Alt4;L3Chm7Default
+L3Chm4,7,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.022,0.617,596,multistart,,
+L3Chm4,8,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.022,0.557,536,multistart,,
+L3Chm4,9,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.022,0.557,536,multistart,,
+L3Chm4,10,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.022,0.524,503,multistart,,
+L3Chm4,11,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.719,1.214,496,multistart,yes,L3Chm7Alt2
+L3Chm4,12,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.672,1.048,377,multistart,,
+L3Chm4,13,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.672,0.87,199,multistart,,
+L3Chm4,14,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.969,1.168,200,multistart,,
+L3Chm4,15,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.727,0.87,144,multistart,,
+L3Chm4,16,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.969,1.048,80,multistart,,
+L3Chm4,17,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,1.1,1.183,84,multistart,,
+L3Chm4,18,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.66,0.725,66,multistart,,
+L3Chm4,19,L3,Chm,4,7,1,1 2 1 2 1,CHM q=2,0.66,0.707,48,multistart,,
+L3Chm5,0,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.021,1.187,1166,multistart,yes,L3Chm9Alt1;L3Chm9Alt2;L3Chm9Alt6;L3Chm9Default
+L3Chm5,1,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.022,1.165,1144,multistart,,
+L3Chm5,2,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.022,0.853,832,multistart,,
+L3Chm5,3,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.022,0.787,766,multistart,yes,L3Chm9Alt4;L3Chm9Alt5;L3Chm9Alt7
+L3Chm5,4,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.022,0.654,633,multistart,,
+L3Chm5,5,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.02,0.615,596,table,yes,L3Chm9Alt7;L3Chm9Default
+L3Chm5,6,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.664,1.178,515,multistart,yes,L3Chm9Alt3;L3Chm9Default
+L3Chm5,7,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.739,1.207,469,table,yes,L3Chm9Alt4;L3Chm9Alt5;L3Chm9Default
+L3Chm5,8,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.022,0.442,421,multistart,,
+L3Chm5,9,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.022,0.439,418,multistart,,
+L3Chm5,10,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.022,0.43,409,multistart,,
+L3Chm5,11,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.022,0.43,409,multistart,,
+L3Chm5,12,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.811,1.209,399,table,yes,L3Chm9Alt4;L3Chm9Alt5;L3Chm9Default
+L3Chm5,13,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.805,1.205,401,multistart,,
+L3Chm5,14,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.805,1.169,365,multistart,,
+L3Chm5,15,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.673,1.007,335,multistart,,
+L3Chm5,16,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.673,1.007,335,multistart,,
+L3Chm5,17,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.733,1.063,331,multistart,,
+L3Chm5,18,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.568,0.862,295,multistart,,
+L3Chm5,19,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.906,1.195,290,multistart,yes,L3Chm9Alt1
+L3Chm5,20,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.937,1.205,269,multistart,,
+L3Chm5,21,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.952,1.213,261,multistart,yes,L3Chm9Alt2;L3Chm9Default
+L3Chm5,22,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.954,1.204,251,multistart,,
+L3Chm5,23,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.642,0.883,242,multistart,,
+L3Chm5,24,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.632,0.868,237,table,yes,L3Chm9Alt4;L3Chm9Alt5
+L3Chm5,25,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.952,1.187,236,multistart,,
+L3Chm5,26,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,1.08,1.265,185,table,yes,L3Chm9Alt1
+L3Chm5,27,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.271,0.439,169,multistart,,
+L3Chm5,28,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.631,0.787,157,multistart,,
+L3Chm5,29,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.739,0.868,129,multistart,,
+L3Chm5,30,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,1.048,1.171,124,multistart,,
+L3Chm5,31,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,1.08,1.195,116,multistart,,
+L3Chm5,32,L3,Chm,5,9,1,1 2 1 2 1 2,CHM q=2,0.816,0.868,53,multistart,,
+L3Chm6,0,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.022,0.997,976,multistart,,
+L3Chm6,1,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.022,0.931,908,multistart,yes,L3Chm11Alt6;L3Chm11Alt7;L3Chm11Alt8;L3Chm11Default
+L3Chm6,2,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.02,0.93,911,table,yes,L3Chm11Alt6;L3Chm11Alt7;L3Chm11Alt8;L3Chm11Default
+L3Chm6,3,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.022,0.814,793,multistart,,
+L3Chm6,4,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.022,0.674,653,multistart,yes,L3Chm11Alt9;L3Chm11Default
+L3Chm6,5,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.021,0.673,652,table,,
+L3Chm6,6,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.022,0.635,614,multistart,,
+L3Chm6,7,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.022,0.623,602,multistart,yes,L3Chm11Alt1
+L3Chm6,8,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.022,0.623,594,multistart,,
+L3Chm6,9,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.02,0.621,602,table,yes,L3Chm11Alt10;L3Chm11Default
+L3Chm6,10,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.021,0.622,599,table,yes,L3Chm11Alt5
+L3Chm6,11,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.022,0.604,583,multistart,,
+L3Chm6,12,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.022,0.604,583,multistart,,
+L3Chm6,13,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.621,1.184,564,multistart,yes,L3Chm11Alt2;L3Chm11Alt4;L3Chm11Alt9
+L3Chm6,14,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.024,0.554,511,multistart,,
+L3Chm6,15,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.022,0.548,527,multistart,,
+L3Chm6,16,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.022,0.548,527,multistart,,
+L3Chm6,17,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.595,1.111,517,multistart,,
+L3Chm6,18,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.022,0.509,488,multistart,,
+L3Chm6,19,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.022,0.509,488,multistart,,
+L3Chm6,20,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.695,1.174,479,multistart,yes,L3Chm11Alt10;L3Chm11Alt6;L3Chm11Default
+L3Chm6,21,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.708,1.179,472,table,yes,L3Chm11Alt7;L3Chm11Alt8;L3Chm11Default
+L3Chm6,22,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.022,0.458,437,multistart,,
+L3Chm6,23,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.592,1.015,413,table,yes,L3Chm11Alt1
+L3Chm6,24,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.747,1.136,383,multistart,,
+L3Chm6,25,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.252,0.622,371,multistart,,
+L3Chm6,26,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.814,1.183,369,multistart,yes,L3Chm11Alt5
+L3Chm6,27,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.252,0.615,361,table,yes,L3Chm11Alt1
+L3Chm6,28,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.022,0.344,315,multistart,,
+L3Chm6,29,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.64,0.899,260,multistart,,
+L3Chm6,30,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.918,1.169,252,multistart,,
+L3Chm6,31,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.708,0.931,224,multistart,,
+L3Chm6,32,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.61,0.835,226,multistart,,
+L3Chm6,33,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.971,1.191,220,table,yes,L3Chm11Alt3
+L3Chm6,34,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,1.007,1.213,207,table,yes,L3Chm11Alt1
+L3Chm6,35,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.576,0.759,184,table,yes,L3Chm11Alt5
+L3Chm6,36,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,1.046,1.204,159,table,yes,L3Chm11Alt2
+L3Chm6,37,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.183,0.313,131,multistart,,
+L3Chm6,38,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.183,0.313,131,multistart,,
+L3Chm6,39,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.61,0.76,151,multistart,,
+L3Chm6,40,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,1.046,1.184,139,multistart,,
+L3Chm6,41,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.022,0.117,70,multistart,,
+L3Chm6,42,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.64,0.733,94,table,yes,L3Chm11Alt6
+L3Chm6,43,L3,Chm,6,11,1,1 2 1 2 1 2 1,CHM q=2,0.532,0.566,35,multistart,,
+L3Chm7,0,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.02,1.1,1081,table,yes,L3Chm13Alt10;L3Chm13Alt12;L3Chm13Alt5
+L3Chm7,1,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.022,0.952,931,multistart,,
+L3Chm7,2,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.022,0.787,766,multistart,,
+L3Chm7,3,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.022,0.786,754,table,yes,L3Chm13Alt9
+L3Chm7,4,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.022,0.749,726,multistart,yes,L3Chm13Alt7;L3Chm13Alt8
+L3Chm7,5,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.12,0.789,669,table,yes,L3Chm13Alt1;L3Chm13Alt11;L3Chm13Alt2;L3Chm13Default
+L3Chm7,6,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.026,0.652,614,table,yes,L3Chm13Alt13;L3Chm13Default
+L3Chm7,7,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.021,0.643,623,table,yes,L3Chm13Alt12;L3Chm13Default
+L3Chm7,8,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.022,0.626,605,multistart,,
+L3Chm7,9,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.024,0.626,602,multistart,,
+L3Chm7,10,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.022,0.611,590,multistart,,
+L3Chm7,11,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.585,1.178,594,multistart,,
+L3Chm7,12,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.023,0.565,541,multistart,,
+L3Chm7,13,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.646,1.175,522,table,yes,L3Chm13Alt5;L3Chm13Default
+L3Chm7,14,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.024,0.547,510,table,yes,L3Chm13Alt14;L3Chm13Default
+L3Chm7,15,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.022,0.533,503,multistart,,
+L3Chm7,16,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.67,1.176,507,table,yes,L3Chm13Alt4
+L3Chm7,17,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.022,0.518,497,multistart,,
+L3Chm7,18,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.023,0.499,476,multistart,,
+L3Chm7,19,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.706,1.169,464,table,yes,L3Chm13Alt6;L3Chm13Default
+L3Chm7,20,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.045,0.509,465,multistart,,
+L3Chm7,21,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.702,1.166,465,multistart,,
+L3Chm7,22,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.763,1.185,423,table,yes,L3Chm13Alt11;L3Chm13Alt2
+L3Chm7,23,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.778,1.177,400,table,yes,L3Chm13Alt9
+L3Chm7,24,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.671,1.023,353,multistart,,
+L3Chm7,25,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.802,1.171,369,table,yes,L3Chm13Alt7;L3Chm13Alt8
+L3Chm7,26,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.661,1.0,340,multistart,yes,L3Chm13Alt12
+L3Chm7,27,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.765,1.057,293,table,yes,L3Chm13Alt7;L3Chm13Alt8
+L3Chm7,28,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.666,0.949,284,table,,
+L3Chm7,29,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.923,1.194,269,table,yes,L3Chm13Alt1
+L3Chm7,30,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.586,0.853,268,multistart,,
+L3Chm7,31,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.586,0.853,268,multistart,,
+L3Chm7,32,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.636,0.876,241,table,,
+L3Chm7,33,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.922,1.153,232,multistart,,
+L3Chm7,34,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.022,0.252,229,multistart,,
+L3Chm7,35,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.646,0.866,217,multistart,,
+L3Chm7,36,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.966,1.183,218,multistart,,
+L3Chm7,37,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.978,1.182,205,table,yes,L3Chm13Alt3
+L3Chm7,38,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.745,0.898,154,multistart,,
+L3Chm7,39,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,1.06,1.209,150,table,yes,L3Chm13Alt2
+L3Chm7,40,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.727,0.868,142,multistart,,
+L3Chm7,41,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.662,0.779,118,table,yes,L3Chm13Alt7;L3Chm13Alt8
+L3Chm7,42,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.017,0.123,105,table,,
+L3Chm7,43,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.775,0.881,106,table,yes,L3Chm13Alt8
+L3Chm7,44,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,1.095,1.174,80,table,yes,L3Chm13Alt10;L3Chm13Alt12
+L3Chm7,45,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.644,0.726,83,table,,
+L3Chm7,46,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,1.126,1.2,75,table,,
+L3Chm7,47,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,1.108,1.174,67,multistart,,
+L3Chm7,48,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,0.648,0.703,56,table,,
+L3Chm7,49,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,1.129,1.175,47,multistart,,
+L3Chm7,50,L3,Chm,7,13,1,1 2 1 2 1 2 1 2,CHM q=2,1.202,1.214,13,table,,
+L3Chm8,0,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.021,1.168,1148,table,yes,L3Chm15Alt10;L3Chm15Alt2;L3Chm15Alt4;L3Chm15Default
+L3Chm8,1,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.022,1.155,1106,table,yes,L3Chm15Alt8;L3Chm15Alt9
+L3Chm8,2,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.022,1.156,1132,multistart,,
+L3Chm8,3,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.022,0.946,923,multistart,,
+L3Chm8,4,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.039,0.928,887,table,yes,L3Chm15Alt7
+L3Chm8,5,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.022,0.773,751,multistart,,
+L3Chm8,6,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.022,0.674,603,table,yes,L3Chm15Alt13
+L3Chm8,7,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.02,0.672,651,table,yes,L3Chm15Alt14
+L3Chm8,8,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.022,0.638,617,multistart,,
+L3Chm8,9,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.025,0.641,614,table,yes,L3Chm15Alt15;L3Chm15Default
+L3Chm8,10,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.021,0.627,607,table,yes,L3Chm15Alt12
+L3Chm8,11,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.511,1.105,595,multistart,,
+L3Chm8,12,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.021,0.588,568,table,yes,L3Chm15Alt17
+L3Chm8,13,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.02,0.605,585,table,yes,L3Chm15Alt8;L3Chm15Alt9
+L3Chm8,14,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.022,0.587,564,multistart,,
+L3Chm8,15,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.022,0.595,572,multistart,,
+L3Chm8,16,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.022,0.572,541,table,yes,L3Chm15Alt16;L3Chm15Default
+L3Chm8,17,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.626,1.17,545,table,yes,L3Chm15Alt5
+L3Chm8,18,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.655,1.154,500,multistart,,
+L3Chm8,19,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.137,0.621,484,table,yes,L3Chm15Alt1
+L3Chm8,20,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.7,1.158,459,table,yes,L3Chm15Alt7;L3Chm15Default
+L3Chm8,21,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.148,0.595,441,multistart,,
+L3Chm8,22,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.021,0.424,401,table,yes,L3Chm15Alt5
+L3Chm8,23,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.768,1.156,386,table,yes,L3Chm15Alt8;L3Chm15Alt9
+L3Chm8,24,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.559,0.918,347,table,yes,L3Chm15Alt8;L3Chm15Alt9;L3Chm15Default
+L3Chm8,25,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.478,0.846,369,multistart,,
+L3Chm8,26,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.585,0.946,345,multistart,,
+L3Chm8,27,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.022,0.373,283,multistart,,
+L3Chm8,28,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.62,0.957,337,table,yes,L3Chm15Alt11;L3Chm15Alt2;L3Chm15Alt4
+L3Chm8,29,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.621,0.917,293,multistart,,
+L3Chm8,30,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.305,0.603,298,table,yes,L3Chm15Alt12
+L3Chm8,31,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.877,1.168,292,table,yes,L3Chm15Alt6;L3Chm15Default
+L3Chm8,32,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.896,1.182,287,table,yes,L3Chm15Alt11;L3Chm15Alt2;L3Chm15Alt4
+L3Chm8,33,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.684,0.95,262,table,,
+L3Chm8,34,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.931,1.177,247,multistart,,
+L3Chm8,35,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.931,1.172,242,table,yes,L3Chm15Alt5
+L3Chm8,36,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.812,1.041,224,table,yes,L3Chm15Alt16;L3Chm15Alt17
+L3Chm8,37,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.627,0.846,220,multistart,,
+L3Chm8,38,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.604,0.787,144,table,,
+L3Chm8,39,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,1.002,1.193,188,table,,
+L3Chm8,40,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.419,0.604,184,table,yes,L3Chm15Alt1
+L3Chm8,41,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,1.022,1.189,166,table,yes,L3Chm15Alt4
+L3Chm8,42,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.674,0.824,151,multistart,,
+L3Chm8,43,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.804,0.946,143,multistart,,
+L3Chm8,44,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.619,0.728,106,table,,
+L3Chm8,45,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,1.092,1.201,110,table,yes,L3Chm15Alt2
+L3Chm8,46,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.611,0.704,94,table,yes,L3Chm15Alt11
+L3Chm8,47,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,1.088,1.181,94,table,yes,L3Chm15Alt12
+L3Chm8,48,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.811,0.89,73,table,,
+L3Chm8,49,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.638,0.715,76,table,,
+L3Chm8,50,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.67,0.739,70,multistart,,
+L3Chm8,51,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.019,0.076,58,table,,
+L3Chm8,52,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.67,0.724,55,multistart,,
+L3Chm8,53,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.624,0.67,47,table,,
+L3Chm8,54,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,1.169,1.212,44,table,,
+L3Chm8,55,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.697,0.727,31,multistart,,
+L3Chm8,56,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.682,0.704,23,multistart,,
+L3Chm8,57,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.664,0.672,8,table,,
+L3Chm8,58,L3,Chm,8,15,1,1 2 1 2 1 2 1 2 1,CHM q=2,0.962,1.193,227,table-rescue,yes,L3Chm15Alt3
+L3Chm9,0,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.022,0.997,971,multistart,,
+L3Chm9,1,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.021,0.73,704,table,yes,L3Chm17Alt10
+L3Chm9,2,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.041,0.71,669,multistart,,
+L3Chm9,3,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.156,0.78,623,table,yes,L3Chm17Alt14;L3Chm17Alt5
+L3Chm9,4,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.021,0.655,617,table,yes,L3Chm17Alt17;L3Chm17Default
+L3Chm9,5,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.023,0.643,619,table,yes,L3Chm17Alt18
+L3Chm9,6,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.022,0.635,594,table,yes,L3Chm17Alt19;L3Chm17Default
+L3Chm9,7,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.033,0.634,602,multistart,,
+L3Chm9,8,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.05,0.621,571,table,yes,L3Chm17Alt16;L3Chm17Default
+L3Chm9,9,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.584,1.145,562,table,yes,L3Chm17Alt13;L3Chm17Alt16
+L3Chm9,10,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.022,0.572,543,multistart,,
+L3Chm9,11,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.263,0.78,518,table,yes,L3Chm17Alt14;L3Chm17Alt5
+L3Chm9,12,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.022,0.503,482,multistart,,
+L3Chm9,13,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.032,0.494,462,table,yes,L3Chm17Alt11
+L3Chm9,14,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.725,1.167,442,table,,
+L3Chm9,15,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.744,1.169,422,table,yes,L3Chm17Alt14
+L3Chm9,16,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.738,1.154,408,table,yes,L3Chm17Alt7
+L3Chm9,17,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.76,1.17,410,table,yes,L3Chm17Alt12
+L3Chm9,18,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.136,0.532,396,multistart,,
+L3Chm9,19,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.78,1.174,327,table,yes,L3Chm17Alt5
+L3Chm9,20,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.385,0.758,350,table,yes,L3Chm17Alt12
+L3Chm9,21,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.795,1.154,357,table,yes,L3Chm17Alt10
+L3Chm9,22,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.787,1.142,352,table,yes,L3Chm17Alt8;L3Chm17Default
+L3Chm9,23,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.602,0.952,343,multistart,,
+L3Chm9,24,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.753,1.08,325,table,yes,L3Chm17Alt11
+L3Chm9,25,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.835,1.175,341,table,yes,L3Chm17Alt3
+L3Chm9,26,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.673,0.993,295,multistart,,
+L3Chm9,27,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.655,0.957,303,table,yes,L3Chm17Alt15;L3Chm17Alt2
+L3Chm9,28,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.719,1.012,294,multistart,,
+L3Chm9,29,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.721,1.012,292,multistart,,
+L3Chm9,30,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.051,0.341,254,table,yes,L3Chm17Alt1;L3Chm17Alt15;L3Chm17Alt2
+L3Chm9,31,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.667,0.95,284,table,,
+L3Chm9,32,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.9,1.18,281,table,yes,L3Chm17Alt15
+L3Chm9,33,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.847,1.112,266,table,yes,L3Chm17Alt17
+L3Chm9,34,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.664,0.936,273,table,yes,L3Chm17Alt8;L3Chm17Alt9;L3Chm17Default
+L3Chm9,35,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.602,0.87,269,table,yes,L3Chm17Alt17
+L3Chm9,36,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.55,0.796,247,table,,
+L3Chm9,37,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.9,1.167,267,table,yes,L3Chm17Alt6;L3Chm17Default
+L3Chm9,38,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.668,0.917,250,table,yes,L3Chm17Alt3
+L3Chm9,39,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.788,0.98,193,table,,
+L3Chm9,40,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.453,0.644,192,table,yes,L3Chm17Alt1;L3Chm17Alt15;L3Chm17Alt2
+L3Chm9,41,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.029,0.193,107,table,,
+L3Chm9,42,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.651,0.796,146,table,,
+L3Chm9,43,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.761,0.885,122,table,yes,L3Chm17Alt10
+L3Chm9,44,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,1.06,1.182,123,table,,
+L3Chm9,45,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.674,0.788,113,table,,
+L3Chm9,46,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,1.083,1.198,114,table,,
+L3Chm9,47,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,1.087,1.167,81,table,,
+L3Chm9,48,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.667,0.746,80,table,,
+L3Chm9,49,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,1.049,1.112,64,table,,
+L3Chm9,50,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,1.105,1.179,75,table,,
+L3Chm9,51,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.667,0.724,53,multistart,,
+L3Chm9,52,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,1.105,1.178,74,table,,
+L3Chm9,53,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,1.147,1.198,52,table,,
+L3Chm9,54,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.645,0.713,64,table,,
+L3Chm9,55,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.646,0.715,65,table,,
+L3Chm9,56,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.627,0.651,25,table,,
+L3Chm9,57,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,1.141,1.172,32,table,,
+L3Chm9,58,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.643,0.679,36,table,,
+L3Chm9,59,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,0.646,0.664,12,table,,
+L3Chm9,60,L3,Chm,9,17,1,1 2 1 2 1 2 1 2 1 2,CHM q=2,1.0,1.179,180,table-rescue,yes,L3Chm17Alt4
+L3Chm10,0,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.021,1.168,1142,table,yes,L3Chm19Alt13
+L3Chm10,1,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.021,1.167,1130,table,yes,L3Chm19Alt14;L3Chm19Alt6;L3Chm19Alt7;L3Chm19Default
+L3Chm10,2,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.14,0.979,744,multistart,,
+L3Chm10,3,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.022,0.857,833,table,yes,L3Chm19Alt10;L3Chm19Alt11
+L3Chm10,4,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.022,0.668,631,table,yes,L3Chm19Alt23;L3Chm19Alt8
+L3Chm10,5,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.023,0.649,624,table,yes,L3Chm19Alt24;L3Chm19Default
+L3Chm10,6,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.063,0.647,506,table,yes,L3Chm19Alt2;L3Chm19Alt21;L3Chm19Alt3
+L3Chm10,7,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.021,0.634,441,table,yes,L3Chm19Alt19
+L3Chm10,8,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.025,0.612,537,multistart,,
+L3Chm10,9,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.022,0.604,583,multistart,yes,L3Chm19Alt15
+L3Chm10,10,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.022,0.605,574,table,yes,L3Chm19Alt12
+L3Chm10,11,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.021,0.598,563,table,yes,L3Chm19Alt17
+L3Chm10,12,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.022,0.593,572,table,yes,L3Chm19Alt1
+L3Chm10,13,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.023,0.591,569,table,yes,L3Chm19Alt22
+L3Chm10,14,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.022,0.59,547,table,yes,L3Chm19Alt9
+L3Chm10,15,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.02,0.588,548,table,yes,L3Chm19Alt25
+L3Chm10,16,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.101,0.647,511,table,yes,L3Chm19Alt20;L3Chm19Alt5
+L3Chm10,17,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.022,0.567,530,table,yes,L3Chm19Alt13
+L3Chm10,18,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.625,1.167,529,table,yes,L3Chm19Alt6
+L3Chm10,19,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.633,1.166,534,table,,
+L3Chm10,20,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.672,1.168,496,table,yes,L3Chm19Alt23;L3Chm19Alt8
+L3Chm10,21,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.104,0.59,487,table,yes,L3Chm19Alt22
+L3Chm10,22,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.127,0.6,464,table,yes,L3Chm19Alt18
+L3Chm10,23,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.775,1.172,394,table,yes,L3Chm19Alt16;L3Chm19Alt3
+L3Chm10,24,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.23,0.599,370,table,,
+L3Chm10,25,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.776,1.162,387,table,yes,L3Chm19Alt15
+L3Chm10,26,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.711,1.096,386,multistart,,
+L3Chm10,27,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.564,0.928,363,table,yes,L3Chm19Alt12
+L3Chm10,28,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.792,1.14,349,table,yes,L3Chm19Alt10;L3Chm19Default
+L3Chm10,29,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.841,1.172,332,table,yes,L3Chm19Alt5
+L3Chm10,30,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.805,1.125,320,table,,
+L3Chm10,31,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.846,1.17,325,table,yes,L3Chm19Alt21
+L3Chm10,32,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.846,1.16,314,table,yes,L3Chm19Alt9;L3Chm19Default
+L3Chm10,33,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.691,0.942,249,table,yes,L3Chm19Alt11
+L3Chm10,34,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.91,1.166,257,table,yes,L3Chm19Alt7
+L3Chm10,35,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.364,0.613,250,table,yes,L3Chm19Alt1;L3Chm19Alt18
+L3Chm10,36,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.451,0.606,156,table,yes,L3Chm19Alt17
+L3Chm10,37,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.668,0.899,225,table,yes,L3Chm19Alt5
+L3Chm10,38,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.067,0.243,111,table,,
+L3Chm10,39,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,1.0,1.173,174,table,yes,L3Chm19Alt17
+L3Chm10,40,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,1.055,1.203,147,table,,
+L3Chm10,41,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.482,0.608,126,table,yes,L3Chm19Alt1;L3Chm19Alt18
+L3Chm10,42,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.584,0.725,129,table,,
+L3Chm10,43,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.677,0.779,102,table,,
+L3Chm10,44,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.613,0.705,92,table,,
+L3Chm10,45,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.641,0.713,72,table,,
+L3Chm10,46,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.605,0.669,63,table,,
+L3Chm10,47,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.533,0.591,41,table,,
+L3Chm10,48,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.662,0.721,60,table,,
+L3Chm10,49,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.606,0.66,55,table,,
+L3Chm10,50,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.661,0.721,61,table,,
+L3Chm10,51,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.688,0.74,53,multistart,,
+L3Chm10,52,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.622,0.671,50,table,,
+L3Chm10,53,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,1.146,1.186,41,table,,
+L3Chm10,54,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,1.079,1.117,39,table,,
+L3Chm10,55,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.616,0.638,23,table,,
+L3Chm10,56,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.482,0.491,10,table,,
+L3Chm10,57,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.595,0.61,15,table,,
+L3Chm10,58,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,0.6,0.608,6,table,,
+L3Chm10,59,L3,Chm,10,19,1,1 2 1 2 1 2 1 2 1 2 1,CHM q=2,1.006,1.177,171,table-rescue,yes,L3Chm19Alt4
+L3Chm11,0,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.021,0.666,646,table,yes,L3Chm21Alt17
+L3Chm11,1,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.02,0.638,586,table,yes,L3Chm21Alt21;L3Chm21Default
+L3Chm11,2,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.024,0.634,592,table,yes,L3Chm21Alt8
+L3Chm11,3,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.021,0.63,610,table,yes,L3Chm21Alt22;L3Chm21Default
+L3Chm11,4,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.02,0.59,571,table,yes,L3Chm21Alt20;L3Chm21Default
+L3Chm11,5,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.022,0.571,537,table,yes,L3Chm21Alt15;L3Chm21Alt6
+L3Chm11,6,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.025,0.538,497,multistart,,
+L3Chm11,7,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.144,0.594,440,table,yes,L3Chm21Alt2
+L3Chm11,8,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.717,1.166,447,table,yes,L3Chm21Alt15
+L3Chm11,9,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.734,1.158,423,table,yes,L3Chm21Alt9
+L3Chm11,10,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.228,0.63,362,table,yes,L3Chm21Alt19
+L3Chm11,11,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.021,0.42,395,table,yes,L3Chm21Alt7
+L3Chm11,12,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.736,1.124,389,table,yes,L3Chm21Alt17;L3Chm21Alt20
+L3Chm11,13,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.665,1.05,386,table,yes,L3Chm21Alt13
+L3Chm11,14,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.8,1.163,364,table,yes,L3Chm21Alt16
+L3Chm11,15,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.753,1.097,343,table,yes,L3Chm21Alt14
+L3Chm11,16,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.167,0.488,236,table,,
+L3Chm11,17,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.861,1.173,309,table,yes,L3Chm21Alt19
+L3Chm11,18,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.868,1.167,299,table,yes,L3Chm21Alt8;L3Chm21Default
+L3Chm11,19,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.648,0.944,257,table,,
+L3Chm11,20,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.736,1.028,285,table,yes,L3Chm21Alt15
+L3Chm11,21,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.669,0.957,289,table,,
+L3Chm11,22,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.665,0.946,282,table,yes,L3Chm21Alt11;L3Chm21Alt12
+L3Chm11,23,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.633,0.908,276,table,yes,L3Chm21Alt19
+L3Chm11,24,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.743,0.97,225,table,,
+L3Chm11,25,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.914,1.166,253,table,yes,L3Chm21Alt7
+L3Chm11,26,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.911,1.164,254,table,yes,L3Chm21Alt6
+L3Chm11,27,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.928,1.169,235,table,,
+L3Chm11,28,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.942,1.174,233,table,yes,L3Chm21Alt18
+L3Chm11,29,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.666,0.883,218,table,,
+L3Chm11,30,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.955,1.167,213,table,yes,L3Chm21Alt7
+L3Chm11,31,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.963,1.172,207,table,,
+L3Chm11,32,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.774,0.971,196,table,yes,L3Chm21Alt21
+L3Chm11,33,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.754,0.95,197,table,,
+L3Chm11,34,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.781,0.968,188,table,yes,L3Chm21Alt16
+L3Chm11,35,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.612,0.769,155,table,,
+L3Chm11,36,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,1.038,1.174,137,table,,
+L3Chm11,37,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.776,0.896,120,table,,
+L3Chm11,38,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.627,0.738,112,table,,
+L3Chm11,39,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.612,0.73,118,table,,
+L3Chm11,40,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,1.09,1.205,106,table,,
+L3Chm11,41,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.643,0.756,106,table,,
+L3Chm11,42,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.674,0.775,88,table,,
+L3Chm11,43,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.65,0.735,59,table,,
+L3Chm11,44,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.578,0.66,79,table,,
+L3Chm11,45,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.821,0.911,91,table,,
+L3Chm11,46,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,1.122,1.202,81,table,,
+L3Chm11,47,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,1.099,1.172,74,table,,
+L3Chm11,48,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.544,0.611,68,table,,
+L3Chm11,49,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.684,0.751,68,table,,
+L3Chm11,50,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,1.119,1.174,43,table,,
+L3Chm11,51,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.594,0.64,47,table,,
+L3Chm11,52,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,1.152,1.187,36,table,,
+L3Chm11,53,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,1.206,1.227,18,table,,
+L3Chm11,54,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.652,0.666,15,table,,
+L3Chm11,55,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.091,0.41,320,table-rescue,yes,L3Chm21Alt1;L3Chm21Alt18
+L3Chm11,56,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.321,0.73,410,table-rescue,yes,L3Chm21Alt1;L3Chm21Alt18
+L3Chm11,57,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,1.087,1.199,113,table-rescue,yes,L3Chm21Alt1
+L3Chm11,58,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,1.16,1.202,43,table-rescue,,
+L3Chm11,59,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.666,0.884,219,table-rescue,,
+L3Chm11,60,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.681,0.963,281,table-rescue,yes,L3Chm21Alt10
+L3Chm11,61,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.72,0.963,244,table-rescue,yes,L3Chm21Alt10
+L3Chm11,62,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.795,1.164,366,table-rescue,yes,L3Chm21Alt10;L3Chm21Default
+L3Chm11,63,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.592,0.91,319,table-rescue,yes,L3Chm21Alt19
+L3Chm11,64,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.651,0.785,135,table-rescue,yes,L3Chm21Alt3
+L3Chm11,65,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.753,1.038,269,table-rescue,yes,L3Chm21Alt3
+L3Chm11,66,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,1.022,1.18,159,table-rescue,,
+L3Chm11,67,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,1.086,1.187,102,table-rescue,yes,L3Chm21Alt3
+L3Chm11,68,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,0.997,1.19,185,table-rescue,yes,L3Chm21Alt4
+L3Chm11,69,L3,Chm,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,CHM q=2,1.026,1.173,148,table-rescue,yes,L3Chm21Alt5
+L3She1,0,L3,She,1,1,1,1 2,消,0.022,1.273,1252,multistart,yes,L3She1Default
+L3She2,0,L3,She,2,3,1,1 2 1,消5,0.02,1.209,1190,table,yes,L3She3Default
+L3She2,1,L3,She,2,3,1,1 2 1,消5,0.02,0.747,728,table,yes,L3She3Alt1
+L3She2,2,L3,She,2,3,1,1 2 1,消7,0.022,1.24,1219,alt-elim,,
+L3She2,3,L3,She,2,3,1,1 2 1,消11,0.022,1.158,1137,alt-elim,,
+L3She2,4,L3,She,2,3,1,1 2 1,消13,0.022,0.59,569,alt-elim,,
+L3She2,5,L3,She,2,3,1,1 2 1,消17,0.022,1.138,1117,alt-elim,,
+L3She2,6,L3,She,2,3,1,1 2 1,消19,0.022,1.164,1143,alt-elim,,
+L3She2,7,L3,She,2,3,1,1 2 1,消23,0.022,1.13,1109,alt-elim,,
+L3She2,8,L3,She,2,3,1,1 2 1,消25,0.022,1.25,1229,alt-elim,,
+L3She3,0,L3,She,3,5,1,1 2 1 2,"消5,7",0.02,1.187,1168,table,yes,L3She5Default
+L3She3,1,L3,She,3,5,1,1 2 1 2,"消5,7",0.651,1.169,519,multistart,,
+L3She3,2,L3,She,3,5,1,1 2 1 2,"消5,11",0.022,0.682,661,alt-elim,,
+L3She3,3,L3,She,3,5,1,1 2 1 2,"消5,13",0.36,0.754,395,alt-elim,,
+L3She3,4,L3,She,3,5,1,1 2 1 2,"消5,17",0.022,1.13,1109,alt-elim,,
+L3She3,5,L3,She,3,5,1,1 2 1 2,"消5,19",0.248,0.488,241,alt-elim,,
+L3She3,6,L3,She,3,5,1,1 2 1 2,"消5,23",0.022,1.19,1169,alt-elim,,
+L3She3,7,L3,She,3,5,1,1 2 1 2,"消5,25",0.022,0.748,727,alt-elim,,
+L3She3,8,L3,She,3,5,1,1 2 1 2,"消7,11",0.022,1.232,1211,alt-elim,,
+L3She3,9,L3,She,3,5,1,1 2 1 2,"消7,13",0.264,0.87,607,alt-elim,,
+L3She3,10,L3,She,3,5,1,1 2 1 2,"消7,17",0.022,0.526,505,alt-elim,,
+L3She3,11,L3,She,3,5,1,1 2 1 2,"消7,19",0.022,0.53,509,alt-elim,,
+L3She3,12,L3,She,3,5,1,1 2 1 2,"消7,23",0.34,0.506,167,alt-elim,,
+L3She3,13,L3,She,3,5,1,1 2 1 2,"消7,25",0.408,0.554,147,alt-elim,,
+L3She3,14,L3,She,3,5,1,1 2 1 2,"消11,13",0.022,1.252,1231,alt-elim,,
+L3She3,15,L3,She,3,5,1,1 2 1 2,"消11,17",0.354,1.13,777,alt-elim,,
+L3She3,16,L3,She,3,5,1,1 2 1 2,"消11,19",0.022,1.154,1133,alt-elim,,
+L3She3,17,L3,She,3,5,1,1 2 1 2,"消11,23",0.316,0.676,360,alt-elim,,
+L3She3,18,L3,She,3,5,1,1 2 1 2,"消11,25",0.43,0.67,241,alt-elim,,
+L3She3,19,L3,She,3,5,1,1 2 1 2,"消13,17",0.374,1.258,885,alt-elim,,
+L3She3,20,L3,She,3,5,1,1 2 1 2,"消13,19",0.022,1.042,1020,alt-elim,,
+L3She3,21,L3,She,3,5,1,1 2 1 2,"消13,23",0.022,0.65,629,alt-elim,,
+L3She3,22,L3,She,3,5,1,1 2 1 2,"消13,25",0.318,0.814,497,alt-elim,,
+L3She3,23,L3,She,3,5,1,1 2 1 2,"消17,19",0.44,0.73,291,alt-elim,,
+L3She3,24,L3,She,3,5,1,1 2 1 2,"消17,23",0.022,0.66,639,alt-elim,,
+L3She3,25,L3,She,3,5,1,1 2 1 2,"消17,25",0.334,0.678,345,alt-elim,,
+L3She3,26,L3,She,3,5,1,1 2 1 2,"消19,23",0.402,0.6,199,alt-elim,,
+L3She3,27,L3,She,3,5,1,1 2 1 2,"消19,25",0.248,0.468,221,alt-elim,,
+L3She3,28,L3,She,3,5,1,1 2 1 2,"消23,25",0.022,0.762,741,alt-elim,,
+L3She4,0,L3,She,4,7,1,1 2 1 2 1,"消5,7,11",0.022,1.108,1087,multistart,yes,L3She7Default
+L3She4,1,L3,She,4,7,1,1 2 1 2 1,"消5,7,11",0.022,0.704,683,multistart,,
+L3She4,2,L3,She,4,7,1,1 2 1 2 1,"消5,7,11",0.022,0.626,605,multistart,,
+L3She4,3,L3,She,4,7,1,1 2 1 2 1,"消5,7,11",0.879,1.108,230,multistart,,
+L3She4,4,L3,She,4,7,1,1 2 1 2 1,"消5,7,13",0.022,0.64,619,alt-elim,,
+L3She4,5,L3,She,4,7,1,1 2 1 2 1,"消5,7,17",0.022,1.026,1005,alt-elim,,
+L3She4,6,L3,She,4,7,1,1 2 1 2 1,"消5,7,19",0.022,0.626,605,alt-elim,,
+L3She4,7,L3,She,4,7,1,1 2 1 2 1,"消5,7,23",0.394,0.606,213,alt-elim,,
+L3She4,8,L3,She,4,7,1,1 2 1 2 1,"消5,7,25",0.022,0.648,627,alt-elim,,
+L3She4,9,L3,She,4,7,1,1 2 1 2 1,"消5,11,13",0.022,0.662,641,alt-elim,,
+L3She4,10,L3,She,4,7,1,1 2 1 2 1,"消5,11,17",0.022,0.752,731,alt-elim,,
+L3She4,11,L3,She,4,7,1,1 2 1 2 1,"消5,11,19",0.372,0.572,201,alt-elim,,
+L3She4,12,L3,She,4,7,1,1 2 1 2 1,"消5,11,23",0.426,0.538,113,alt-elim,,
+L3She4,13,L3,She,4,7,1,1 2 1 2 1,"消5,11,25",0.422,0.816,395,alt-elim,,
+L3She4,14,L3,She,4,7,1,1 2 1 2 1,"消5,13,17",0.022,0.724,703,alt-elim,,
+L3She4,15,L3,She,4,7,1,1 2 1 2 1,"消5,13,19",0.022,0.854,833,alt-elim,,
+L3She4,16,L3,She,4,7,1,1 2 1 2 1,"消5,13,23",0.022,0.536,515,alt-elim,,
+L3She4,17,L3,She,4,7,1,1 2 1 2 1,"消5,13,25",0.022,0.578,557,alt-elim,,
+L3She4,18,L3,She,4,7,1,1 2 1 2 1,"消5,17,19",0.282,1.03,749,alt-elim,,
+L3She4,19,L3,She,4,7,1,1 2 1 2 1,"消5,17,23",0.022,0.722,701,alt-elim,,
+L3She4,20,L3,She,4,7,1,1 2 1 2 1,"消5,17,25",0.276,0.546,271,alt-elim,,
+L3She4,21,L3,She,4,7,1,1 2 1 2 1,"消5,19,23",0.39,0.504,113,alt-elim,,
+L3She4,22,L3,She,4,7,1,1 2 1 2 1,"消5,19,25",0.022,1.1,1079,alt-elim,,
+L3She4,23,L3,She,4,7,1,1 2 1 2 1,"消5,23,25",0.33,0.652,323,alt-elim,,
+L3She4,24,L3,She,4,7,1,1 2 1 2 1,"消7,11,13",0.332,0.642,311,alt-elim,,
+L3She4,25,L3,She,4,7,1,1 2 1 2 1,"消7,11,17",0.022,0.49,469,alt-elim,,
+L3She4,26,L3,She,4,7,1,1 2 1 2 1,"消7,11,19",0.022,0.566,545,alt-elim,,
+L3She4,27,L3,She,4,7,1,1 2 1 2 1,"消7,11,23",0.332,0.558,227,alt-elim,,
+L3She4,28,L3,She,4,7,1,1 2 1 2 1,"消7,11,25",0.022,0.54,519,alt-elim,,
+L3She4,29,L3,She,4,7,1,1 2 1 2 1,"消7,13,17",0.022,0.544,523,alt-elim,,
+L3She4,30,L3,She,4,7,1,1 2 1 2 1,"消7,13,19",0.022,0.536,515,alt-elim,,
+L3She4,31,L3,She,4,7,1,1 2 1 2 1,"消7,13,23",0.18,0.696,517,alt-elim,,
+L3She4,32,L3,She,4,7,1,1 2 1 2 1,"消7,13,25",0.336,0.52,185,alt-elim,,
+L3She4,33,L3,She,4,7,1,1 2 1 2 1,"消7,17,19",0.022,0.496,475,alt-elim,,
+L3She4,34,L3,She,4,7,1,1 2 1 2 1,"消7,17,23",0.022,0.452,431,alt-elim,,
+L3She4,35,L3,She,4,7,1,1 2 1 2 1,"消7,17,25",0.416,0.46,45,alt-elim,,
+L3She4,36,L3,She,4,7,1,1 2 1 2 1,"消7,19,23",0.424,0.806,383,alt-elim,,
+L3She4,37,L3,She,4,7,1,1 2 1 2 1,"消7,19,25",0.282,0.646,365,alt-elim,,
+L3She4,38,L3,She,4,7,1,1 2 1 2 1,"消7,23,25",0.022,1.018,997,alt-elim,,
+L3She4,39,L3,She,4,7,1,1 2 1 2 1,"消11,13,17",0.022,0.674,653,alt-elim,,
+L3She4,40,L3,She,4,7,1,1 2 1 2 1,"消11,13,19",0.022,0.862,841,alt-elim,,
+L3She4,41,L3,She,4,7,1,1 2 1 2 1,"消11,13,23",0.346,0.824,479,alt-elim,,
+L3She4,42,L3,She,4,7,1,1 2 1 2 1,"消11,13,25",0.022,0.54,519,alt-elim,,
+L3She4,43,L3,She,4,7,1,1 2 1 2 1,"消11,17,19",0.336,1.23,895,alt-elim,,
+L3She4,44,L3,She,4,7,1,1 2 1 2 1,"消11,17,23",0.4,0.694,295,alt-elim,,
+L3She4,45,L3,She,4,7,1,1 2 1 2 1,"消11,17,25",0.174,0.878,705,alt-elim,,
+L3She4,46,L3,She,4,7,1,1 2 1 2 1,"消11,19,23",0.444,0.698,255,alt-elim,,
+L3She4,47,L3,She,4,7,1,1 2 1 2 1,"消11,19,25",0.402,0.628,227,alt-elim,,
+L3She4,48,L3,She,4,7,1,1 2 1 2 1,"消11,23,25",0.022,0.628,607,alt-elim,,
+L3She4,49,L3,She,4,7,1,1 2 1 2 1,"消13,17,19",0.022,0.736,715,alt-elim,,
+L3She4,50,L3,She,4,7,1,1 2 1 2 1,"消13,17,23",0.022,0.86,839,alt-elim,,
+L3She4,51,L3,She,4,7,1,1 2 1 2 1,"消13,17,25",0.022,0.762,741,alt-elim,,
+L3She4,52,L3,She,4,7,1,1 2 1 2 1,"消13,19,23",0.4,0.546,147,alt-elim,,
+L3She4,53,L3,She,4,7,1,1 2 1 2 1,"消13,19,25",0.214,0.458,245,alt-elim,,
+L3She4,54,L3,She,4,7,1,1 2 1 2 1,"消13,23,25",0.424,0.606,183,alt-elim,,
+L3She4,55,L3,She,4,7,1,1 2 1 2 1,"消17,19,23",0.022,0.978,957,alt-elim,,
+L3She4,56,L3,She,4,7,1,1 2 1 2 1,"消17,19,25",0.42,0.77,351,alt-elim,,
+L3She4,57,L3,She,4,7,1,1 2 1 2 1,"消17,23,25",0.022,0.858,837,alt-elim,,
+L3She4,58,L3,She,4,7,1,1 2 1 2 1,"消19,23,25",0.302,0.594,293,alt-elim,,
+L3She5,0,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,11,13",0.022,1.169,1148,multistart,yes,L3She9Default
+L3She5,1,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,11,13",0.022,0.62,599,multistart,,
+L3She5,2,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,11,13",0.675,1.168,494,multistart,,
+L3She5,3,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,11,13",0.657,0.998,342,multistart,,
+L3She5,4,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,11,17",0.374,1.086,713,alt-elim,,
+L3She5,5,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,11,19",0.378,0.818,441,alt-elim,,
+L3She5,6,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,11,23",0.022,0.59,569,alt-elim,,
+L3She5,7,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,11,25",0.022,0.496,475,alt-elim,,
+L3She5,8,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,13,17",0.32,0.56,241,alt-elim,,
+L3She5,9,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,13,19",0.022,0.626,605,alt-elim,,
+L3She5,10,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,13,23",0.022,0.678,657,alt-elim,,
+L3She5,11,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,13,25",0.022,0.734,713,alt-elim,,
+L3She5,12,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,17,19",0.022,0.652,631,alt-elim,,
+L3She5,13,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,17,23",0.022,1.126,1105,alt-elim,,
+L3She5,14,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,17,25",0.022,1.128,1107,alt-elim,,
+L3She5,15,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,19,23",0.022,0.476,455,alt-elim,,
+L3She5,16,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,19,25",0.308,0.452,145,alt-elim,,
+L3She5,17,L3,She,5,9,1,1 2 1 2 1 2,"消5,7,23,25",0.022,0.596,575,alt-elim,,
+L3She5,18,L3,She,5,9,1,1 2 1 2 1 2,"消5,11,13,17",0.44,1.032,593,alt-elim,,
+L3She5,19,L3,She,5,9,1,1 2 1 2 1 2,"消5,11,13,19",0.022,0.746,725,alt-elim,,
+L3She5,20,L3,She,5,9,1,1 2 1 2 1 2,"消5,11,13,23",0.312,0.744,433,alt-elim,,
+L3She5,21,L3,She,5,9,1,1 2 1 2 1 2,"消5,11,13,25",0.022,0.72,699,alt-elim,,
+L3She5,22,L3,She,5,9,1,1 2 1 2 1 2,"消5,11,17,19",0.022,1.06,1039,alt-elim,,
+L3She5,23,L3,She,5,9,1,1 2 1 2 1 2,"消5,11,17,23",0.022,1.04,1019,alt-elim,,
+L3She5,24,L3,She,5,9,1,1 2 1 2 1 2,"消5,11,17,25",0.022,0.704,683,alt-elim,,
+L3She5,25,L3,She,5,9,1,1 2 1 2 1 2,"消5,11,19,23",0.338,0.622,285,alt-elim,,
+L3She5,26,L3,She,5,9,1,1 2 1 2 1 2,"消5,11,19,25",0.022,0.464,443,alt-elim,,
+L3She5,27,L3,She,5,9,1,1 2 1 2 1 2,"消5,11,23,25",0.022,1.114,1093,alt-elim,,
+L3She5,28,L3,She,5,9,1,1 2 1 2 1 2,"消5,13,17,19",0.022,0.788,767,alt-elim,,
+L3She5,29,L3,She,5,9,1,1 2 1 2 1 2,"消5,13,17,23",0.396,0.832,437,alt-elim,,
+L3She5,30,L3,She,5,9,1,1 2 1 2 1 2,"消5,13,17,25",0.414,1.136,723,alt-elim,,
+L3She5,31,L3,She,5,9,1,1 2 1 2 1 2,"消5,13,19,23",0.338,0.546,209,alt-elim,,
+L3She5,32,L3,She,5,9,1,1 2 1 2 1 2,"消5,13,19,25",0.438,0.538,101,alt-elim,,
+L3She5,33,L3,She,5,9,1,1 2 1 2 1 2,"消5,13,23,25",0.376,1.15,775,alt-elim,,
+L3She5,34,L3,She,5,9,1,1 2 1 2 1 2,"消5,17,19,23",0.022,0.776,755,alt-elim,,
+L3She5,35,L3,She,5,9,1,1 2 1 2 1 2,"消5,17,19,25",0.022,0.872,851,alt-elim,,
+L3She5,36,L3,She,5,9,1,1 2 1 2 1 2,"消5,17,23,25",0.254,0.51,257,alt-elim,,
+L3She5,37,L3,She,5,9,1,1 2 1 2 1 2,"消5,19,23,25",0.262,0.492,231,alt-elim,,
+L3She5,38,L3,She,5,9,1,1 2 1 2 1 2,"消7,11,13,17",0.41,0.798,389,alt-elim,,
+L3She5,39,L3,She,5,9,1,1 2 1 2 1 2,"消7,11,13,19",0.42,0.64,221,alt-elim,,
+L3She5,40,L3,She,5,9,1,1 2 1 2 1 2,"消7,11,13,23",0.344,0.592,249,alt-elim,,
+L3She5,41,L3,She,5,9,1,1 2 1 2 1 2,"消7,11,13,25",0.366,0.616,251,alt-elim,,
+L3She5,42,L3,She,5,9,1,1 2 1 2 1 2,"消7,11,17,19",0.422,0.816,395,alt-elim,,
+L3She5,43,L3,She,5,9,1,1 2 1 2 1 2,"消7,11,17,23",0.318,0.892,575,alt-elim,,
+L3She5,44,L3,She,5,9,1,1 2 1 2 1 2,"消7,11,17,25",0.022,0.502,481,alt-elim,,
+L3She5,45,L3,She,5,9,1,1 2 1 2 1 2,"消7,11,19,23",0.022,1.07,1049,alt-elim,,
+L3She5,46,L3,She,5,9,1,1 2 1 2 1 2,"消7,11,19,25",0.39,0.518,129,alt-elim,,
+L3She5,47,L3,She,5,9,1,1 2 1 2 1 2,"消7,11,23,25",0.36,0.456,97,alt-elim,,
+L3She5,48,L3,She,5,9,1,1 2 1 2 1 2,"消7,13,17,19",0.236,0.458,223,alt-elim,,
+L3She5,49,L3,She,5,9,1,1 2 1 2 1 2,"消7,13,17,23",0.436,0.472,37,alt-elim,,
+L3She5,50,L3,She,5,9,1,1 2 1 2 1 2,"消7,13,17,25",0.022,0.792,771,alt-elim,,
+L3She5,51,L3,She,5,9,1,1 2 1 2 1 2,"消7,13,19,23",0.38,0.516,137,alt-elim,,
+L3She5,52,L3,She,5,9,1,1 2 1 2 1 2,"消7,13,19,25",0.022,0.496,475,alt-elim,,
+L3She5,53,L3,She,5,9,1,1 2 1 2 1 2,"消7,13,23,25",0.394,0.652,259,alt-elim,,
+L3She5,54,L3,She,5,9,1,1 2 1 2 1 2,"消7,17,19,23",0.402,0.586,185,alt-elim,,
+L3She5,55,L3,She,5,9,1,1 2 1 2 1 2,"消7,17,19,25",0.302,0.738,437,alt-elim,,
+L3She5,56,L3,She,5,9,1,1 2 1 2 1 2,"消7,17,23,25",0.022,0.53,509,alt-elim,,
+L3She5,57,L3,She,5,9,1,1 2 1 2 1 2,"消7,19,23,25",0.022,0.518,497,alt-elim,,
+L3She5,58,L3,She,5,9,1,1 2 1 2 1 2,"消11,13,17,19",0.022,0.942,921,alt-elim,,
+L3She5,59,L3,She,5,9,1,1 2 1 2 1 2,"消11,13,17,23",0.342,0.936,595,alt-elim,,
+L3She5,60,L3,She,5,9,1,1 2 1 2 1 2,"消11,13,17,25",0.022,0.556,535,alt-elim,,
+L3She5,61,L3,She,5,9,1,1 2 1 2 1 2,"消11,13,19,23",0.322,0.506,185,alt-elim,,
+L3She5,62,L3,She,5,9,1,1 2 1 2 1 2,"消11,13,19,25",0.408,0.466,59,alt-elim,,
+L3She5,63,L3,She,5,9,1,1 2 1 2 1 2,"消11,13,23,25",0.376,0.64,265,alt-elim,,
+L3She5,64,L3,She,5,9,1,1 2 1 2 1 2,"消11,17,19,23",0.262,0.596,333,alt-elim,,
+L3She5,65,L3,She,5,9,1,1 2 1 2 1 2,"消11,17,19,25",0.43,0.866,437,alt-elim,,
+L3She5,66,L3,She,5,9,1,1 2 1 2 1 2,"消11,17,23,25",0.254,0.47,217,alt-elim,,
+L3She5,67,L3,She,5,9,1,1 2 1 2 1 2,"消11,19,23,25",0.022,0.644,623,alt-elim,,
+L3She5,68,L3,She,5,9,1,1 2 1 2 1 2,"消13,17,19,23",0.386,1.0,615,alt-elim,,
+L3She5,69,L3,She,5,9,1,1 2 1 2 1 2,"消13,17,19,25",0.26,1.14,881,alt-elim,,
+L3She5,70,L3,She,5,9,1,1 2 1 2 1 2,"消13,17,23,25",0.318,1.254,937,alt-elim,,
+L3She5,71,L3,She,5,9,1,1 2 1 2 1 2,"消13,19,23,25",0.32,0.782,463,alt-elim,,
+L3She5,72,L3,She,5,9,1,1 2 1 2 1 2,"消17,19,23,25",0.022,0.46,439,alt-elim,,
+L3She6,0,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,11,13,17",0.02,0.975,956,table,yes,L3She11Default
+L3She6,1,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,11,13,17",0.022,0.754,733,multistart,,
+L3She6,2,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,11,13,17",0.022,0.689,668,multistart,,
+L3She6,3,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,11,13,17",0.021,0.601,581,table,yes,L3She11Alt1
+L3She6,4,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,11,13,17",0.786,0.949,164,multistart,,
+L3She6,5,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,11,13,17",1.032,1.165,134,multistart,,
+L3She6,6,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,11,13,19",0.022,0.604,583,alt-elim,,
+L3She6,7,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,11,13,23",0.022,0.534,513,alt-elim,,
+L3She6,8,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,11,13,25",0.022,0.62,599,alt-elim,,
+L3She6,9,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,11,17,19",0.422,0.804,383,alt-elim,,
+L3She6,10,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,11,17,23",0.022,0.672,651,alt-elim,,
+L3She6,11,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,11,17,25",0.022,0.512,491,alt-elim,,
+L3She6,12,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,11,19,23",0.022,0.532,511,alt-elim,,
+L3She6,13,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,11,19,25",0.022,0.934,913,alt-elim,,
+L3She6,14,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,11,23,25",0.176,0.468,293,alt-elim,,
+L3She6,15,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,13,17,19",0.37,0.588,219,alt-elim,,
+L3She6,16,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,13,17,23",0.448,0.71,263,alt-elim,,
+L3She6,17,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,13,17,25",0.368,0.98,613,alt-elim,,
+L3She6,18,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,13,19,23",0.022,0.602,581,alt-elim,,
+L3She6,19,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,13,19,25",0.022,0.584,563,alt-elim,,
+L3She6,20,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,13,23,25",0.198,0.508,311,alt-elim,,
+L3She6,21,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,17,19,23",0.186,0.592,407,alt-elim,,
+L3She6,22,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,17,19,25",0.392,0.854,463,alt-elim,,
+L3She6,23,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,17,23,25",0.33,0.744,415,alt-elim,,
+L3She6,24,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,7,19,23,25",0.428,0.646,219,alt-elim,,
+L3She6,25,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,11,13,17,19",0.022,0.522,501,alt-elim,,
+L3She6,26,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,11,13,17,23",0.022,0.766,745,alt-elim,,
+L3She6,27,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,11,13,17,25",0.356,0.608,253,alt-elim,,
+L3She6,28,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,11,13,19,23",0.266,0.53,265,alt-elim,,
+L3She6,29,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,11,13,19,25",0.022,0.768,746,alt-elim,,
+L3She6,30,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,11,13,23,25",0.022,0.61,589,alt-elim,,
+L3She6,31,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,11,17,19,23",0.022,0.782,761,alt-elim,,
+L3She6,32,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,11,17,19,25",0.022,0.644,623,alt-elim,,
+L3She6,33,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,11,17,23,25",0.368,0.584,217,alt-elim,,
+L3She6,34,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,11,19,23,25",0.022,0.51,489,alt-elim,,
+L3She6,35,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,13,17,19,23",0.32,0.622,303,alt-elim,,
+L3She6,36,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,13,17,19,25",0.442,0.87,429,alt-elim,,
+L3She6,37,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,13,17,23,25",0.426,0.924,499,alt-elim,,
+L3She6,38,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,13,19,23,25",0.282,0.47,189,alt-elim,,
+L3She6,39,L3,She,6,11,1,1 2 1 2 1 2 1,"消5,17,19,23,25",0.318,0.644,327,alt-elim,,
+L3She6,40,L3,She,6,11,1,1 2 1 2 1 2 1,"消7,11,13,17,19",0.022,0.472,451,alt-elim,,
+L3She6,41,L3,She,6,11,1,1 2 1 2 1 2 1,"消7,11,13,17,23",0.336,0.588,253,alt-elim,,
+L3She6,42,L3,She,6,11,1,1 2 1 2 1 2 1,"消7,11,13,17,25",0.022,0.512,491,alt-elim,,
+L3She6,43,L3,She,6,11,1,1 2 1 2 1 2 1,"消7,11,13,19,23",0.332,0.596,265,alt-elim,,
+L3She6,44,L3,She,6,11,1,1 2 1 2 1 2 1,"消7,11,13,19,25",0.344,0.54,197,alt-elim,,
+L3She6,45,L3,She,6,11,1,1 2 1 2 1 2 1,"消7,11,13,23,25",0.448,0.904,457,alt-elim,,
+L3She6,46,L3,She,6,11,1,1 2 1 2 1 2 1,"消7,11,17,19,23",0.022,0.554,533,alt-elim,,
+L3She6,47,L3,She,6,11,1,1 2 1 2 1 2 1,"消7,11,17,19,25",0.022,0.772,751,alt-elim,,
+L3She6,48,L3,She,6,11,1,1 2 1 2 1 2 1,"消7,11,17,23,25",0.438,0.776,339,alt-elim,,
+L3She6,49,L3,She,6,11,1,1 2 1 2 1 2 1,"消7,11,19,23,25",0.022,0.912,891,alt-elim,,
+L3She6,50,L3,She,6,11,1,1 2 1 2 1 2 1,"消7,13,17,19,23",0.42,0.632,213,alt-elim,,
+L3She6,51,L3,She,6,11,1,1 2 1 2 1 2 1,"消7,13,17,19,25",0.406,0.742,337,alt-elim,,
+L3She6,52,L3,She,6,11,1,1 2 1 2 1 2 1,"消7,13,17,23,25",0.422,0.716,295,alt-elim,,
+L3She6,53,L3,She,6,11,1,1 2 1 2 1 2 1,"消7,13,19,23,25",0.342,0.618,277,alt-elim,,
+L3She6,54,L3,She,6,11,1,1 2 1 2 1 2 1,"消7,17,19,23,25",0.022,0.976,955,alt-elim,,
+L3She6,55,L3,She,6,11,1,1 2 1 2 1 2 1,"消11,13,17,19,23",0.022,1.002,981,alt-elim,,
+L3She6,56,L3,She,6,11,1,1 2 1 2 1 2 1,"消11,13,17,19,25",0.394,0.622,229,alt-elim,,
+L3She6,57,L3,She,6,11,1,1 2 1 2 1 2 1,"消11,13,17,23,25",0.18,0.894,715,alt-elim,,
+L3She6,58,L3,She,6,11,1,1 2 1 2 1 2 1,"消11,13,19,23,25",0.426,0.628,203,alt-elim,,
+L3She6,59,L3,She,6,11,1,1 2 1 2 1 2 1,"消11,17,19,23,25",0.022,0.626,605,alt-elim,,
+L3She6,60,L3,She,6,11,1,1 2 1 2 1 2 1,"消13,17,19,23,25",0.34,0.602,263,alt-elim,,
+L3She7,0,L3,She,7,13,1,1 2 1 2 1 2 1 2,"消5,7,11,13,17,19",0.021,1.162,1142,table,yes,L3She13Default
+L3She7,1,L3,She,7,13,1,1 2 1 2 1 2 1 2,"消5,7,11,13,17,19",0.022,0.632,611,multistart,,
+L3She7,2,L3,She,7,13,1,1 2 1 2 1 2 1 2,"消5,7,11,13,17,19",0.588,1.16,573,multistart,,
+L3She7,3,L3,She,7,13,1,1 2 1 2 1 2 1 2,"消5,7,11,13,17,19",0.658,1.16,503,multistart,,
+L3She7,4,L3,She,7,13,1,1 2 1 2 1 2 1 2,"消5,7,11,13,17,19",0.73,1.162,433,multistart,,
+L3She7,5,L3,She,7,13,1,1 2 1 2 1 2 1 2,"消5,7,11,13,17,19",0.661,0.898,238,multistart,,
+L3She8,0,L3,She,8,15,1,1 2 1 2 1 2 1 2 1,"消5,7,11,13,17,19,23",0.022,1.106,1085,multistart,,
+L3She8,1,L3,She,8,15,1,1 2 1 2 1 2 1 2 1,"消5,7,11,13,17,19,23",0.022,0.886,865,multistart,,
+L3She8,2,L3,She,8,15,1,1 2 1 2 1 2 1 2 1,"消5,7,11,13,17,19,23",0.022,0.683,662,multistart,yes,L3She15Default
+L3She8,3,L3,She,8,15,1,1 2 1 2 1 2 1 2 1,"消5,7,11,13,17,19,23",0.022,0.656,635,multistart,,
+L3She8,4,L3,She,8,15,1,1 2 1 2 1 2 1 2 1,"消5,7,11,13,17,19,23",0.022,0.643,621,multistart,,
+L3She8,5,L3,She,8,15,1,1 2 1 2 1 2 1 2 1,"消5,7,11,13,17,19,23",0.022,0.592,571,multistart,,
+L3She8,6,L3,She,8,15,1,1 2 1 2 1 2 1 2 1,"消5,7,11,13,17,19,23",0.729,1.118,390,multistart,,
+L3She9,0,L3,She,9,17,1,1 2 1 2 1 2 1 2 1 2,"消5,7,11,13,17,19,23,25",0.021,1.159,1139,table,yes,L3She17Default
+L3She9,1,L3,She,9,17,1,1 2 1 2 1 2 1 2 1 2,"消5,7,11,13,17,19,23,25",0.672,1.159,488,multistart,,
+L3She9,2,L3,She,9,17,1,1 2 1 2 1 2 1 2 1 2,"消5,7,11,13,17,19,23,25",0.672,1.159,488,multistart,,
+L3She9,3,L3,She,9,17,1,1 2 1 2 1 2 1 2 1 2,"消5,7,11,13,17,19,23,25",0.595,1.04,446,multistart,,
+L3She10,0,L3,She,10,19,1,1 2 1 2 1 2 1 2 1 2 1,"消5,7,11,13,17,19,23,25,29",0.022,0.838,817,multistart,,
+L3She10,1,L3,She,10,19,1,1 2 1 2 1 2 1 2 1 2 1,"消5,7,11,13,17,19,23,25,29",0.021,0.679,659,table,yes,L3She19Default
+L3She10,2,L3,She,10,19,1,1 2 1 2 1 2 1 2 1 2 1,"消5,7,11,13,17,19,23,25,29",0.022,0.628,607,multistart,,
+L3She10,3,L3,She,10,19,1,1 2 1 2 1 2 1 2 1 2 1,"消5,7,11,13,17,19,23,25,29",0.022,0.598,577,multistart,,
+L3She10,4,L3,She,10,19,1,1 2 1 2 1 2 1 2 1 2 1,"消5,7,11,13,17,19,23,25,29",0.022,0.586,565,multistart,,
+L3She10,5,L3,She,10,19,1,1 2 1 2 1 2 1 2 1 2 1,"消5,7,11,13,17,19,23,25,29",0.709,1.019,311,multistart,,
+L3She11,0,L3,She,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,"消5,7,11,13,17,19,23,25,29,31",0.02,1.158,1139,table,yes,L3She21Default
+L3She11,1,L3,She,11,21,1,1 2 1 2 1 2 1 2 1 2 1 2,"消5,7,11,13,17,19,23,25,29,31",0.67,1.157,488,multistart,,
