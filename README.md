@@ -6,6 +6,12 @@
 - 分段总数 **9799**，其中 **1819** 条分支存在数学不连续。
 - 全部 **2044** 条解均通过逐解方程残差验证，容差 `1e-4`。
 - 所有结果由正向求解得到；未对官方 VVVFSim 表进行插值或人为延拓。
+- VVVFSimulator 原始开关角表（341 个 CSV）单独保存在 `vvvf_tables/`，未作修改；正向求解输出单独保存在 `solutions/`。
+
+## 数据来源与目录分层
+
+- `vvvf_tables/`：VVVFSimulator 原始开关角表，逐字复制自 `D:/output`，文件名与内容均保持原样。
+- `solutions/`：正向求解得到的 2044 条解分支，包含 VVVF 复现分支与表外解。它与原始表目录分离，避免把“输入表”和“求解输出”混在同一层。
 
 ## 快速开始
 
@@ -27,7 +33,8 @@
 | `README.md` | 本说明 |
 | `explorer.html` | 交互式浏览页，离线可用：筛选 / 搜索开关角表并查看指标与逐表图 |
 | `index.csv` | 唯一索引：族 / 拓扑 / 方法 / 角数 / 目标 / 初值来源 / 有解区间 / 复现关系。<br>`file` 为数据文件名，`display` 为展示名，`disp_kind` 取 `official` / `vvvf-extra` / `der` |
-| `solutions/` | 2044 条解分支 CSV，列 `m,a1..aN,s0..sN`，按 m 升序 |
+| `vvvf_tables/` | 341 个 VVVFSimulator 原始开关角表 CSV，逐字复制、未修改 |
+| `solutions/` | 正向求解输出：2044 条解分支 CSV，列 `m,a1..aN,s0..sN`，按 m 升序 |
 | `tables/` | 44 个族汇总 Markdown：族内对照表 + 每表结论 + 图片引用 |
 | `figs_all/` | 2044 张逐表图（全部解） |
 | `figs_vvvf/` | 412 张逐表图（仅 VVVF 复现） |
