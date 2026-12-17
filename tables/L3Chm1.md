@@ -18,9 +18,9 @@
 
 ### L3Chm1Default.csv
 
-![L3Chm1Default 开关角与磁链轨迹](D:/solutions_all/figs_all/L3Chm1Default.png)
+![L3Chm1Default 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3Chm1Default.png)
 
-（同图另存于 [`figs_vvvf/L3Chm1Default.png`](D:/solutions_all/figs_vvvf/L3Chm1Default.png)）
+（同图另存于 [`figs_vvvf/L3Chm1Default.png`](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_vvvf/L3Chm1Default.png)）
 
 - CHMPWM｜L3｜N=1｜K=1｜s₀=1｜L3Chm1Default。
 - 目标：CHM J_q，q=2.0，n≤801。
@@ -41,9 +41,9 @@
 
 ### L3Chm1Default.1.csv（数据文件 L3Chm1Alt1.csv）
 
-![L3Chm1Alt1 开关角与磁链轨迹](D:/solutions_all/figs_all/L3Chm1Alt1.png)
+![L3Chm1Alt1 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3Chm1Alt1.png)
 
-（同图另存于 [`figs_vvvf/L3Chm1Alt1.png`](D:/solutions_all/figs_vvvf/L3Chm1Alt1.png)）
+（同图另存于 [`figs_vvvf/L3Chm1Alt1.png`](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_vvvf/L3Chm1Alt1.png)）
 
 - CHMPWM｜L3｜N=1｜K=1｜s₀=1｜L3Chm1Alt1。
 - 目标：CHM J_q，q=2.0，n≤801。
@@ -64,7 +64,7 @@
 
 ### L3Chm1Default.2.csv（数据文件 L3Chm1Alt2.csv）
 
-![L3Chm1Alt2 开关角与磁链轨迹](D:/solutions_all/figs_all/L3Chm1Alt2.png)
+![L3Chm1Alt2 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3Chm1Alt2.png)
 
 - CHMPWM｜L3｜N=1｜K=1｜s₀=1｜表外解。
 - 目标：CHM J_q，q=2.0，n≤801。

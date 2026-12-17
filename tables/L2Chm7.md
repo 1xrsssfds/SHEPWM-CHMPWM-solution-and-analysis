@@ -31,9 +31,9 @@
 
 ### L2Chm7Alt1.csv
 
-![L2Chm7Alt1 开关角与磁链轨迹](D:/solutions_all/figs_all/L2Chm7Alt1.png)
+![L2Chm7Alt1 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L2Chm7Alt1.png)
 
-（同图另存于 [`figs_vvvf/L2Chm7Alt1.png`](D:/solutions_all/figs_vvvf/L2Chm7Alt1.png)）
+（同图另存于 [`figs_vvvf/L2Chm7Alt1.png`](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_vvvf/L2Chm7Alt1.png)）
 
 - CHMPWM｜L2｜N=3｜K=7｜s₀=2｜L2Chm7Alt1。
 - 目标：CHM J_q，q=2.0，n≤801。
@@ -54,9 +54,9 @@
 
 ### L2Chm7Alt2.csv
 
-![L2Chm7Alt2 开关角与磁链轨迹](D:/solutions_all/figs_all/L2Chm7Alt2.png)
+![L2Chm7Alt2 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L2Chm7Alt2.png)
 
-（同图另存于 [`figs_vvvf/L2Chm7Alt2.png`](D:/solutions_all/figs_vvvf/L2Chm7Alt2.png)）
+（同图另存于 [`figs_vvvf/L2Chm7Alt2.png`](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_vvvf/L2Chm7Alt2.png)）
 
 - CHMPWM｜L2｜N=3｜K=7｜s₀=0｜L2Chm7Alt2。
 - 目标：CHM J_q，q=2.0，n≤801。
@@ -77,9 +77,9 @@
 
 ### L2Chm7Alt3.csv
 
-![L2Chm7Alt3 开关角与磁链轨迹](D:/solutions_all/figs_all/L2Chm7Alt3.png)
+![L2Chm7Alt3 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L2Chm7Alt3.png)
 
-（同图另存于 [`figs_vvvf/L2Chm7Alt3.png`](D:/solutions_all/figs_vvvf/L2Chm7Alt3.png)）
+（同图另存于 [`figs_vvvf/L2Chm7Alt3.png`](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_vvvf/L2Chm7Alt3.png)）
 
 - CHMPWM｜L2｜N=3｜K=7｜s₀=0｜L2Chm7Alt3。
 - 目标：CHM J_q，q=2.0，n≤801。
@@ -100,9 +100,9 @@
 
 ### L2Chm7Alt4.csv
 
-![L2Chm7Alt4 开关角与磁链轨迹](D:/solutions_all/figs_all/L2Chm7Alt4.png)
+![L2Chm7Alt4 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L2Chm7Alt4.png)
 
-（同图另存于 [`figs_vvvf/L2Chm7Alt4.png`](D:/solutions_all/figs_vvvf/L2Chm7Alt4.png)）
+（同图另存于 [`figs_vvvf/L2Chm7Alt4.png`](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_vvvf/L2Chm7Alt4.png)）
 
 - CHMPWM｜L2｜N=3｜K=7｜s₀=0｜L2Chm7Alt4。
 - 目标：CHM J_q，q=2.0，n≤801。
@@ -123,9 +123,9 @@
 
 ### L2Chm7Alt5.csv
 
-![L2Chm7Alt5 开关角与磁链轨迹](D:/solutions_all/figs_all/L2Chm7Alt5.png)
+![L2Chm7Alt5 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L2Chm7Alt5.png)
 
-（同图另存于 [`figs_vvvf/L2Chm7Alt5.png`](D:/solutions_all/figs_vvvf/L2Chm7Alt5.png)）
+（同图另存于 [`figs_vvvf/L2Chm7Alt5.png`](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_vvvf/L2Chm7Alt5.png)）
 
 - CHMPWM｜L2｜N=3｜K=7｜s₀=2｜L2Chm7Alt5。
 - 目标：CHM J_q，q=2.0，n≤801。
@@ -146,7 +146,7 @@
 
 ### L2Chm7Alt3.1.csv（数据文件 L2Chm7Alt6.csv）
 
-![L2Chm7Alt6 开关角与磁链轨迹](D:/solutions_all/figs_all/L2Chm7Alt6.png)
+![L2Chm7Alt6 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L2Chm7Alt6.png)
 
 - CHMPWM｜L2｜N=3｜K=7｜s₀=0｜表外解。
 - 目标：CHM J_q，q=2.0，n≤801。
@@ -167,7 +167,7 @@
 
 ### L2Chm7Alt4.1.csv（数据文件 L2Chm7Alt7.csv）
 
-![L2Chm7Alt7 开关角与磁链轨迹](D:/solutions_all/figs_all/L2Chm7Alt7.png)
+![L2Chm7Alt7 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L2Chm7Alt7.png)
 
 - CHMPWM｜L2｜N=3｜K=7｜s₀=2｜表外解。
 - 目标：CHM J_q，q=2.0，n≤801。
@@ -188,7 +188,7 @@
 
 ### L2Chm7Alt2.1.csv（数据文件 L2Chm7Alt8.csv）
 
-![L2Chm7Alt8 开关角与磁链轨迹](D:/solutions_all/figs_all/L2Chm7Alt8.png)
+![L2Chm7Alt8 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L2Chm7Alt8.png)
 
 - CHMPWM｜L2｜N=3｜K=7｜s₀=0｜表外解。
 - 目标：CHM J_q，q=2.0，n≤801。
@@ -209,7 +209,7 @@
 
 ### L2Chm7Alt4.2.csv（数据文件 L2Chm7Alt9.csv）
 
-![L2Chm7Alt9 开关角与磁链轨迹](D:/solutions_all/figs_all/L2Chm7Alt9.png)
+![L2Chm7Alt9 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L2Chm7Alt9.png)
 
 - CHMPWM｜L2｜N=3｜K=7｜s₀=2｜表外解。
 - 目标：CHM J_q，q=2.0，n≤801。
@@ -230,7 +230,7 @@
 
 ### L2Chm7Alt1.1.csv（数据文件 L2Chm7Alt10.csv）
 
-![L2Chm7Alt10 开关角与磁链轨迹](D:/solutions_all/figs_all/L2Chm7Alt10.png)
+![L2Chm7Alt10 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L2Chm7Alt10.png)
 
 - CHMPWM｜L2｜N=3｜K=7｜s₀=2｜表外解。
 - 目标：CHM J_q，q=2.0，n≤801。
@@ -251,7 +251,7 @@
 
 ### L2Chm7Alt5.1.csv（数据文件 L2Chm7Alt11.csv）
 
-![L2Chm7Alt11 开关角与磁链轨迹](D:/solutions_all/figs_all/L2Chm7Alt11.png)
+![L2Chm7Alt11 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L2Chm7Alt11.png)
 
 - CHMPWM｜L2｜N=3｜K=7｜s₀=2｜表外解。
 - 目标：CHM J_q，q=2.0，n≤801。
@@ -272,7 +272,7 @@
 
 ### L2Chm7Alt4.3.csv（数据文件 L2Chm7Alt12.csv）
 
-![L2Chm7Alt12 开关角与磁链轨迹](D:/solutions_all/figs_all/L2Chm7Alt12.png)
+![L2Chm7Alt12 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L2Chm7Alt12.png)
 
 - CHMPWM｜L2｜N=3｜K=7｜s₀=0｜表外解。
 - 目标：CHM J_q，q=2.0，n≤801。
@@ -293,7 +293,7 @@
 
 ### L2Chm7Alt3.2.csv（数据文件 L2Chm7Alt13.csv）
 
-![L2Chm7Alt13 开关角与磁链轨迹](D:/solutions_all/figs_all/L2Chm7Alt13.png)
+![L2Chm7Alt13 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L2Chm7Alt13.png)
 
 - CHMPWM｜L2｜N=3｜K=7｜s₀=0｜表外解。
 - 目标：CHM J_q，q=2.0，n≤801。
@@ -314,7 +314,7 @@
 
 ### L2Chm7Alt3.3.csv（数据文件 L2Chm7Alt14.csv）
 
-![L2Chm7Alt14 开关角与磁链轨迹](D:/solutions_all/figs_all/L2Chm7Alt14.png)
+![L2Chm7Alt14 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L2Chm7Alt14.png)
 
 - CHMPWM｜L2｜N=3｜K=7｜s₀=0｜表外解。
 - 目标：CHM J_q，q=2.0，n≤801。
@@ -335,7 +335,7 @@
 
 ### L2Chm7Alt2.2.csv（数据文件 L2Chm7Alt15.csv）
 
-![L2Chm7Alt15 开关角与磁链轨迹](D:/solutions_all/figs_all/L2Chm7Alt15.png)
+![L2Chm7Alt15 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L2Chm7Alt15.png)
 
 - CHMPWM｜L2｜N=3｜K=7｜s₀=0｜表外解。
 - 目标：CHM J_q，q=2.0，n≤801。
@@ -356,7 +356,7 @@
 
 ### L2Chm7Alt2.3.csv（数据文件 L2Chm7Alt16.csv）
 
-![L2Chm7Alt16 开关角与磁链轨迹](D:/solutions_all/figs_all/L2Chm7Alt16.png)
+![L2Chm7Alt16 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L2Chm7Alt16.png)
 
 - CHMPWM｜L2｜N=3｜K=7｜s₀=0｜表外解。
 - 目标：CHM J_q，q=2.0，n≤801。

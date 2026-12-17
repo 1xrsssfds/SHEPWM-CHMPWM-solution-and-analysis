@@ -68,7 +68,13 @@
 2. 该角下方紧跟其对应电平 `s→s` 随 m 的变化曲线；
 3. 末行按段自左向右绘制磁链轨迹并标注 m 区间。
 
-族汇总 Markdown 默认使用本地绝对路径引用图片。上传 GitHub 后，可在交付目录内执行以下命令批量切换为 raw URL（只改写图片引用，不改分析内容）：
+族汇总 Markdown 当前使用 GitHub raw URL 引用图片，便于在仓库页面直接显示。若需在本地离线恢复绝对路径引用，可在交付目录内执行：
+
+```bash
+python scripts/visualize.py --img-base D:/solutions_all
+```
+
+若需切换到其它仓库地址，将 `--img-base` 替换为对应 raw 前缀，例如：
 
 ```bash
 python scripts/visualize.py --img-base https://raw.githubusercontent.com/<用户>/<仓库>/<分支>

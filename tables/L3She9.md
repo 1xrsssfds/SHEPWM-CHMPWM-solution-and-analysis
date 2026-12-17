@@ -86,9 +86,9 @@
 
 ### L3She9Default.csv
 
-![L3She9Default 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Default.png)
+![L3She9Default 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Default.png)
 
-（同图另存于 [`figs_vvvf/L3She9Default.png`](D:/solutions_all/figs_vvvf/L3She9Default.png)）
+（同图另存于 [`figs_vvvf/L3She9Default.png`](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_vvvf/L3She9Default.png)）
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜L3She9Default。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -109,7 +109,7 @@
 
 ### L3She9Default.1.csv（数据文件 L3She9Alt1.csv）
 
-![L3She9Alt1 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt1.png)
+![L3She9Alt1 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt1.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -130,7 +130,7 @@
 
 ### L3She9Default.2.csv（数据文件 L3She9Alt2.csv）
 
-![L3She9Alt2 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt2.png)
+![L3She9Alt2 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt2.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -151,7 +151,7 @@
 
 ### L3She9Default.3.csv（数据文件 L3She9Alt3.csv）
 
-![L3She9Alt3 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt3.png)
+![L3She9Alt3 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt3.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -172,7 +172,7 @@
 
 ### L3She9Default.4.csv（数据文件 L3She9Alt4.csv）
 
-![L3She9Alt4 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt4.png)
+![L3She9Alt4 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt4.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -193,7 +193,7 @@
 
 ### L3She9Default.5.csv（数据文件 L3She9Alt5.csv）
 
-![L3She9Alt5 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt5.png)
+![L3She9Alt5 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt5.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -214,7 +214,7 @@
 
 ### L3She9Default.6.csv（数据文件 L3She9Alt6.csv）
 
-![L3She9Alt6 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt6.png)
+![L3She9Alt6 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt6.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -235,7 +235,7 @@
 
 ### L3She9Default.7.csv（数据文件 L3She9Alt7.csv）
 
-![L3She9Alt7 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt7.png)
+![L3She9Alt7 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt7.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -256,7 +256,7 @@
 
 ### L3She9Default.8.csv（数据文件 L3She9Alt8.csv）
 
-![L3She9Alt8 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt8.png)
+![L3She9Alt8 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt8.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -277,7 +277,7 @@
 
 ### L3She9Default.9.csv（数据文件 L3She9Alt9.csv）
 
-![L3She9Alt9 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt9.png)
+![L3She9Alt9 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt9.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -298,7 +298,7 @@
 
 ### L3She9Default.10.csv（数据文件 L3She9Alt10.csv）
 
-![L3She9Alt10 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt10.png)
+![L3She9Alt10 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt10.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -319,7 +319,7 @@
 
 ### L3She9Default.11.csv（数据文件 L3She9Alt11.csv）
 
-![L3She9Alt11 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt11.png)
+![L3She9Alt11 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt11.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -340,7 +340,7 @@
 
 ### L3She9Default.12.csv（数据文件 L3She9Alt12.csv）
 
-![L3She9Alt12 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt12.png)
+![L3She9Alt12 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt12.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -361,7 +361,7 @@
 
 ### L3She9Default.13.csv（数据文件 L3She9Alt13.csv）
 
-![L3She9Alt13 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt13.png)
+![L3She9Alt13 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt13.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -382,7 +382,7 @@
 
 ### L3She9Default.14.csv（数据文件 L3She9Alt14.csv）
 
-![L3She9Alt14 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt14.png)
+![L3She9Alt14 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt14.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -403,7 +403,7 @@
 
 ### L3She9Default.15.csv（数据文件 L3She9Alt15.csv）
 
-![L3She9Alt15 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt15.png)
+![L3She9Alt15 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt15.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -424,7 +424,7 @@
 
 ### L3She9Default.16.csv（数据文件 L3She9Alt16.csv）
 
-![L3She9Alt16 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt16.png)
+![L3She9Alt16 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt16.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -445,7 +445,7 @@
 
 ### L3She9Default.17.csv（数据文件 L3She9Alt17.csv）
 
-![L3She9Alt17 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt17.png)
+![L3She9Alt17 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt17.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -466,7 +466,7 @@
 
 ### L3She9Default.18.csv（数据文件 L3She9Alt18.csv）
 
-![L3She9Alt18 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt18.png)
+![L3She9Alt18 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt18.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -487,7 +487,7 @@
 
 ### L3She9Default.19.csv（数据文件 L3She9Alt19.csv）
 
-![L3She9Alt19 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt19.png)
+![L3She9Alt19 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt19.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -508,7 +508,7 @@
 
 ### L3She9Default.20.csv（数据文件 L3She9Alt20.csv）
 
-![L3She9Alt20 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt20.png)
+![L3She9Alt20 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt20.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -529,7 +529,7 @@
 
 ### L3She9Default.21.csv（数据文件 L3She9Alt21.csv）
 
-![L3She9Alt21 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt21.png)
+![L3She9Alt21 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt21.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -550,7 +550,7 @@
 
 ### L3She9Default.22.csv（数据文件 L3She9Alt22.csv）
 
-![L3She9Alt22 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt22.png)
+![L3She9Alt22 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt22.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -571,7 +571,7 @@
 
 ### L3She9Default.23.csv（数据文件 L3She9Alt23.csv）
 
-![L3She9Alt23 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt23.png)
+![L3She9Alt23 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt23.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -592,7 +592,7 @@
 
 ### L3She9Default.24.csv（数据文件 L3She9Alt24.csv）
 
-![L3She9Alt24 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt24.png)
+![L3She9Alt24 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt24.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -613,7 +613,7 @@
 
 ### L3She9Default.25.csv（数据文件 L3She9Alt25.csv）
 
-![L3She9Alt25 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt25.png)
+![L3She9Alt25 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt25.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -634,7 +634,7 @@
 
 ### L3She9Default.26.csv（数据文件 L3She9Alt26.csv）
 
-![L3She9Alt26 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt26.png)
+![L3She9Alt26 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt26.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -655,7 +655,7 @@
 
 ### L3She9Default.27.csv（数据文件 L3She9Alt27.csv）
 
-![L3She9Alt27 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt27.png)
+![L3She9Alt27 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt27.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -676,7 +676,7 @@
 
 ### L3She9Default.28.csv（数据文件 L3She9Alt28.csv）
 
-![L3She9Alt28 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt28.png)
+![L3She9Alt28 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt28.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -697,7 +697,7 @@
 
 ### L3She9Default.29.csv（数据文件 L3She9Alt29.csv）
 
-![L3She9Alt29 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt29.png)
+![L3She9Alt29 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt29.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -718,7 +718,7 @@
 
 ### L3She9Default.30.csv（数据文件 L3She9Alt30.csv）
 
-![L3She9Alt30 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt30.png)
+![L3She9Alt30 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt30.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -739,7 +739,7 @@
 
 ### L3She9Default.31.csv（数据文件 L3She9Alt31.csv）
 
-![L3She9Alt31 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt31.png)
+![L3She9Alt31 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt31.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -760,7 +760,7 @@
 
 ### L3She9Default.32.csv（数据文件 L3She9Alt32.csv）
 
-![L3She9Alt32 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt32.png)
+![L3She9Alt32 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt32.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -781,7 +781,7 @@
 
 ### L3She9Default.33.csv（数据文件 L3She9Alt33.csv）
 
-![L3She9Alt33 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt33.png)
+![L3She9Alt33 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt33.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -802,7 +802,7 @@
 
 ### L3She9Default.34.csv（数据文件 L3She9Alt34.csv）
 
-![L3She9Alt34 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt34.png)
+![L3She9Alt34 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt34.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -823,7 +823,7 @@
 
 ### L3She9Default.35.csv（数据文件 L3She9Alt35.csv）
 
-![L3She9Alt35 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt35.png)
+![L3She9Alt35 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt35.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -844,7 +844,7 @@
 
 ### L3She9Default.36.csv（数据文件 L3She9Alt36.csv）
 
-![L3She9Alt36 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt36.png)
+![L3She9Alt36 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt36.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -865,7 +865,7 @@
 
 ### L3She9Default.37.csv（数据文件 L3She9Alt37.csv）
 
-![L3She9Alt37 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt37.png)
+![L3She9Alt37 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt37.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -886,7 +886,7 @@
 
 ### L3She9Default.38.csv（数据文件 L3She9Alt38.csv）
 
-![L3She9Alt38 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt38.png)
+![L3She9Alt38 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt38.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -907,7 +907,7 @@
 
 ### L3She9Default.39.csv（数据文件 L3She9Alt39.csv）
 
-![L3She9Alt39 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt39.png)
+![L3She9Alt39 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt39.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -928,7 +928,7 @@
 
 ### L3She9Default.40.csv（数据文件 L3She9Alt40.csv）
 
-![L3She9Alt40 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt40.png)
+![L3She9Alt40 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt40.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -949,7 +949,7 @@
 
 ### L3She9Default.41.csv（数据文件 L3She9Alt41.csv）
 
-![L3She9Alt41 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt41.png)
+![L3She9Alt41 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt41.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -970,7 +970,7 @@
 
 ### L3She9Default.42.csv（数据文件 L3She9Alt42.csv）
 
-![L3She9Alt42 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt42.png)
+![L3She9Alt42 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt42.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -991,7 +991,7 @@
 
 ### L3She9Default.43.csv（数据文件 L3She9Alt43.csv）
 
-![L3She9Alt43 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt43.png)
+![L3She9Alt43 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt43.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1012,7 +1012,7 @@
 
 ### L3She9Default.44.csv（数据文件 L3She9Alt44.csv）
 
-![L3She9Alt44 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt44.png)
+![L3She9Alt44 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt44.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1033,7 +1033,7 @@
 
 ### L3She9Default.45.csv（数据文件 L3She9Alt45.csv）
 
-![L3She9Alt45 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt45.png)
+![L3She9Alt45 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt45.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1052,7 +1052,7 @@
 
 ### L3She9Default.46.csv（数据文件 L3She9Alt46.csv）
 
-![L3She9Alt46 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt46.png)
+![L3She9Alt46 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt46.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1073,7 +1073,7 @@
 
 ### L3She9Default.47.csv（数据文件 L3She9Alt47.csv）
 
-![L3She9Alt47 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt47.png)
+![L3She9Alt47 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt47.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1094,7 +1094,7 @@
 
 ### L3She9Default.48.csv（数据文件 L3She9Alt48.csv）
 
-![L3She9Alt48 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt48.png)
+![L3She9Alt48 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt48.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1115,7 +1115,7 @@
 
 ### L3She9Default.49.csv（数据文件 L3She9Alt49.csv）
 
-![L3She9Alt49 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt49.png)
+![L3She9Alt49 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt49.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1136,7 +1136,7 @@
 
 ### L3She9Default.50.csv（数据文件 L3She9Alt50.csv）
 
-![L3She9Alt50 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt50.png)
+![L3She9Alt50 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt50.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1157,7 +1157,7 @@
 
 ### L3She9Default.51.csv（数据文件 L3She9Alt51.csv）
 
-![L3She9Alt51 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt51.png)
+![L3She9Alt51 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt51.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1178,7 +1178,7 @@
 
 ### L3She9Default.52.csv（数据文件 L3She9Alt52.csv）
 
-![L3She9Alt52 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt52.png)
+![L3She9Alt52 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt52.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1199,7 +1199,7 @@
 
 ### L3She9Default.53.csv（数据文件 L3She9Alt53.csv）
 
-![L3She9Alt53 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt53.png)
+![L3She9Alt53 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt53.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1220,7 +1220,7 @@
 
 ### L3She9Default.54.csv（数据文件 L3She9Alt54.csv）
 
-![L3She9Alt54 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt54.png)
+![L3She9Alt54 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt54.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1241,7 +1241,7 @@
 
 ### L3She9Default.55.csv（数据文件 L3She9Alt55.csv）
 
-![L3She9Alt55 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt55.png)
+![L3She9Alt55 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt55.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1262,7 +1262,7 @@
 
 ### L3She9Default.56.csv（数据文件 L3She9Alt56.csv）
 
-![L3She9Alt56 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt56.png)
+![L3She9Alt56 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt56.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1283,7 +1283,7 @@
 
 ### L3She9Default.57.csv（数据文件 L3She9Alt57.csv）
 
-![L3She9Alt57 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt57.png)
+![L3She9Alt57 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt57.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1304,7 +1304,7 @@
 
 ### L3She9Default.58.csv（数据文件 L3She9Alt58.csv）
 
-![L3She9Alt58 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt58.png)
+![L3She9Alt58 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt58.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1325,7 +1325,7 @@
 
 ### L3She9Default.59.csv（数据文件 L3She9Alt61.csv）
 
-![L3She9Alt61 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt61.png)
+![L3She9Alt61 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt61.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1346,7 +1346,7 @@
 
 ### L3She9Default.60.csv（数据文件 L3She9Alt62.csv）
 
-![L3She9Alt62 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt62.png)
+![L3She9Alt62 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt62.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1366,7 +1366,7 @@
 
 ### L3She9Default.61.csv（数据文件 L3She9Alt63.csv）
 
-![L3She9Alt63 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt63.png)
+![L3She9Alt63 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt63.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1387,7 +1387,7 @@
 
 ### L3She9Default.62.csv（数据文件 L3She9Alt64.csv）
 
-![L3She9Alt64 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt64.png)
+![L3She9Alt64 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt64.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1407,7 +1407,7 @@
 
 ### L3She9Default.63.csv（数据文件 L3She9Alt66.csv）
 
-![L3She9Alt66 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt66.png)
+![L3She9Alt66 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt66.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1428,7 +1428,7 @@
 
 ### L3She9Default.64.csv（数据文件 L3She9Alt67.csv）
 
-![L3She9Alt67 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt67.png)
+![L3She9Alt67 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt67.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1447,7 +1447,7 @@
 
 ### L3She9Default.65.csv（数据文件 L3She9Alt68.csv）
 
-![L3She9Alt68 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt68.png)
+![L3She9Alt68 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt68.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1467,7 +1467,7 @@
 
 ### L3She9Default.66.csv（数据文件 L3She9Alt69.csv）
 
-![L3She9Alt69 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt69.png)
+![L3She9Alt69 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt69.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1487,7 +1487,7 @@
 
 ### L3She9Default.67.csv（数据文件 L3She9Alt70.csv）
 
-![L3She9Alt70 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt70.png)
+![L3She9Alt70 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt70.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1506,7 +1506,7 @@
 
 ### L3She9Default.68.csv（数据文件 L3She9Alt71.csv）
 
-![L3She9Alt71 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt71.png)
+![L3She9Alt71 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt71.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1526,7 +1526,7 @@
 
 ### L3She9Default.69.csv（数据文件 L3She9Alt72.csv）
 
-![L3She9Alt72 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt72.png)
+![L3She9Alt72 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt72.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
@@ -1547,7 +1547,7 @@
 
 ### L3She9Default.70.csv（数据文件 L3She9Alt73.csv）
 
-![L3She9Alt73 开关角与磁链轨迹](D:/solutions_all/figs_all/L3She9Alt73.png)
+![L3She9Alt73 开关角与磁链轨迹](https://raw.githubusercontent.com/1xrsssfds/SHEPWM-CHMPWM-solution-and-analysis/main/figs_all/L3She9Alt73.png)
 
 - SHEPWM｜L3｜N=5｜K=9｜s₀=1｜表外解。
 - 方程：b₁=m，消去 {5;7;11;13}。
